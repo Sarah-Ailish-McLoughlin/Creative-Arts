@@ -72,3 +72,9 @@ See [literary arts — public essays](collections/literary.md#public-essays-comm
 - Lived Experience Glossary — Metadata Protected Edition (2025): collaborative credit retained; printed ISBN 9781923549012 also appears in this PDF. A [public author/publisher listing](https://www.strategicadvocacy.com.au/academic-foundation/ethical-ai-foundational-framework-lived-experience-glossary/) for A Foundational Framework for Ethical Artificial Intelligence — SSA Workbook Appendix: Lived Experience Glossary gives ISBN 9781923549081. The edition relationship and complete credit roster are unresolved. Do not conflate the editions or count the public lead as a separate confirmed book until reconciled.
 
 Public access to bibliographic data does not grant rights to reproduce full books or covers. Content masters remain source-owned. [Publishing practice](collections/publishing.md) · [Credits](CREDITS.md) · [Catalogue](portfolio.json)
+
+## Additional source-linked publications and presentations
+
+- [Research communication and cultural authorship](creative-research/README.md#research-communication-and-cultural-authorship--selected-recovered-records): three named-author ResearchGate records dated 2021 and 2025 (one presentation, one preprint, one research listing), distinct from published books.
+- [Symbolic learning and narrative sovereignty publications](collections/publishing.md#symbolic-learning-and-narrative-sovereignty-publications): three named-creator digital designs, including a waitlisted toolkit.
+- [National Library of Australia catalogue 10155908](https://catalogue.nla.gov.au/catalog/10155908): artist-supplied catalogue lead; record access unavailable. Title, contributor relationship and edition remain unknown, so no new book or library holding attributed until checked.

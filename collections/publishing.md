@@ -58,3 +58,15 @@ The [public V05 publication](https://github.com/Sarah-Ailish-McLoughlin/Ipswich-
 | [Resources to Revenue Roadmap — Starter Guide](https://www.psyched.education/media/website_pages/business-classroom/EduPsyched-Guides-Resources-to-revenue-roadmap-starter-guide.-book-courses-resources-tools.pdf) | Public PDF with named Sarah author biography and signed welcome; staged illustrative layouts, section typography and writing prompts. Publication date not established. |
 
 These are applied editorial and educational design examples, not evidence for sole layout, photography or illustration authorship. Underlying image rights and production credits remain source-specific. The Genius Zone Audit explicitly prohibits redistribution; catalogue links only. The author biography also provides evidence about *Holy Show*, bound to its existing literary record rather than counted again as a new book.
+
+## Symbolic learning and narrative sovereignty publications
+
+Three distinct creator-attributed digital publication designs from McLoughlin.world expand the existing semantic publishing strand:
+
+| Source | Publication scope and status |
+| --- | --- |
+| [Grantmaking for Systems Change — Grantmaking Reflection Hub](https://www.mcloughlin.world/equitablefutures/grantmaking-reflection-hub/) | Creator Sarah Ailish McLoughlin; 2025 source copyright; publicly described four-part course promoting symbolic reflection and equitable participation. |
+| [Complaints Escalation Course](https://www.mcloughlin.world/equitablefutures/complaints-escalation-course/) | Same named creator and 2025 source copyright; four-part roadmap, visual mapping and symbolic participation. Public page describes available course. |
+| [Narrative Sovereignty Toolkit](https://www.mcloughlin.world/equitablefutures/narrative-sovereignty-toolkit/) | Same named creator and 2025 source copyright; five-part design on self-authorship, framing and story-based resistance. Source describes development/waitlist, not a delivered course. |
+
+This is applied creative education and interactive editorial design, not evidence of assessed accessibility, enrolment, completion or formal accreditation. Only public landing pages were inspected; no course, class code, private templates or source media accessed or reproduced. Source-specific McLoughlin Charter / Strategic Self-Advocacy terms and contributor rights remain authoritative. [Policy Toolkit](https://www.mcloughlin.world/equitablefutures/policy-toolkit/) is an adjacent publication lead, but templates are marked coming soon and individual creator credit was not displayed; not added to the verified record count.

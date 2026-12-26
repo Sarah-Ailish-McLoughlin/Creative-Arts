@@ -27,5 +27,7 @@
 | Date unconfirmed | AI-assisted editorial illustration and accessible visual carousels | Artist-supplied reference plus two public carousel posts, no image redistribution |
 | 2025 | Genius Zone Audit workbook and author biography naming Holy Show | Public PDF copyright and author bio; date of Holy Show release unresolved |
 | Date unresolved | Resources to Revenue Roadmap Starter Guide | Source PDF signed welcome and layout evidence |
+| June 2021 (provider metadata) | Research communication: psychosocial impact of asylum detention | ResearchGate presentation, named author; archive PDF corroboration, delivery date unresolved |
+| 2025 (provider dates/source copyright) | Coded Authorship, AI executive function scaffolding, symbolic learning and narrative sovereignty publications | Named records; case study chronology conflict and toolkit development status retained |
 
 No uninterrupted professional-practice duration or specific fellowship eligibility is inferred.

@@ -1473,7 +1473,12 @@
       "source_stewardship": "https://www.mcloughlin.world/about/",
       "source_publications": "https://www.mcloughlin.world/publications/",
       "source_glossaries": "https://www.mcloughlin.world/glossaries/",
-      "public_release": "public references only"
+      "public_release": "public references only",
+      "related_publication_ids": [
+        "grantmaking-reflection-hub",
+        "complaints-escalation-course",
+        "narrative-sovereignty-toolkit"
+      ]
     },
     {
       "id": "paired-inclusive-research-dissemination",
@@ -1946,6 +1951,91 @@
       "notes": "Staged illustrated editorial structure, recurring section design and writing prompts. Artist biography includes poetry and performance claims; specific award details still unverified. No exclusive layout or photo authorship claim.",
       "public_release": "metadata and original source link only; no redistribution",
       "source_url": "https://www.psyched.education/media/website_pages/business-classroom/EduPsyched-Guides-Resources-to-revenue-roadmap-starter-guide.-book-courses-resources-tools.pdf"
+    },
+    {
+      "public_release": "bibliographic metadata and original source link only",
+      "id": "researchgate-asylum-detention-presentation",
+      "title": "Psychosocial Impact of detaining asylum seekers in Australia",
+      "discipline": "research communication / public-facing presentation design",
+      "date": "June 2021 (ResearchGate metadata)",
+      "credit": "Sarah Ailish McLoughlin — named author and uploader; ResearchGate repeats same name; no inference of a second distinct author",
+      "collection": "creative-research",
+      "evidence": "public ResearchGate record inspected in browser; matching source-owned archived PDF located and text inspected",
+      "source_url": "https://www.researchgate.net/publication/392334962_Psychosocial_Impact_of_detaining_asylum_seekers_in_Australia",
+      "doi": "10.13140/RG.2.2.36190.96327",
+      "notes": "Presentation synthesises research about detention, public intervention and helping behaviour; archived slide text shows structured multilevel framing, place attachment and community interventions. Date is provider metadata, not independently verified presentation event date. No peer review, publication venue, new empirical study or sole illustration credit inferred."
+    },
+    {
+      "public_release": "bibliographic metadata and original source link only",
+      "id": "researchgate-coded-authorship",
+      "title": "Coded Authorship: An Irish Framework for Semantic Sovereignty",
+      "discipline": "conceptual research / cultural authorship and creative publishing",
+      "date": "July 2025 (ResearchGate metadata)",
+      "credit": "Sarah Ailish McLoughlin — named author; repeated identical name on listing, no second distinct author inferred",
+      "collection": "creative-research",
+      "evidence": "public preprint listing and named author checked; full text not available",
+      "source_url": "https://www.researchgate.net/publication/393449535_Coded_Authorship_An_Irish_Framework_for_Semantic_Sovereignty",
+      "notes": "Related cultural and conceptual writing evidence; title and metadata only. No claims about argument, peer review or empirical validation."
+    },
+    {
+      "public_release": "bibliographic metadata and original source link only",
+      "id": "researchgate-ai-executive-scaffolding",
+      "title": "AI as Executive Function Scaffolding: A Neurodivergent-Led Case Study in Digital Advocacy Transformation",
+      "discipline": "practice-related research / creative technology",
+      "date": "February 2025 (provider listing; chronology unresolved)",
+      "credit": "Sarah Ailish McLoughlin — named author; repeated same displayed name not separate contributor",
+      "collection": "creative-research",
+      "evidence": "public ResearchGate research listing and abstract checked; DOI displayed",
+      "source_url": "https://www.researchgate.net/publication/393006417_AI_as_Executive_Function_Scaffolding_A_Neurodivergent-Led_Case_Study_in_Digital_Advocacy_Transformation",
+      "doi": "10.13140/RG.2.2.26047.21923",
+      "notes": "Exploratory case-study abstract links AI and neurodivergent advocacy workflows. Abstract reports a 2006–2026 data period despite February 2025 metadata; version, data chronology and methods need reconciliation. No peer-review or causal effectiveness claim."
+    },
+    {
+      "public_release": "bibliographic metadata and original source link only",
+      "id": "grantmaking-reflection-hub",
+      "title": "Grantmaking for Systems Change — Grantmaking Reflection Hub",
+      "discipline": "symbolic learning design / digital publishing",
+      "date": "2025 source copyright; exact publication date unresolved",
+      "credit": "Sarah Ailish McLoughlin — named creator; Strategic Self-Advocacy ecosystem — source publication context",
+      "collection": "publishing",
+      "evidence": "public creator attribution, roadmap and availability status checked",
+      "source_url": "https://www.mcloughlin.world/equitablefutures/grantmaking-reflection-hub/",
+      "notes": "Named creator; four-part public roadmap and design for symbolic, self-paced participation. Source lists course access; no class entry, course contents, delivery, credentials or actual outcomes verified.",
+      "availability": "Public landing page describes freely available course.",
+      "rights": "Source describes McLoughlin Charter / Strategic Self-Advocacy licence; no republication, extraction or blanket reuse permission inferred."
+    },
+    {
+      "public_release": "bibliographic metadata and original source link only",
+      "id": "complaints-escalation-course",
+      "title": "Complaints Escalation Course",
+      "discipline": "symbolic learning design / digital publishing",
+      "date": "2025 source copyright; exact publication date unresolved",
+      "credit": "Sarah Ailish McLoughlin — named creator; Strategic Self-Advocacy ecosystem — source publication context",
+      "collection": "publishing",
+      "evidence": "public creator attribution, roadmap and availability status checked",
+      "source_url": "https://www.mcloughlin.world/equitablefutures/complaints-escalation-course/",
+      "notes": "Named creator; four-part public roadmap with reflective templates, visual pathway mapping and protected participation. Source forbids extraction or AI replication; no materials copied or classroom accessed.",
+      "availability": "Public landing page describes freely available course.",
+      "rights": "Source describes McLoughlin Charter / Strategic Self-Advocacy licence; no republication, extraction or blanket reuse permission inferred."
+    },
+    {
+      "public_release": "bibliographic metadata and original source link only",
+      "id": "narrative-sovereignty-toolkit",
+      "title": "Narrative Sovereignty Toolkit",
+      "discipline": "symbolic learning design / digital publishing",
+      "date": "2025 source copyright; exact publication date unresolved",
+      "credit": "Sarah Ailish McLoughlin — named creator; Strategic Self-Advocacy ecosystem — source publication context",
+      "collection": "publishing",
+      "evidence": "public creator attribution, roadmap and availability status checked",
+      "source_url": "https://www.mcloughlin.world/equitablefutures/narrative-sovereignty-toolkit/",
+      "notes": "Named creator; five-part public roadmap for narrative control, attribution and storytelling. Source says in development / waitlist; no delivery or complete toolkit inferred.",
+      "availability": "Public concept and waitlist; development status as displayed.",
+      "rights": "Source describes McLoughlin Charter / Strategic Self-Advocacy licence; no republication, extraction or blanket reuse permission inferred.",
+      "related_lead": {
+        "title": "Policy Toolkit",
+        "url": "https://www.mcloughlin.world/equitablefutures/policy-toolkit/",
+        "status": "Public related page; base templates and examples marked coming soon; individual creator credit not shown; not counted as additional confirmed work."
+      }
     }
   ],
   "retail_editions": [
@@ -2189,6 +2279,11 @@
       "id": "strategic-advocacy-about",
       "url": "https://www.strategicadvocacy.com.au/about/",
       "status": "source-owned public provider page and research navigation checked; not sole authorship of every resource; Archive Based Authorship Framework page is a placeholder, not a verified publication."
+    },
+    {
+      "id": "researchgate-author-publication",
+      "url": "https://www.researchgate.net/publication/392334962_Psychosocial_Impact_of_detaining_asylum_seekers_in_Australia",
+      "status": "named author/uploader on June 2021 presentation; further named-author records recovered through existing source directory; no verified profile citation metrics or peer-review inference."
     }
   ],
   "recognition": [
@@ -2207,6 +2302,13 @@
       "issuer": "Brainz Magazine",
       "status": "named recognition entry shown on publisher profile; year not stated on profile; not an arts fellowship or grant",
       "year": null
+    }
+  ],
+  "discovery_leads": [
+    {
+      "id": "nla-10155908",
+      "url": "https://catalogue.nla.gov.au/catalog/10155908",
+      "status": "Artist-supplied National Library catalogue identifier; record inaccessible through web and browser; title, contributor roles, edition and relationship to existing books unverified. Retain as discovery lead, not count as new publication."
     }
   ]
 }
