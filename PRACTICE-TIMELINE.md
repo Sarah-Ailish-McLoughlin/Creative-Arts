@@ -7,6 +7,8 @@
 | 2006–2008 | Encircle assistant coordination | CV history; cultural authority retained |
 | 2008 | Garment archive photographs | File modification dates verified; creation and maker pending |
 | 2015–2020 | Sibling Rivalry / vocal performance | CV history; gig archive dates 2019–2021 not performance dates |
+| 2019 (filename dating lead) | Pop-art book spreads, graphic illustration and satire | Five supplied photographs; artist-confirmed authorship; exhibition particulars pending |
+| Date unconfirmed | Pixel-art canvas studies | Two supplied photographs; artist-confirmed authorship |
 | 2019–2023 | High Shine, recording and performance files | Archive metadata |
 | 2021–2022 | Team Musicare | Existing dossier summarises supervisor reference |
 | 2022–2023 | Independent songwriting and reported EP; podcast files | CV and archive metadata; release unconfirmed |

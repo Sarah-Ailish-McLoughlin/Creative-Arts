@@ -141,12 +141,90 @@
       "id": "pop-art-exhibition",
       "title": "Pop art exhibition collection",
       "discipline": "visual art",
-      "date": "archive modified 2023",
-      "credit": "unconfirmed per work",
-      "evidence": "archive metadata verified",
-      "notes": "34 immediate entries; exhibition title, venue, date and displayed works require verification.",
+      "date": "Five supplied photographs have filenames indicating 23 September 2019; original work dates and exhibition event details unconfirmed.",
+      "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
+      "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
+      "notes": "Five supplied photographs document two book spreads and three hand-rendered graphic compositions. The 34-item archive is not individually verified. Referenced commercial/third-party imagery retains underlying rights.",
       "collection": "visual",
-      "public_release": "metadata only; artwork/sample release not established"
+      "public_release": "metadata only; artwork/sample release not established",
+      "visual_evidence": [
+        {
+          "id": "pop-reality-spread",
+          "label": "The Reality… — collage spread",
+          "description": "Mixed-media book spread juxtaposing domestic objects, garment imagery, washing-machine motifs and comic-style figures.",
+          "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
+          "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
+          "date_basis": "filename indicates 2019-09-23",
+          "release": "private evidence; no public image release"
+        },
+        {
+          "id": "pop-sequential-book",
+          "label": "Sequential pop-art book spread (descriptive title)",
+          "description": "A two-page strip sequence alternating fragmented monochrome imagery and colour pop-art panels.",
+          "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
+          "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
+          "date_basis": "filename indicates 2019-09-23",
+          "release": "private evidence; no public image release"
+        },
+        {
+          "id": "pop-bam",
+          "label": "BAM and the Dirt Is Gone",
+          "description": "Hand-rendered comic-style starburst and advertising phrase, in red, yellow and blue.",
+          "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
+          "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
+          "date_basis": "filename indicates 2019-09-23",
+          "release": "private evidence; no public image release"
+        },
+        {
+          "id": "pop-cropped-portrait",
+          "label": "Cropped portrait (descriptive title)",
+          "description": "Graphic portrait of the lower face and neck, bold outlines, colour blocks and dotted garment.",
+          "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
+          "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
+          "date_basis": "filename indicates 2019-09-23",
+          "release": "private evidence; no public image release"
+        },
+        {
+          "id": "pop-memory",
+          "label": "You're Remembering It All Wrong!",
+          "description": "Hand-rendered pop-art portrait with glasses, colourful hair and a thought bubble; the text foregrounds contested memory.",
+          "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
+          "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
+          "date_basis": "filename indicates 2019-09-23",
+          "release": "private evidence; no public image release"
+        }
+      ]
+    },
+    {
+      "id": "pixel-art-canvases",
+      "title": "Pixel-art canvas studies",
+      "discipline": "visual art / painting / popular culture",
+      "date": "creation and photograph dates unconfirmed",
+      "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
+      "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
+      "notes": "Two supplied photographs document artist-made canvases referencing Ms. Pac-Man and Pac-Man imagery. Artist ownership of the physical works does not establish rights to the game characters.",
+      "collection": "visual",
+      "public_release": "descriptive metadata only; image permissions not established",
+      "visual_evidence": [
+        {
+          "id": "pixel-bow",
+          "label": "Pixel-art figure with bow (descriptive title)",
+          "description": "Square canvas of a yellow pixelated figure with a red bow, referencing Ms. Pac-Man.",
+          "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
+          "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
+          "date_basis": "unconfirmed",
+          "release": "private evidence; no public image release"
+        },
+        {
+          "id": "pixel-ghost",
+          "label": "Pixel-art red ghost (descriptive title)",
+          "description": "Square canvas depicting a red pixelated ghost, referencing Pac-Man.",
+          "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
+          "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
+          "date_basis": "unconfirmed",
+          "release": "private evidence; no public image release"
+        }
+      ]
     },
     {
       "id": "art-studio-satire",

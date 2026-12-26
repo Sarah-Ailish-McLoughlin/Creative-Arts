@@ -1,6 +1,6 @@
 # Selected works and collection leads
 
-This is a descriptive portfolio, not an unrestricted sample archive. The first three entries have explicit document credits; the other entries identify practice evidence or candidates for further verification. Private sources and masters remain in their owning systems.
+This is a descriptive portfolio, not an unrestricted sample archive. The first three entries have explicit document credits. The selected visual works have artist-confirmed authorship and supplied photographic evidence; other entries identify practice evidence or candidates for further verification. Private sources and masters remain in their owning systems.
 
 | Work / evidence | Attribution | Evidence status |
 | --- | --- | --- |
@@ -16,7 +16,8 @@ This is a descriptive portfolio, not an unrestricted sample archive. The first t
 | [Live performance and High Shine](collections/music.md) | Sarah — reported vocalist; venue, band and photo credits pending | archive metadata and dossier |
 | [Team Musicare](collections/music.md) | Sarah — music mentor and house vocalist; other artists retain authorship | existing dossier summarises independent reference |
 | [Abstract expressionism collection](collections/visual.md) | unconfirmed per work | archive metadata verified |
-| [Pop art exhibition collection](collections/visual.md) | unconfirmed per work | archive metadata verified |
+| [Pop art exhibition collection](collections/visual.md) | Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026) | Five supplied photographs; filename dating lead 23 September 2019 |
+| [Pixel-art canvas studies](collections/visual.md) | Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026) | Two supplied photographs; dates unconfirmed |
 | [Art studio and satire collections](collections/visual.md) | unconfirmed per work | archive metadata verified |
 | [Dressmaking and textile design](collections/textile.md) | unconfirmed per garment and photograph | archive metadata verified |
 | [Podcast recording archive](collections/sound.md) | speaker, producer and editor credits pending | archive metadata verified |
