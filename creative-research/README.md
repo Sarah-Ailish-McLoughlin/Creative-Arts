@@ -11,3 +11,27 @@ Research methods, engineering proofs and organisational resources are not indivi
 ## Paired Inclusive Research Dissemination (PIRD)
 
 Sarah Ailish McLoughlin's authored method is publicly presented by The Index Line in two co-equal forms: [scholarly concept note](https://www.strategicadvocacy.com.au/academic-foundation/paired-inclusive-research-dissemination-pird/) (DOI 10.5281/zenodo.17946324) and [Easy Read companion](https://www.strategicadvocacy.com.au/academic-foundation/paired-inclusive-research-dissemination-pird-easy-read/) (DOI 10.5281/zenodo.17946435). This provides concrete evidence of experimental publishing and archival authorship design, rather than a hypothetical future practice. Preserve both forms as a single contribution with two publication identities. DOI resolution and peer review are unverified; missing icon placeholders observed on the companion page. No accessibility certification or empirical validation inferred.
+
+## Digital knowledge design and semantic publishing
+
+[McLoughlin.world About](https://www.mcloughlin.world/about/) identifies Sarah as creator and steward. It documents a publishing practice that pairs human-readable material with machine-readable representations. The [SSA Ontology v0.1.0 release](https://www.mcloughlin.world/glossaries/ssa-lexicon/releases/) is dated 29 July 2026, with 93 concept pages and 17 schemes. The [ontology](https://www.mcloughlin.world/glossaries/ssa-lexicon/) and [download inventory](https://www.mcloughlin.world/glossaries/ssa-lexicon/downloads/) document the public test release, not completion of semantic relationships or a count of individual artworks. The ontology page states CC BY 4.0; source-specific attribution remains authoritative. Release files were not independently validated.
+
+The [Taxonomy for Recognising Extraction](https://www.mcloughlin.world/glossaries/taxonomy-for-recognising-extraction/) has a named-author suggested citation and is publicly labelled draft v0.1.0. It is an example of conceptual vocabulary design; it is not a verified legal determination.
+
+### Authored public theoretical frameworks
+
+| Framework | Source attribution and scope |
+| --- | --- |
+| [Digital Systems Theory](https://www.strategicadvocacy.com.au/academic-foundation/digital-systems-theory/) | Sarah Ailish McLoughlin — author; public concept/framework page, date not displayed. |
+| [Algorithmic System Criticism](https://www.strategicadvocacy.com.au/academic-foundation/algorithmic-system-criticism/) | Sarah Ailish McLoughlin — author; The Index Line — publisher; public concept/framework page, date not displayed. |
+| [Critical Neurodivergent Studies](https://www.strategicadvocacy.com.au/academic-foundation/critical-neurodivergent-studies/) | Sarah Ailish McLoughlin — author; The Index Line — publisher; public concept/framework page, date not displayed. |
+| [Extractive Economy Theory](https://www.strategicadvocacy.com.au/academic-foundation/extractive-economy-theory/) | Sarah Ailish McLoughlin — author; The Index Line — publisher; public concept/framework page, date not displayed. |
+| [Neurodivergent Pattern Recognition](https://www.strategicadvocacy.com.au/academic-foundation/neurodivergent-pattern-recognition/) | Sarah Ailish McLoughlin — author; The Index Line — publisher; public concept/framework page, date not displayed. |
+
+[Semantic Warfare Theory](https://www.strategicadvocacy.com.au/academic-foundation/semantic-war-theory/) explicitly names Sarah as author and links its description to UNARMED; recorded as a related framework, not a new book or duplicate work. These sources establish public named attribution, not external peer review, empirical validation or separate artistic exhibition.
+
+### Scholarly identity links
+
+- [Google Scholar](https://scholar.google.com/citations?user=G0EXecYAAAAJ&hl=en) — artist-supplied link; automated access blocked. No publication list, citation metrics or author identity independently verified from Scholar.
+- [ORCID](https://orcid.org/0009-0007-8026-9550) — identifier shown on the provider's Digital Systems Theory and Algorithmic System Criticism pages; direct profile retrieval unavailable.
+- [Existing PhilPapers record](https://philpapers.org/rec/MCLMIM) — previously checked concept note.

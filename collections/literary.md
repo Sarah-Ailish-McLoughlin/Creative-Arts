@@ -104,9 +104,15 @@ The [Brethna collection index](https://www.mcloughlin.world/brethna/) lists 24 e
 
 ### The Brethna and the Broken Schema
 
-Two individually checked entries identify this series; wider scope and publication dates remain unresolved:
+Six individually checked pages identify this series; wider scope, individual bylines and publication dates remain unresolved:
 
 - [Glossaries That Bleed: Legal Commentary from the Protocol Layer](https://www.mcloughlin.world/news/glossaries-that-bleed/)
 - [Preconditions as Poetics: A Lexicon of Semantic Sovereignty](https://www.mcloughlin.world/news/preconditions-as-poetics/)
+- [The Ontology of Refusal: A Speculative Essay](https://www.mcloughlin.world/news/ontology-of-refusal/)
+- [The Brethna and the Broken Schema](https://www.mcloughlin.world/news/the-brethna-and-the-broken-schema/)
+- [When the Platform Forgets Me: Poetics of Machine-Legible Memory](https://www.mcloughlin.world/news/when-the-platform-forgets-me/)
+- [What Happens When Two Incompatible Glossaries Meet?](https://www.mcloughlin.world/news/two-incompatible-glossaries/)
+
+These are catalogue links, not reproduced texts; the series retains its source rights and attribution requirements.
 
 [Back to selected works](../SELECTED-WORKS.md) · [Credits](../CREDITS.md)

@@ -17,6 +17,8 @@
 | 2025 | Index Line collaborative publications | Copyright and framework attribution verified in documents |
 | 26 July 2025 | Brethna cultural and conceptual writing collection, 24 indexed entries | Public collection dates verified; creator/steward context; individual bylines unresolved |
 | 2025 | V-SAP and Advocacy Milestones | Provider publication details credit Sarah as creator and project leader; sources in publishing collection |
+| 29 July 2026 | SSA Ontology v0.1.0 | Public dated test release; 93 concepts and 17 schemes; semantic relationships incomplete |
+| Public by 26 Dec 2026 | Taxonomy for Recognising Extraction; authored framework pages; Connectivity Confidence Toolkit announcement | Draft / public web framework / collaborative announcement; exact dates unresolved |
 | Public by 26 Dec 2026 | Margins & Voices V05 nine zines/workbooks, separate 47-icon collection | Source manifest creator metadata and public publication README; original creation dates and item-level icon credits unresolved |
 | 2026 onwards | Accessible creative practice, creative research and community arts | Existing programme and practice evidence; distinguish individual and organisational roles |
 

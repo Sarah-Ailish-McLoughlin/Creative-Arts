@@ -28,7 +28,7 @@ Accessibility is not simply an adjustment made after a work is finished. It is a
 - [Selected works and collections](SELECTED-WORKS.md) · [Machine-readable catalogue](portfolio.json)
 - [Attribution and permissions](CREDITS.md) · [Creative research](creative-research/README.md) · [Accessible publishing](accessible-publishing/README.md) · [Community arts](community-arts/README.md)
 
-The catalogue includes seven artist-approved public photographs of selected visual works, a source-linked [bibliography of published books and 14 Kindle listings](PUBLICATIONS.md), [23 selected public essays, magazine contributions and commentary pieces](collections/literary.md#public-essays-commentary-and-creative-nonfiction), a [PhilPapers-indexed concept note](creative-research/README.md#meaning-integrity-model-concept-note), [applied toolkit design evidence](accessible-publishing/README.md#applied-accessible-visual-communication--edulinked-free-toolkits), [nine source-attributed zine and workbook publications](collections/publishing.md#margins--voices--original-accessible-zine-publications), [experimental cultural writing collections](collections/literary.md#experimental-cultural-and-conceptual-writing--mcloughlinworld), and historical evidence or candidate works. Private archive links, unreleased masters and unrelated personal records are excluded. [Selected visual practice](collections/visual.md) documents the pop-art book spreads, hand-rendered graphic compositions and pixel-art canvases.
+The catalogue includes seven artist-approved public photographs of selected visual works, a source-linked [bibliography of published books and 14 Kindle listings](PUBLICATIONS.md), [23 selected public essays, magazine contributions and commentary pieces](collections/literary.md#public-essays-commentary-and-creative-nonfiction), a [PhilPapers-indexed concept note](creative-research/README.md#meaning-integrity-model-concept-note), [applied toolkit design evidence](accessible-publishing/README.md#applied-accessible-visual-communication--edulinked-free-toolkits), [nine source-attributed zine and workbook publications](collections/publishing.md#margins--voices--original-accessible-zine-publications), [experimental cultural writing collections](collections/literary.md#experimental-cultural-and-conceptual-writing--mcloughlinworld), a [dated semantic publishing release and named-author conceptual research catalogue](creative-research/README.md#digital-knowledge-design-and-semantic-publishing), and historical evidence or candidate works. Private archive links, unreleased masters and unrelated personal records are excluded. [Selected visual practice](collections/visual.md) documents the pop-art book spreads, hand-rendered graphic compositions and pixel-art canvases.
 
 ## Artistic practice and career development
 
@@ -87,6 +87,10 @@ Individual artistic practice, collaborative practice and organisational delivery
 ## Plain-language summary
 
 I make and work with words, pictures, sound and digital media. I explore how people can tell their own stories and share creative work in different ways. I use accessible publishing and design to make creative participation possible for more people. I also research how these creative forms and technologies work.
+
+## Public research identities
+
+[McLoughlin.world](https://www.mcloughlin.world/about/) is the source-owned public publishing platform, alongside The Index Line and [public research references](creative-research/README.md). [Google Scholar](https://scholar.google.com/citations?user=G0EXecYAAAAJ&hl=en) is an artist-supplied profile link; its entries could not be independently retrieved. [ORCID](https://orcid.org/0009-0007-8026-9550) is provider-listed and direct profile verification is pending.
 
 ## Portfolio use and attribution
 

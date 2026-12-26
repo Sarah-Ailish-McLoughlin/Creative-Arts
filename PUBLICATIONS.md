@@ -58,6 +58,14 @@ See [literary arts — public essays](collections/literary.md#public-essays-comm
 - [Paired Inclusive Research Dissemination](creative-research/README.md#paired-inclusive-research-dissemination-pird) — scholarly/Easy Read companion pair, separate DOI identities, one intellectual contribution.
 - [McLoughlin.world cultural and experimental writing collections](collections/literary.md#experimental-cultural-and-conceptual-writing--mcloughlinworld) — collection-level provenance, individual bylines unresolved.
 
+## Additional public research and design records
+
+- [Strategic Self-Advocacy Ontology v0.1.0](https://www.mcloughlin.world/glossaries/ssa-lexicon/releases/) — 29 July 2026, public test release; versioned digital publication distinct from the hosting platform.
+- [Taxonomy for Recognising Extraction](https://www.mcloughlin.world/glossaries/taxonomy-for-recognising-extraction/) — draft v0.1.0, named author; date not displayed.
+- [Five named-author conceptual frameworks](creative-research/README.md#authored-public-theoretical-frameworks) — framework pages, not additional book editions or verified peer-reviewed papers.
+- [Connectivity Confidence Toolkit](https://www.linkedin.com/posts/sarahailishmcloughlin_accessible-connectivity-communication-toolkit-activity-7442733267579056128-KODT) — public collaborative design announcement; DOI 10.5281/zenodo.19227983 as posted, deposit and complete credits unverified.
+- [Scholarly identity links and retrieval limits](creative-research/README.md#scholarly-identity-links).
+
 ## Collaborative editions and unresolved bibliographic relationships
 
 - The Index Line — Zine Copyright Manifesto (2025): copyright declaration lists Sarah Ailish McLoughlin and co-authors, The Index Line imprint, with framework credit to Sylvia Anne-Marie McLoughlin. Printed ISBN 9781923549012.
