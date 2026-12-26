@@ -51,6 +51,13 @@ See [literary arts — public essays](collections/literary.md#public-essays-comm
 
 [Meaning Integrity Model Concept Note](https://philpapers.org/rec/MCLMIM), Sarah Ailish McLoughlin, PhilPapers record MCLMIM. The index links [DOI 10.5281/zenodo.17906875](https://doi.org/10.5281/zenodo.17906875); direct resolution unavailable during retrieval; publication date and version not confirmed. This is an indexed concept note, not verified peer-reviewed research. [Creative research context](creative-research/README.md).
 
+## Additional source-owned publications and collections
+
+- [Nine Margins & Voices V05 creator-attributed zines and workbooks](collections/publishing.md#margins--voices--original-accessible-zine-publications) — source IDs MV-LEARN-001 through MV-LEARN-009.
+- [V-SAP and Advocacy Milestones](collections/publishing.md#additional-original-publishing-designs) — visual communication/presentation publications with provider-listed DOI references.
+- [Paired Inclusive Research Dissemination](creative-research/README.md#paired-inclusive-research-dissemination-pird) — scholarly/Easy Read companion pair, separate DOI identities, one intellectual contribution.
+- [McLoughlin.world cultural and experimental writing collections](collections/literary.md#experimental-cultural-and-conceptual-writing--mcloughlinworld) — collection-level provenance, individual bylines unresolved.
+
 ## Collaborative editions and unresolved bibliographic relationships
 
 - The Index Line — Zine Copyright Manifesto (2025): copyright declaration lists Sarah Ailish McLoughlin and co-authors, The Index Line imprint, with framework credit to Sylvia Anne-Marie McLoughlin. Printed ISBN 9781923549012.

@@ -14,6 +14,8 @@ External publication role: [Brainz Magazine Senior Level Executive Contributor](
 
 Conceptual research: [Meaning Integrity Model Concept Note](https://philpapers.org/rec/MCLMIM), PhilPapers MCLMIM, indexed author record (not verified peer-reviewed). Applied design practice: [EduLinked Free Toolkits](https://www.edulinked.com.au/free-toolkit/), a collectively produced public accessible communication and publishing portfolio.
 
+Additional source-attributed publishing practice: nine [Margins & Voices zine and workbook publications](collections/publishing.md#margins--voices--original-accessible-zine-publications) (public V05 release; original creation dates unverified); V-SAP and Advocacy Milestones (2025); PIRD paired scholarly and Easy Read publication; [McLoughlin.world](https://www.mcloughlin.world/about/) creator and steward, including the 24-entry Brethna and sampled experimental glossary-as-genre series (individual bylines not displayed). These demonstrate established creative information design and experimental publishing alongside original writing. Full source credits and publication qualifications are retained.
+
 Selected credited writing: Versioned Silence (composition date unresolved); collaborative publications: The Index Line — Zine Copyright Manifesto and Lived Experience Glossary — Metadata Protected Edition (2025).
 
 Historical nomination, poetry recognition, anthology publication and artwork commission claims in the existing draft CV need primary-source corroboration; not included as verified achievements. Archive dates and professional qualifying years are not interchangeable. [Timeline](PRACTICE-TIMELINE.md) and [credits](CREDITS.md).

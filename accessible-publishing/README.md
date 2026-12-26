@@ -17,3 +17,10 @@ See [published books and bibliographic evidence](../PUBLICATIONS.md), [publishin
 The same page lists eight accessibility guides, each in PDF and Word: Easy Read guide; Large print guide; Which toolkit should I choose?; How to request a toolkit; Privacy and consent guide; Communication support card; Support worker and educator checklist; Auslan script and transcript. These are guides to the request page and process, not the complete toolkit packs. Full resources are requested for digital or physical delivery; no request was made in collecting this evidence. The listed Auslan script/transcript does not establish that an Auslan video has been produced. Individual file contents and edition credits were not inspected.
 
 This is an organisational design portfolio: EduLinked remains the public provider; Sarah's role as founder and learning systems architect establishes practice context, not exclusive authorship. Partners listed by the public page include Regional Tech Hub, Good Things Foundation, local and regional partners, and EduPsyched. Retain item-level author, illustrator, co-design and production credits. The source does not establish completion or distribution counts, effectiveness or compliance certification.
+
+## Established zine and multimodal publication evidence
+
+- [Nine creator-attributed zines and workbooks, Margins & Voices V05](../collections/publishing.md#margins--voices--original-accessible-zine-publications), with the separate 47-icon source collection and item-level credit boundary.
+- [V-SAP and Advocacy Milestones](../collections/publishing.md#additional-original-publishing-designs) — visual-symbolic communication and presentation design.
+- [PIRD scholarly and Easy Read pair](../creative-research/README.md#paired-inclusive-research-dissemination-pird) — one contribution, two co-equal expressions.
+- [McLoughlin.world](https://www.mcloughlin.world/about/) — source-owned digital publication and semantic knowledge design.

@@ -15,6 +15,9 @@
 | 2023–2025 | Manuscript development, visual art collections | Archive metadata; dates are modification dates |
 | July 2025 | UNARMED; Quantum Epistemology; Dictionary of Extractive Economies | Publication dates from supplied bibliographic record and public publication pages; [bibliography](PUBLICATIONS.md) |
 | 2025 | Index Line collaborative publications | Copyright and framework attribution verified in documents |
+| 26 July 2025 | Brethna cultural and conceptual writing collection, 24 indexed entries | Public collection dates verified; creator/steward context; individual bylines unresolved |
+| 2025 | V-SAP and Advocacy Milestones | Provider publication details credit Sarah as creator and project leader; sources in publishing collection |
+| Public by 26 Dec 2026 | Margins & Voices V05 nine zines/workbooks, separate 47-icon collection | Source manifest creator metadata and public publication README; original creation dates and item-level icon credits unresolved |
 | 2026 onwards | Accessible creative practice, creative research and community arts | Existing programme and practice evidence; distinguish individual and organisational roles |
 
 No uninterrupted professional-practice duration or specific fellowship eligibility is inferred.

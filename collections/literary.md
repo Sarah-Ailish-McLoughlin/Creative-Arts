@@ -69,4 +69,44 @@ These 17 selected publications carry Sarah Ailish McLoughlin's public byline. Th
 | [Designing Support Systems That Protect Your Self-Advocacy Energy](https://www.brainzmagazine.com/post/designing-support-systems-that-protect-your-self-advocacy-energy) | 2025-12-01 | reflective nonfiction and support design |
 | [Why Self-Advocacy Is the Number 1 Predictor of Success and How to Build It Strategically](https://www.brainzmagazine.com/post/why-self-advocacy-is-the-number-1-predictor-of-success-and-how-to-build-it-strategically) | 2025-08-22 | advocacy and professional commentary |
 
+## Experimental cultural and conceptual writing — McLoughlin.world
+
+The site [authorship and stewardship statement](https://www.mcloughlin.world/about/) identifies Sarah Ailish McLoughlin as creator and steward. Individual bylines were not visible in sampled pages; below are collection-level publication records, not additional verified sole-authored articles. The titles document literary and conceptual form, not independent verification of historical/legal claims.
+
+### Reading the Brethna Against the Extractor
+
+The [Brethna collection index](https://www.mcloughlin.world/brethna/) lists 24 entries dated 26 July 2025. Three individual pages were checked; remaining titles are index-level records.
+
+- Colonial Erasure, Contemporary Crisis
+- Why Colonialism Targeted the Brethna
+- The Stars Were Witnesses
+- When the Weather Nullified Law
+- [The Moon Signed It](https://www.mcloughlin.world/brethna/the-moon-signed-it/)
+- The Law Waited With You
+- [Silence Was an Author](https://www.mcloughlin.world/brethna/silence-was-an-author/)
+- You Could Gesture a Contract
+- Kin Loops, Not Ledgers
+- The Document Refused to Load
+- Semantic Survivance
+- [Poetic Recall Was Authorship](https://www.mcloughlin.world/brethna/poetic-recall-was-authorship/)
+- Fosterage Was a Legal Technology
+- Memory Was the Ledger
+- No Borders, Just Breach
+- You Swore With Your Body
+- The Satire Clause
+- Law in the Season
+- Dispute as Protocol, Not Punishment
+- The Archive Refused to Load
+- Glossaries With Multiple Authors
+- Why the Brethna Never Indexed Well
+- Of Honour-Price and Precedent Refusal
+- What is the brethna
+
+### The Brethna and the Broken Schema
+
+Two individually checked entries identify this series; wider scope and publication dates remain unresolved:
+
+- [Glossaries That Bleed: Legal Commentary from the Protocol Layer](https://www.mcloughlin.world/news/glossaries-that-bleed/)
+- [Preconditions as Poetics: A Lexicon of Semantic Sovereignty](https://www.mcloughlin.world/news/preconditions-as-poetics/)
+
 [Back to selected works](../SELECTED-WORKS.md) · [Credits](../CREDITS.md)

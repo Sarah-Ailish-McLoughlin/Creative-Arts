@@ -34,5 +34,9 @@ This is a descriptive portfolio, not an unrestricted sample archive. The first t
 | [Brainz Magazine contributions](collections/literary.md#brainz-magazine--executive-contributor) | Sarah Ailish McLoughlin — author; Brainz Magazine — publication | Six bylined articles |
 | [Meaning Integrity Model Concept Note](creative-research/README.md#meaning-integrity-model-concept-note) | Sarah Ailish McLoughlin — indexed author | PhilPapers MCLMIM; concept note, not proven peer-reviewed |
 | [EduLinked Free Toolkits](accessible-publishing/README.md#applied-accessible-visual-communication--edulinked-free-toolkits) | EduLinked — provider; Sarah — practice context; item-level credits retained | Public request page; five variants and eight guide families |
+| [Margins & Voices V05 zines and workbooks](collections/publishing.md#margins--voices--original-accessible-zine-publications) | Sarah — nine creator-attributed publications; icon authors unresolved; Ipswich City Council support acknowledged | Public release with nine stable publication IDs and 47 separate icons |
+| [Brethna and Broken Schema collections](collections/literary.md#experimental-cultural-and-conceptual-writing--mcloughlinworld) | Sarah — site creator/steward; individual bylines unresolved | 24 indexed entries and two checked articles of separate series |
+| [V-SAP and Advocacy Milestones](collections/publishing.md#additional-original-publishing-designs) | Sarah — creator/project leader; The Index Line — publisher | Two public 2025 design publication records |
+| [PIRD paired dissemination](creative-research/README.md#paired-inclusive-research-dissemination-pird) | Sarah — author; The Index Line — publisher | One contribution in two published forms |
 
 [Machine-readable catalogue](portfolio.json) · [Rights and credits](CREDITS.md)

@@ -28,7 +28,7 @@ Accessibility is not simply an adjustment made after a work is finished. It is a
 - [Selected works and collections](SELECTED-WORKS.md) · [Machine-readable catalogue](portfolio.json)
 - [Attribution and permissions](CREDITS.md) · [Creative research](creative-research/README.md) · [Accessible publishing](accessible-publishing/README.md) · [Community arts](community-arts/README.md)
 
-The catalogue includes seven artist-approved public photographs of selected visual works, a source-linked [bibliography of published books and 14 Kindle listings](PUBLICATIONS.md), [23 selected public essays, magazine contributions and commentary pieces](collections/literary.md#public-essays-commentary-and-creative-nonfiction), a [PhilPapers-indexed concept note](creative-research/README.md#meaning-integrity-model-concept-note), [applied toolkit design evidence](accessible-publishing/README.md#applied-accessible-visual-communication--edulinked-free-toolkits), and historical evidence or candidate works. Private archive links, unreleased masters and unrelated personal records are excluded. [Selected visual practice](collections/visual.md) documents the pop-art book spreads, hand-rendered graphic compositions and pixel-art canvases.
+The catalogue includes seven artist-approved public photographs of selected visual works, a source-linked [bibliography of published books and 14 Kindle listings](PUBLICATIONS.md), [23 selected public essays, magazine contributions and commentary pieces](collections/literary.md#public-essays-commentary-and-creative-nonfiction), a [PhilPapers-indexed concept note](creative-research/README.md#meaning-integrity-model-concept-note), [applied toolkit design evidence](accessible-publishing/README.md#applied-accessible-visual-communication--edulinked-free-toolkits), [nine source-attributed zine and workbook publications](collections/publishing.md#margins--voices--original-accessible-zine-publications), [experimental cultural writing collections](collections/literary.md#experimental-cultural-and-conceptual-writing--mcloughlinworld), and historical evidence or candidate works. Private archive links, unreleased masters and unrelated personal records are excluded. [Selected visual practice](collections/visual.md) documents the pop-art book spreads, hand-rendered graphic compositions and pixel-art canvases.
 
 ## Artistic practice and career development
 
@@ -133,7 +133,7 @@ The following structured summary is intended to support discovery and accurate r
     "authorship and attribution",
     "creative participation"
   ],
-  "practice_entities": ["The Index Line", "Margins & Voices", "Amplify Youth"],
+  "practice_entities": ["The Index Line", "Margins & Voices", "Amplify Youth", "McLoughlin.world"],
   "attribution_policy": "Preserve original individual, collaborative, organisational and cultural credits.",
   "eligibility_policy": "Do not classify as early career or infer years of qualifying professional practice from overall chronology. Assess scheme-specific requirements against evidence.",
   "publication_scope": "Public practice overview; no blanket licence over underlying works.",

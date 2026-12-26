@@ -1009,6 +1009,504 @@
           "EduPsyched"
         ]
       }
+    },
+    {
+      "id": "margins-voices-v05",
+      "title": "Margins & Voices — Ipswich Reflections, V05 Open Learning & Teaching Resource Library",
+      "discipline": "participatory arts / accessible zine publishing / visual communication",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator metadata for nine learning publications; Ipswich City Council Viva Cribb Bursary — funding acknowledgement; individual AAC icon creators not verified",
+      "evidence": "public publication README, V05 release README, manifest and rights record checked",
+      "notes": "Nine learning publications plus 47 AAC icons; manifest still contains prepublication status, superseded only for public repository availability by current publication README. No completed physical zine or printing, measured outcomes, reviewed AAC descriptions, heritage work authorship or participant authorship inferred.",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/publication/README.md",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_rights": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/RIGHTS.md",
+      "source_release": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/README.md",
+      "related_work_id": "amplify-youth",
+      "outputs": {
+        "learning_publications": [
+          "MV-LEARN-001",
+          "MV-LEARN-002",
+          "MV-LEARN-003",
+          "MV-LEARN-004",
+          "MV-LEARN-005",
+          "MV-LEARN-006",
+          "MV-LEARN-007",
+          "MV-LEARN-008",
+          "MV-LEARN-009"
+        ],
+        "aac_icons": {
+          "count": 47,
+          "ids": [
+            "MV-AAC-001",
+            "MV-AAC-002",
+            "MV-AAC-003",
+            "MV-AAC-004",
+            "MV-AAC-005",
+            "MV-AAC-006",
+            "MV-AAC-007",
+            "MV-AAC-008",
+            "MV-AAC-009",
+            "MV-AAC-010",
+            "MV-AAC-011",
+            "MV-AAC-012",
+            "MV-AAC-013",
+            "MV-AAC-014",
+            "MV-AAC-015",
+            "MV-AAC-016",
+            "MV-AAC-017",
+            "MV-AAC-018",
+            "MV-AAC-019",
+            "MV-AAC-020",
+            "MV-AAC-021",
+            "MV-AAC-022",
+            "MV-AAC-023",
+            "MV-AAC-024",
+            "MV-AAC-025",
+            "MV-AAC-026",
+            "MV-AAC-027",
+            "MV-AAC-028",
+            "MV-AAC-029",
+            "MV-AAC-030",
+            "MV-AAC-031",
+            "MV-AAC-032",
+            "MV-AAC-033",
+            "MV-AAC-034",
+            "MV-AAC-035",
+            "MV-AAC-036",
+            "MV-AAC-037",
+            "MV-AAC-038",
+            "MV-AAC-039",
+            "MV-AAC-040",
+            "MV-AAC-041",
+            "MV-AAC-042",
+            "MV-AAC-043",
+            "MV-AAC-044",
+            "MV-AAC-045",
+            "MV-AAC-046",
+            "MV-AAC-047"
+          ],
+          "creator_status": "unverified",
+          "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json"
+        }
+      },
+      "licence": "CC BY 4.0 applies to source-cleared original educational content only; third-party and family heritage rights excluded"
+    },
+    {
+      "id": "MV-LEARN-001",
+      "title": "Create Change workbook",
+      "discipline": "accessible zine / educational publishing / creative information design",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator as stated in V05 manifest; retain additional original item credits",
+      "evidence": "source manifest credits Sarah; corresponding text transcript recovered; PDF visual credit not separately audited",
+      "notes": "9 pages; Supplementary learning resource evidence; not proof of printing or direct Ipswich historical evidence",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/resources/learning/MV-LEARN-001--create-change-workbook.pdf",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_transcript": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/text/MV-LEARN-001--create-change-workbook.txt",
+      "source_sha256": "58816f9a5bffbefc2cff4f680f3eca0cfee5e7651357f646906e44ce9a612bac",
+      "related_work_id": "margins-voices-v05",
+      "licence": "CC BY 4.0 for covered original educational content only, source rights apply"
+    },
+    {
+      "id": "MV-LEARN-002",
+      "title": "EL-FREE-ZINES-01 — Start Here — v02 (1)",
+      "discipline": "accessible zine / educational publishing / creative information design",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator as stated in V05 manifest; retain additional original item credits",
+      "evidence": "source manifest credits Sarah; corresponding text transcript recovered; PDF visual credit not separately audited",
+      "notes": "4 pages; Supplementary learning resource evidence; not proof of printing or direct Ipswich historical evidence",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/resources/learning/MV-LEARN-002--el-free-zines-01-start-here-v02.pdf",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_transcript": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/text/MV-LEARN-002--el-free-zines-01-start-here-v02.txt",
+      "source_sha256": "0c1821f77f47a4b21559207271ae539a8d03c28fc9c0c8acf65cf1f6f5c1c294",
+      "related_work_id": "margins-voices-v05",
+      "licence": "CC BY 4.0 for covered original educational content only, source rights apply"
+    },
+    {
+      "id": "MV-LEARN-003",
+      "title": "EL-FREE-ZINES-02 — The Evolution of Voice — BOOKLET — v04 (1)",
+      "discipline": "accessible zine / educational publishing / creative information design",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator as stated in V05 manifest; retain additional original item credits",
+      "evidence": "source manifest credits Sarah; corresponding text transcript recovered; PDF visual credit not separately audited",
+      "notes": "8 pages; Supplementary learning resource evidence; not proof of printing or direct Ipswich historical evidence",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/resources/learning/MV-LEARN-003--el-free-zines-02-the-evolution-of-voice-booklet-v04.pdf",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_transcript": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/text/MV-LEARN-003--el-free-zines-02-the-evolution-of-voice-booklet-v04.txt",
+      "source_sha256": "b7579b6324acfa14c13ea68a4f22f8c9330f63a4d6c470cb4a98a76efa7a4422",
+      "related_work_id": "margins-voices-v05",
+      "licence": "CC BY 4.0 for covered original educational content only, source rights apply"
+    },
+    {
+      "id": "MV-LEARN-004",
+      "title": "EL-FREE-ZINES-04 — Your Voice Matters (1)",
+      "discipline": "accessible zine / educational publishing / creative information design",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator as stated in V05 manifest; retain additional original item credits",
+      "evidence": "source manifest credits Sarah; corresponding text transcript recovered; PDF visual credit not separately audited",
+      "notes": "6 pages; Supplementary learning resource evidence; not proof of printing or direct Ipswich historical evidence",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/resources/learning/MV-LEARN-004--el-free-zines-04-your-voice-matters.pdf",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_transcript": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/text/MV-LEARN-004--el-free-zines-04-your-voice-matters.txt",
+      "source_sha256": "51bb726ac3cf4ba3c30bd5c833036cf29ee865e7756676f8936a81d986035e89",
+      "related_work_id": "margins-voices-v05",
+      "licence": "CC BY 4.0 for covered original educational content only, source rights apply"
+    },
+    {
+      "id": "MV-LEARN-005",
+      "title": "Go Digital learning workbook",
+      "discipline": "accessible zine / educational publishing / creative information design",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator as stated in V05 manifest; retain additional original item credits",
+      "evidence": "source manifest credits Sarah; corresponding text transcript recovered; PDF visual credit not separately audited",
+      "notes": "10 pages; Supplementary learning resource evidence; not proof of printing or direct Ipswich historical evidence",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/resources/learning/MV-LEARN-005--go-digital-learning-workbook.pdf",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_transcript": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/text/MV-LEARN-005--go-digital-learning-workbook.txt",
+      "source_sha256": "da4d998f9a78b48edfca983953a4e4bf2745eb85c4bdd58635c59f5a25832e05",
+      "related_work_id": "margins-voices-v05",
+      "licence": "CC BY 4.0 for covered original educational content only, source rights apply"
+    },
+    {
+      "id": "MV-LEARN-006",
+      "title": "Make Your Own Zine workbook",
+      "discipline": "accessible zine / educational publishing / creative information design",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator as stated in V05 manifest; retain additional original item credits",
+      "evidence": "source manifest credits Sarah; corresponding text transcript recovered; PDF visual credit not separately audited",
+      "notes": "8 pages; Supplementary learning resource evidence; not proof of printing or direct Ipswich historical evidence",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/resources/learning/MV-LEARN-006--make-your-own-zine-workbook.pdf",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_transcript": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/text/MV-LEARN-006--make-your-own-zine-workbook.txt",
+      "source_sha256": "6ad438ac7f29ecadc03d94c240abd658e17a598776b19c3b10900e7e274b4bbd",
+      "related_work_id": "margins-voices-v05",
+      "licence": "CC BY 4.0 for covered original educational content only, source rights apply"
+    },
+    {
+      "id": "MV-LEARN-007",
+      "title": "Your Story, Your Rights workbook",
+      "discipline": "accessible zine / educational publishing / creative information design",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator as stated in V05 manifest; retain additional original item credits",
+      "evidence": "source manifest credits Sarah; corresponding text transcript recovered; PDF visual credit not separately audited",
+      "notes": "9 pages; Supplementary learning resource evidence; not proof of printing or direct Ipswich historical evidence",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/resources/learning/MV-LEARN-007--your-story-your-rights-workbook.pdf",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_transcript": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/text/MV-LEARN-007--your-story-your-rights-workbook.txt",
+      "source_sha256": "e2cf724b0c15884ed48fec52998785c93aff48ac5eb02047fda832ccdb89af66",
+      "related_work_id": "margins-voices-v05",
+      "licence": "CC BY 4.0 for covered original educational content only, source rights apply"
+    },
+    {
+      "id": "MV-LEARN-008",
+      "title": "Zines Changed the World learning guide (1)",
+      "discipline": "accessible zine / educational publishing / creative information design",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator as stated in V05 manifest; retain additional original item credits",
+      "evidence": "source manifest credits Sarah; corresponding text transcript recovered; PDF visual credit not separately audited",
+      "notes": "6 pages; Supplementary learning resource evidence; not proof of printing or direct Ipswich historical evidence",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/resources/learning/MV-LEARN-008--zines-changed-the-world-learning-guide.pdf",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_transcript": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/text/MV-LEARN-008--zines-changed-the-world-learning-guide.txt",
+      "source_sha256": "270ecbe88ea54dbc1e7f38509c45b3c714ac0d914a801d7e605684e79b6a0751",
+      "related_work_id": "margins-voices-v05",
+      "licence": "CC BY 4.0 for covered original educational content only, source rights apply"
+    },
+    {
+      "id": "MV-LEARN-009",
+      "title": "Zines for Everyone workbook",
+      "discipline": "accessible zine / educational publishing / creative information design",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator as stated in V05 manifest; retain additional original item credits",
+      "evidence": "source manifest credits Sarah; corresponding text transcript recovered; PDF visual credit not separately audited",
+      "notes": "10 pages; Supplementary learning resource evidence; not proof of printing or direct Ipswich historical evidence",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/resources/learning/MV-LEARN-009--zines-for-everyone-workbook.pdf",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_transcript": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/text/MV-LEARN-009--zines-for-everyone-workbook.txt",
+      "source_sha256": "b7782e672ac245c51ec53a95203b8ac26fbd8aa1668594f82825094a5f360601",
+      "related_work_id": "margins-voices-v05",
+      "licence": "CC BY 4.0 for covered original educational content only, source rights apply"
+    },
+    {
+      "id": "reading-brethna-against-extractor",
+      "title": "Reading the Brethna Against the Extractor — Brethna collection",
+      "discipline": "conceptual literature / cultural commentary / experimental nonfiction",
+      "date": "2025-07-26 (collection index dates)",
+      "collection": "literary",
+      "credit": "McLoughlin.world — published collection; Sarah Ailish McLoughlin — explicitly identified site creator and steward; individual author bylines not visible on sampled pages",
+      "evidence": "public collection index lists 24 dated entries; three article pages inspected and series title corroborated",
+      "notes": "Interprets Irish legal and oral traditions as conceptual writing on memory, authorship and digital systems. Historical/legal claims not independently validated; do not count 24 as independently verified sole-authored works.",
+      "source_url": "https://www.mcloughlin.world/brethna/",
+      "source_stewardship": "https://www.mcloughlin.world/about/",
+      "public_release": "catalogue and links only",
+      "indexed_entries": [
+        {
+          "title": "Colonial Erasure, Contemporary Crisis",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Why Colonialism Targeted the Brethna",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "The Stars Were Witnesses",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "When the Weather Nullified Law",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "The Moon Signed It",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/the-moon-signed-it/",
+          "verification": "individual page and index checked"
+        },
+        {
+          "title": "The Law Waited With You",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Silence Was an Author",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/silence-was-an-author/",
+          "verification": "individual page and index checked"
+        },
+        {
+          "title": "You Could Gesture a Contract",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Kin Loops, Not Ledgers",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "The Document Refused to Load",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Semantic Survivance",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Poetic Recall Was Authorship",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/poetic-recall-was-authorship/",
+          "verification": "individual page and index checked"
+        },
+        {
+          "title": "Fosterage Was a Legal Technology",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Memory Was the Ledger",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "No Borders, Just Breach",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "You Swore With Your Body",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "The Satire Clause",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Law in the Season",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Dispute as Protocol, Not Punishment",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "The Archive Refused to Load",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Glossaries With Multiple Authors",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Why the Brethna Never Indexed Well",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Of Honour-Price and Precedent Refusal",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "What is the brethna",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        }
+      ]
+    },
+    {
+      "id": "brethna-broken-schema",
+      "title": "The Brethna and the Broken Schema — experimental glossary-as-genre series",
+      "discipline": "experimental literary form / conceptual writing / lexicography",
+      "date": "publication dates unverified",
+      "collection": "literary",
+      "credit": "McLoughlin.world — publisher; Sarah Ailish McLoughlin — site creator and steward; individual bylines not visible",
+      "evidence": "two individual pages recovered and explicitly identify the series",
+      "notes": "Glossary-as-literary-genre and conceptual commentary. Series scope incomplete; historical and legal claims not independently assessed.",
+      "source_url": "https://www.mcloughlin.world/news/",
+      "source_stewardship": "https://www.mcloughlin.world/about/",
+      "public_release": "catalogue and source links only",
+      "indexed_entries": [
+        {
+          "title": "Glossaries That Bleed: Legal Commentary from the Protocol Layer",
+          "source_url": "https://www.mcloughlin.world/news/glossaries-that-bleed/",
+          "verification": "individual page checked; author byline not displayed"
+        },
+        {
+          "title": "Preconditions as Poetics: A Lexicon of Semantic Sovereignty",
+          "source_url": "https://www.mcloughlin.world/news/preconditions-as-poetics/",
+          "verification": "individual page checked; author byline not displayed"
+        }
+      ]
+    },
+    {
+      "id": "mcloughlin-world-knowledge-publishing",
+      "title": "McLoughlin.world — Public Knowledge Infrastructure",
+      "discipline": "experimental semantic publishing / digital information design",
+      "date": "public site observed 2026-12-26",
+      "collection": "publishing",
+      "credit": "Sarah Ailish McLoughlin — creator and steward explicitly stated by About page; retain individual source credits and licences",
+      "evidence": "public home, about, publications and glossaries pages checked",
+      "notes": "Public site reports 93 concepts, 17 glossaries/concept schemes and six open data formats. These are site-reported infrastructure counts, not individually audited artistic works. No blanket licence transfer or peer-review claim.",
+      "source_url": "https://www.mcloughlin.world/",
+      "source_stewardship": "https://www.mcloughlin.world/about/",
+      "source_publications": "https://www.mcloughlin.world/publications/",
+      "source_glossaries": "https://www.mcloughlin.world/glossaries/",
+      "public_release": "public references only"
+    },
+    {
+      "id": "paired-inclusive-research-dissemination",
+      "title": "Paired Inclusive Research Dissemination (PIRD): An Archival Authorship Method",
+      "discipline": "practice-based research / experimental accessible publishing",
+      "date": "source publication date unverified",
+      "collection": "creative-research",
+      "credit": "Sarah Ailish McLoughlin — author; The Index Line — publisher, both source pages",
+      "evidence": "paired public full scholarly concept note and Easy Read companion checked",
+      "notes": "Two co-equal forms of one intellectual contribution; separate DOI references, not two unrelated works. DOI links as listed by source; no independent deposit resolution, peer review or accessibility certification. Missing icon placeholders observed on Easy Read page.",
+      "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/paired-inclusive-research-dissemination-pird/",
+      "public_release": "bibliographic records and links only",
+      "editions": [
+        {
+          "format": "scholarly concept note",
+          "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/paired-inclusive-research-dissemination-pird/",
+          "doi": "10.5281/zenodo.17946324"
+        },
+        {
+          "format": "Easy Read companion",
+          "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/paired-inclusive-research-dissemination-pird-easy-read/",
+          "doi": "10.5281/zenodo.17946435"
+        }
+      ]
+    },
+    {
+      "id": "visual-symbolic-advocacy-protocol",
+      "title": "V-SAP: A Visual-Symbolic Advocacy Protocol for AAC-Friendly Advocacy",
+      "discipline": "visual communication / accessible creative technology / learning resource design",
+      "date": "2025",
+      "collection": "publishing",
+      "credit": "Sarah Ailish McLoughlin — creator and project leader; The Index Line — publisher; preserve other item contributors",
+      "evidence": "public provider's publication details checked",
+      "notes": "Public description lists visual flashcards, rights explainer, game-based symbol glossary, AAC scaffolds and design philosophy; source describes community participation, but full credits, content, efficacy and individual design assets were not audited.",
+      "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/v-sap-a-visual-symbolic-advocacy-protocol-for-aac-friendly-advocacy/",
+      "public_release": "bibliographic and design collection metadata only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publisher": "The Index Line",
+        "doi": "10.5281/zenodo.16759252",
+        "doi_status": "provider-listed reference, resolver not checked",
+        "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/v-sap-a-visual-symbolic-advocacy-protocol-for-aac-friendly-advocacy/"
+      }
+    },
+    {
+      "id": "advocacy-milestones-presentation",
+      "title": "Advocacy Milestones: Identifying Your Path in Advocacy",
+      "discipline": "visual information design / structured presentation",
+      "date": "2025",
+      "collection": "publishing",
+      "credit": "Sarah Ailish McLoughlin — creator and project leader; The Index Line — publisher",
+      "evidence": "public provider presentation/dataset record checked",
+      "notes": "Structured map of advocacy development; public description not independent validation of the framework or a completed artistic exhibition.",
+      "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/identifying-your-path-in-advocacy/",
+      "public_release": "bibliographic record and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publisher": "The Index Line",
+        "doi": "10.5281/zenodo.17138441",
+        "doi_status": "provider-listed reference, resolver not checked",
+        "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/identifying-your-path-in-advocacy/"
+      }
     }
   ],
   "retail_editions": [
@@ -1207,6 +1705,21 @@
       "id": "edulinked-public-toolkit",
       "url": "https://www.edulinked.com.au/free-toolkit/",
       "status": "public programme and accessible guide inventory verified; no sole authorship or completed delivery claim"
+    },
+    {
+      "id": "mcloughlin-world",
+      "url": "https://www.mcloughlin.world/about/",
+      "status": "public creator and stewardship statement checked"
+    },
+    {
+      "id": "margins-voices-publication",
+      "url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/publication/README.md",
+      "status": "existing public source repository; nine creator-attributed learning publications and 47 AAC icons"
+    },
+    {
+      "id": "strategic-advocacy-publication-source",
+      "url": "https://www.strategicadvocacy.com.au/academic-foundation/v-sap-a-visual-symbolic-advocacy-protocol-for-aac-friendly-advocacy/",
+      "status": "public resource metadata and author/publisher roles checked; DOI resolution unverified"
     }
   ],
   "recognition": [
