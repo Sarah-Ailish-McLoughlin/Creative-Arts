@@ -37,6 +37,38 @@ Sarah confirms making both artworks; dates, dimensions, material and photographe
 - Scope: 14 studio and 6 satire entries. Exclude reference images and other artists’ work.
 - Release: metadata only; artwork/sample release not established
 
+## Historical Instagram design archive
+
+The artist supplied nine historical Instagram and search-result screenshots on 26 December 2026, carrying the @edu.linked account and earlier EduPsyched branding. [Account reference](https://www.instagram.com/edu.linked/); live access, original dates, post permalinks and master files remain unresolved. The screenshots document a sustained visual communication practice but do not establish dates or individual ownership of all items. No full screenshot or image of a child/participant is republished.
+
+| Work or collection | Evidence and attribution |
+| --- | --- |
+| How to Support Your Child's Agency | Yellow-and-charcoal graphic with three hand-lettered lines; search result associates it with Sarah's named account. Original design master pending. |
+| Psychological Safety in the Workplace | Sarah's name appears on the graphic; charcoal/yellow safety-symbol composition. |
+| Historical educational infographic collection | EduPsyched / @edu.linked source branding; 15 distinct readable titles indexed below. Underlying template, image, quotation and individual credits pending. |
+| Historical visual learning supports | Mood meter and partial transition flashcard preview; individual graphics and icon attribution pending. |
+| Photography and creative participation | Account documents activities, music and art materials; The Aristocorns is described as another person's latest work; not Sarah's photograph by inference. |
+
+### Indexed infographic titles (historical archive evidence)
+
+- What is NDIS Support Coordination?
+- Our Guide to NDIS Consumables
+- Learned Helplessness in Children
+- Brief Guide to Autistic Masking
+- The Cycle of Stress
+- Tips to Support Neurodiverse Persons in the Workplace
+- 7 Pillars of Inclusion
+- Unhelpful Thinking Styles
+- Question Guide to Reasonable Adjustments for the Neurodiverse
+- Teach Your Kids to Love Reading
+- Ways to Grow Resilient Children
+- What Is My Child's Learning Style?
+- Obsessive Compulsive Disorder
+- Sensory Processing Disorder
+- Autism and Drowning — Future Focus
+
+Repeated tiles and colour variants are not counted twice. This is an archival design index, not a republication or verification of historical educational, health or statistical claims. Third-party imagery, cultural works, quoted material, family photographs and participant work retain their source credits and rights. See [accessible publishing](../accessible-publishing/README.md) and [participatory arts](community.md).
+
 ## Evidence and release
 
 Seven supplied photographs are shown in the [public artwork gallery](../gallery/README.md) with artist approval on 26 December 2026. The source photos are also bound to existing private fellowship evidence records. They document the works, rather than establish seven independently verified distinct works. Exhibition venue, formal artwork titles, dimensions, source-image rights and photographer credits still need checking. No unrelated personal records are published.

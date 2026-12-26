@@ -24,3 +24,9 @@ This is an organisational design portfolio: EduLinked remains the public provide
 - [V-SAP and Advocacy Milestones](../collections/publishing.md#additional-original-publishing-designs) — visual-symbolic communication and presentation design.
 - [PIRD scholarly and Easy Read pair](../creative-research/README.md#paired-inclusive-research-dissemination-pird) — one contribution, two co-equal expressions.
 - [McLoughlin.world](https://www.mcloughlin.world/about/) — source-owned digital publication and semantic knowledge design.
+
+## Historical public-facing design evidence
+
+[Instagram design archive](../collections/visual.md#historical-instagram-design-archive): artist-supplied former EduPsyched / @edu.linked graphics demonstrate recurring visual hierarchy, typography, pictographic communication, sequenced information and editorial layout. Original post dates, authors, templates and mastery/rights remain unverified. No claim to accessibility certification or clinical accuracy.
+
+[SSA Non-Verbal & AAC-Friendly Creative Arts Curriculum](https://zenodo.org/records/17907462), 2025, v1, DOI 10.5281/zenodo.17907462: Sarah Ailish McLoughlin, author; The Index Line, publisher. Archived public Zenodo listing confirms bibliographic metadata; live resolver unavailable. Proposed arts curriculum model, not delivery or peer review evidence.

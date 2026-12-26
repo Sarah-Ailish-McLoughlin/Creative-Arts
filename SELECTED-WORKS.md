@@ -41,5 +41,7 @@ This is a descriptive portfolio, not an unrestricted sample archive. The first t
 | [SSA Ontology v0.1.0 and Taxonomy for Recognising Extraction](creative-research/README.md#digital-knowledge-design-and-semantic-publishing) | Sarah — platform creator/steward and named taxonomy author; ontology credits remain source-owned | Dated test release 29 July 2026; draft taxonomy |
 | [Authored public conceptual frameworks](creative-research/README.md#authored-public-theoretical-frameworks) | Sarah — named author | Five public framework pages; related Semantic Warfare Theory linked to UNARMED, not counted again |
 | [Connectivity Confidence Toolkit](https://www.linkedin.com/posts/sarahailishmcloughlin_accessible-connectivity-communication-toolkit-activity-7442733267579056128-KODT) | Sarah — public announcement; collective credits retained | DOI as announced; complete credits and deposit unverified |
+| [Historical Instagram design archive](collections/visual.md#historical-instagram-design-archive) | Sarah — supplied older work; name/account evidence; original asset credits pending | Five grouped records, including participant-work context, 15 infographic titles and two visual learning-support leads; no screenshot redistribution |
+| [SSA Non-Verbal & AAC-Friendly Creative Arts Curriculum](https://zenodo.org/records/17907462) | Sarah — author; The Index Line — publisher | 2025 model, archived Zenodo listing and DOI 10.5281/zenodo.17907462; live resolver unavailable |
 
 [Machine-readable catalogue](portfolio.json) · [Rights and credits](CREDITS.md)

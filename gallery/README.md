@@ -45,3 +45,7 @@ Sarah Ailish McLoughlin confirmed her authorship and approved public portfolio d
 **Artist:** Sarah Ailish McLoughlin. **Date basis:** unconfirmed. Square canvas depicting a red pixelated ghost, referencing Pac-Man.
 
 [Visual practice](../collections/visual.md) · [Credits](../CREDITS.md) · [Portfolio](../README.md)
+
+## Historical social-media archive
+
+See the [descriptive Instagram archive](../collections/visual.md#historical-instagram-design-archive) for additional visual communication evidence. The nine supplied screenshots contain mixed material, including participant work and personal images; they are not copied into this public gallery.

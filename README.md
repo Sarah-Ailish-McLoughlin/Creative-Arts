@@ -88,6 +88,10 @@ Individual artistic practice, collaborative practice and organisational delivery
 
 I make and work with words, pictures, sound and digital media. I explore how people can tell their own stories and share creative work in different ways. I use accessible publishing and design to make creative participation possible for more people. I also research how these creative forms and technologies work.
 
+## Historical visual communication archive
+
+[Historical Instagram design evidence](collections/visual.md#historical-instagram-design-archive) covers graphic layouts, accessible visual learning supports and participatory creative contexts. Account-level evidence is distinct from individual design authorship, original asset rights and verified chronology. The archive is descriptive only; screenshots containing participants or mixed third-party material are not republished.
+
 ## Public research identities
 
 [McLoughlin.world](https://www.mcloughlin.world/about/) is the source-owned public publishing platform, alongside The Index Line and [public research references](creative-research/README.md). [Google Scholar](https://scholar.google.com/citations?user=G0EXecYAAAAJ&hl=en) is an artist-supplied profile link; its entries could not be independently retrieved. [ORCID](https://orcid.org/0009-0007-8026-9550) is provider-listed and direct profile verification is pending.

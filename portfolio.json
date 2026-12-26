@@ -1662,6 +1662,105 @@
       "source_url": "https://www.linkedin.com/posts/sarahailishmcloughlin_accessible-connectivity-communication-toolkit-activity-7442733267579056128-KODT",
       "doi": "10.5281/zenodo.19227983",
       "public_release": "public announcement metadata and link only"
+    },
+    {
+      "id": "instagram-child-agency-graphic",
+      "title": "How to Support Your Child's Agency",
+      "discipline": "graphic design / educational visual communication",
+      "credit": "Sarah Ailish McLoughlin — artist-supplied historical work, search result associates graphic with @edu.linked full-name profile; account-level attribution, original design master pending",
+      "notes": "Yellow title block, charcoal field and hand-lettered three-part layout. Source design not republished; no claim to sole authorship of underlying educational concepts.",
+      "date": "historical archive, original dates unverified",
+      "collection": "visual",
+      "evidence": "artist-supplied Instagram archive screenshots and search result captures, supplied 26 December 2026; underlying post permalinks and dates not recovered",
+      "source_url": "https://www.instagram.com/edu.linked/",
+      "public_release": "descriptive metadata only; full screenshots retained privately; live account retrieval unavailable"
+    },
+    {
+      "id": "instagram-psychological-safety-graphic",
+      "title": "Psychological Safety in the Workplace",
+      "discipline": "graphic design / editorial information design",
+      "credit": "Sarah Ailish McLoughlin — name visible on the graphic; original asset and full design credits pending",
+      "notes": "Charcoal and yellow graphic with safety-sign motif and textual hierarchy.",
+      "date": "historical archive, original dates unverified",
+      "collection": "visual",
+      "evidence": "artist-supplied Instagram archive screenshots and search result captures, supplied 26 December 2026; underlying post permalinks and dates not recovered",
+      "source_url": "https://www.instagram.com/edu.linked/",
+      "public_release": "descriptive metadata only; full screenshots retained privately; live account retrieval unavailable"
+    },
+    {
+      "id": "instagram-educational-infographic-series",
+      "title": "EduPsyched / EduLinked historical educational infographic collection",
+      "discipline": "editorial design / social media publishing / visual communication",
+      "credit": "EduPsyched / @edu.linked — account/brand source; Sarah supplied archive as her older work; individual authors, templates, photographers, quoted sources and designers unresolved",
+      "notes": "Distinct visible titles indexed, repeat tiles and colour variants consolidated; no educational/medical statistics or claims reproduced or validated. No claim to third-party photography, quotes or imagery.",
+      "indexed_entries": [
+        "What is NDIS Support Coordination?",
+        "Our Guide to NDIS Consumables",
+        "Learned Helplessness in Children",
+        "Brief Guide to Autistic Masking",
+        "The Cycle of Stress",
+        "Tips to Support Neurodiverse Persons in the Workplace",
+        "7 Pillars of Inclusion",
+        "Unhelpful Thinking Styles",
+        "Question Guide to Reasonable Adjustments for the Neurodiverse",
+        "Teach Your Kids to Love Reading",
+        "Ways to Grow Resilient Children",
+        "What Is My Child's Learning Style?",
+        "Obsessive Compulsive Disorder",
+        "Sensory Processing Disorder",
+        "Autism and Drowning — Future Focus"
+      ],
+      "date": "historical archive, original dates unverified",
+      "collection": "visual",
+      "evidence": "artist-supplied Instagram archive screenshots and search result captures, supplied 26 December 2026; underlying post permalinks and dates not recovered",
+      "source_url": "https://www.instagram.com/edu.linked/",
+      "public_release": "descriptive metadata only; full screenshots retained privately; live account retrieval unavailable"
+    },
+    {
+      "id": "instagram-visual-learning-supports",
+      "title": "Historical visual learning and emotional communication supports",
+      "discipline": "accessible communication / visual learning design",
+      "credit": "EduPsyched / @edu.linked — source account; Sarah supplied archive as her older work; individual graphic, icon and resource credits pending",
+      "notes": "Visible mood-meter and transition flashcard previews; titles descriptive where original label truncated. No accessibility certification, effectiveness or item-level exclusivity asserted.",
+      "indexed_entries": [
+        "How am I feeling? — mood meter",
+        "Transition flashcards (partial preview)"
+      ],
+      "date": "historical archive, original dates unverified",
+      "collection": "visual",
+      "evidence": "artist-supplied Instagram archive screenshots and search result captures, supplied 26 December 2026; underlying post permalinks and dates not recovered",
+      "source_url": "https://www.instagram.com/edu.linked/",
+      "public_release": "descriptive metadata only; full screenshots retained privately; live account retrieval unavailable"
+    },
+    {
+      "id": "instagram-participatory-creative-practice",
+      "title": "Historical photography and multimodal creative participation archive",
+      "discipline": "participatory arts / creative facilitation context",
+      "credit": "@edu.linked — account documenting creative activity; participant photography and performance not attributed to Sarah; exact facilitator/photographer roles unresolved",
+      "notes": "Archive shows photography classes, music instruments, art materials and creative visits. The caption describes The Aristocorns as her latest work (another creator not identified here); retain participant authorship. No images of participants, families or third-party artworks released. No claimed attendance dates or exhibition of Sarah's work.",
+      "indexed_entries": [
+        "The Aristocorns — participant photographic work, not Sarah's authorship",
+        "Creative process and musical activity — context only"
+      ],
+      "date": "historical archive, original dates unverified",
+      "collection": "community",
+      "evidence": "artist-supplied Instagram archive screenshots and search result captures, supplied 26 December 2026; underlying post permalinks and dates not recovered",
+      "source_url": "https://www.instagram.com/edu.linked/",
+      "public_release": "descriptive metadata only; full screenshots retained privately; live account retrieval unavailable"
+    },
+    {
+      "id": "ssa-aac-creative-arts-curriculum",
+      "title": "Strategic Self-Advocacy™ (SSA) Non-Verbal & AAC-Friendly Creative Arts Curriculum: Designing Access, Authorship, and Agency Across Creative Modalities",
+      "discipline": "practice-based research / accessible arts curriculum design",
+      "date": "2025",
+      "collection": "creative-research",
+      "credit": "Sarah Ailish McLoughlin — author; The Index Line — publisher, from captured Zenodo record",
+      "evidence": "archived Zenodo listing captured 30 November 2026; version v1, DOI and named creator checked in captured public record; live resolver unavailable",
+      "source_url": "https://zenodo.org/records/17907462",
+      "doi": "10.5281/zenodo.17907462",
+      "concept_doi": "10.5281/zenodo.17907461",
+      "notes": "Resource classified as Model in source metadata; thesis precursor and curriculum proposal, not an awarded qualification, peer-reviewed article, completed delivery or standalone artwork. Source records CC BY 4.0 for this publication only.",
+      "public_release": "bibliographic record and public source link only"
     }
   ],
   "retail_editions": [
@@ -1885,6 +1984,11 @@
       "id": "orcid",
       "url": "https://orcid.org/0009-0007-8026-9550",
       "status": "ORCID listed by named-author Digital Systems Theory and Algorithmic System Criticism pages; direct profile retrieval unavailable; no imported works or verified profile metrics"
+    },
+    {
+      "id": "instagram-edu-linked",
+      "url": "https://www.instagram.com/edu.linked/",
+      "status": "artist-supplied historical archive and account identity screenshot; original post dates/permalinks and live account not verified"
     }
   ],
   "recognition": [
