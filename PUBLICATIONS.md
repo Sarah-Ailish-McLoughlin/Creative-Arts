@@ -22,6 +22,31 @@ This selected bibliography documents published-book evidence from the artist’s
 - **Advocacy & Systems Strategy: Foundations, Frameworks, and the Future of Influence:** public author, publisher and ISBN listing checked; publication date unresolved. Foundations and methods of influence and advocacy across complex systems.
 - **The Harm Thermodynamics Lexicon: An Integrated Dictionary for Advocacy and Systems Strategy:** public author, publisher and ISBN listings checked; date and DOI version unresolved (ResearchGate lists December 2025 / DOI 17796065; provider page DOI 17796066). An organised vocabulary of the structural and relational dynamics of harm. [Additional book record](https://www.researchgate.net/publication/398268818_The_Harm_Thermodynamics_Lexicon_An_Integrated_Dictionary_for_Advocacy_and_Systems_Strategy).
 
+## Amazon Kindle catalogue — 14 retailer listings
+
+[Sarah Ailish McLoughlin’s Amazon author profile](https://www.amazon.com.au/stores/Sarah-Ailish-McLoughlin/author/B0FHB46P5D) was inspected live on 26 December 2026 and displayed 14 Kindle titles. These are product listings, not 14 additional unique ISBN works. ASIN links identify the listed editions; full individual bylines, release dates, ISBN equivalences and credits remain subject to reconciliation. The product detail page for We Resist Erasure returned an error; the listing and ASIN were visible on the author page. A [Goodreads indexed author record](https://www.goodreads.com/author/show/34475588.Sarah_McLoughlin) lists Sarah McLoughlin, Lee Thewlis and Clara Dyer for that title; preserve all credits, without attributing other same-name books. 
+
+| Kindle listing | ASIN | Relationship / evidence limit |
+| --- | --- | --- |
+| [The Harm Thermodynamics Lexicon: An Integrated Dictionary for Advocacy and Systems Strategy](https://www.amazon.com.au/dp/B0G4SZZSHQ) | B0G4SZZSHQ | title match; date and edition details unresolved |
+| [The Ethics We Don’t Enforce: Inside the Quiet Economy of the NDIS](https://www.amazon.com.au/dp/B0FWGMG5BJ) | B0FWGMG5BJ | title match; edition details unresolved |
+| [SSA Workbook Appendix: Lived Experience Glossary](https://www.amazon.com.au/dp/B0FH591Q8L) | B0FH591Q8L | related listing; not established equivalent to protected PDF |
+| [The Dictionary of Extractive Economies: A Living Lexicon for Semantic Resistance and Knowledge Sovereignty](https://www.amazon.com.au/dp/B0FHBC24YQ) | B0FHBC24YQ | title-family match; edition details unresolved |
+| [A Foundational Framework for Ethical Artificial Intelligence: SSA Workbook Appendix: Lived Experience Glossary](https://www.amazon.com.au/dp/B0FH6Y8R71) | B0FH6Y8R71 | related listing; publisher's ISBN 9781923549081; edition relationship unresolved |
+| [Sovereign AI Treaty Charter-AI-01 v1.0 — Sacred Framework: Activated Under the Guardians of Digital Sovereignty](https://www.amazon.com.au/dp/B0FH6X22WR) | B0FH6X22WR | author catalogue association; complete credit roster unverified |
+| [Strategic Self-Advocacy A Mini Manifesto: We reject performative empowerment that soothes systems but abandons people.](https://www.amazon.com.au/dp/B0FH59WZZY) | B0FH59WZZY | related listing; not established equivalent to Zine Copyright Manifesto |
+| [A Foundational Framework for Quantum Epistemology: Sacred Systems Design: Embedding Relational AI into Systems Architecture](https://www.amazon.com.au/dp/B0FH4V5VLF) | B0FH4V5VLF | matched publisher ASIN and ISBN 9781923549067 |
+| [UNARMED: Pattern Theft and Semantic War: Semantic War Theory](https://www.amazon.com.au/dp/B0FH3YSV1D) | B0FH3YSV1D | UNARMED title family; not established print edition equivalence |
+| [We Resist Erasure: The Charter of Lived Experience and Digital and Artificial Intelligence Sovereignty: The McLoughlin Charter](https://www.amazon.com.au/dp/B0FGX2Q9Y9) | B0FGX2Q9Y9 | Goodreads search-index record credits Sarah McLoughlin, Lee Thewlis and Clara Dyer; edition credits pending |
+| [Strategic Self-Advocacy: The Power of Self-Reflection: SSA Methods for Adaptive Systems Architecture: Contextual Rebalancing Techniques for Complex Systems Practitioners](https://www.amazon.com.au/dp/B0FGWPWMHP) | B0FGWPWMHP | author catalogue association; complete credit roster unverified |
+| [UNARMED: Pattern Theft and Semantic War: How Neurodivergent Ideas Are Stolen, Sanitised, and Sold Back to Us](https://www.amazon.com.au/dp/B0FGW4K6Q9) | B0FGW4K6Q9 | series book 1 of 3; not established print edition equivalence |
+| [UNARMED: Pattern Theft and Semantic War: The Pattern Is Always Taken](https://www.amazon.com.au/dp/B0FGQCGSBN) | B0FGQCGSBN | series book 2 of 3; not established print edition equivalence |
+| [UNARMED: Pattern Theft and Semantic War: What Is Semantic War? The Quiet Violence of Language Control](https://www.amazon.com.au/dp/B0FGQJTBVC) | B0FGQJTBVC | series book 3 of 3; not established print edition equivalence |
+
+## Public essays and digital publications
+
+See [literary arts — public essays](collections/literary.md#public-essays-commentary-and-creative-nonfiction) for 17 selected attributable articles and the UNARMED Medium publication. Digital periodical articles are separate from the book bibliography.
+
 ## Collaborative editions and unresolved bibliographic relationships
 
 - The Index Line — Zine Copyright Manifesto (2025): copyright declaration lists Sarah Ailish McLoughlin and co-authors, The Index Line imprint, with framework credit to Sylvia Anne-Marie McLoughlin. Printed ISBN 9781923549012.

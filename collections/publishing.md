@@ -1,6 +1,6 @@
 # Accessible and experimental publishing
 
-See the [published-book bibliography](../PUBLICATIONS.md) for six ISBN-bearing author listings and a separate unresolved glossary-edition lead. Full text is not republished here.
+See the [published-book bibliography](../PUBLICATIONS.md) for six ISBN-bearing author listings, fourteen Amazon Kindle listings reconciled by ASIN, and collaborative edition relationships. Full text is not republished here.
 
 ## The Index Line — Zine Copyright Manifesto
 

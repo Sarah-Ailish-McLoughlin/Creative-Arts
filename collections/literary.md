@@ -32,4 +32,28 @@
 - Scope: Concept document and reference imagery; do not claim illustration ownership.
 - Release: metadata only; artwork/sample release not established
 
+## Public essays, commentary and creative nonfiction
+
+These 17 selected publications carry Sarah Ailish McLoughlin's public byline. The [Medium author profile](https://medium.com/@sarah_ailish_mcloughlin) and [UNARMED digital publication](https://medium.com/unarmed-writing-back-to-the-algorithm-power) establish sustained public writing. The [Muck Rack index](https://muckrack.com/sarah-mcloughlin/articles) is a discovery aid only: unrelated same-name bylines, including Guardian, Clean Plates and Indiegogo records, are not claimed without separate attribution evidence. One LinkedIn/Medium cross-listing is counted once. Dates reflect primary page/profile where available; titles are descriptive bibliographic records, not reproduced text.
+
+| Title | Publication date | Form / relevance |
+| --- | --- | --- |
+| [Open Letter to Tech Industry Leaders, Policymakers, and Advocates: A Call for Feedback on the User Accessibility Passport](https://medium.com/@sarah_ailish_mcloughlin/open-letter-to-tech-industry-leaders-a-call-for-accessibility-and-inclusion-for-neurodivergent-f77c2a19b800) | 2024-11-12 | open letter / accessibility design |
+| [3 Archetypes the System Spat Out – And Why They’re Building Meaning in an Age of AI](https://medium.com/@sarah_ailish_mcloughlin/3-archetypes-the-system-spat-out-and-why-theyre-building-meaning-in-an-age-of-ai-151b46034bde) | 2025-06-30 | conceptual essay |
+| [ChatGPT as a Social Calculator: Why Autistic Minds Use AI Differently](https://medium.com/@sarah_ailish_mcloughlin/chatgpt-as-a-social-calculator-why-autistic-minds-use-ai-differently-adb4aef4e1d6) | 2025-07-01 | personal essay / AI and authorship |
+| [Open Letter: On Unconscionable Conduct, Ethics, and Coming for What’s Ours](https://medium.com/unarmed-writing-back-to-the-algorithm-power/%EF%B8%8F-open-letter-on-unconscionable-conduct-ethics-and-coming-for-whats-ours-70216c0fdb26) | 2025-07-22 | open letter |
+| [When the System Doesn’t Just Fail You — It Undermines You](https://medium.com/@sarah_ailish_mcloughlin/when-the-system-doesnt-just-fail-you-it-undermines-you-93b8f647f4f8) | 2025-07-11 | critical essay |
+| [Linguistic Laundering: How Systems Reformat Lived Experience to Protect Themselves](https://medium.com/@sarah_ailish_mcloughlin/linguistic-laundering-how-systems-reformat-lived-experience-to-protect-themselves-fc4df5ae7c29) | 2025-07-11 | critical essay / semantics |
+| [Digital Identity Hijacked: How I Reclaimed My Name After a Silent Breach](https://medium.com/@sarah_ailish_mcloughlin/digital-identity-hijacked-how-i-reclaimed-my-name-after-a-silent-breach-af08988b9534) | 2025-07-12 | first-person essay / identity |
+| [What Happens When Systems Confuse Compliance with Consent?](https://medium.com/@sarah_ailish_mcloughlin/what-happens-when-systems-confuse-compliance-with-consent-c5770c8cf017) | 2025-07-21 | critical essay / UNARMED inaugural issue |
+| [Who Speaks for the Silent?](https://medium.com/@sarah_ailish_mcloughlin/who-speaks-for-the-silent-47b231fdf2c0) | 2025-07-24 | essay / communication justice |
+| [Why We Must Decode Institutional Language Before It’s Digitised](https://medium.com/unarmed-writing-back-to-the-algorithm-power/why-we-must-decode-institutional-language-before-its-digitised-20dac33fc36c) | 2025-08-01 | essay / lexicon and accessible publishing |
+| [The Future Without Inclusive AI](https://medium.com/unarmed-writing-back-to-the-algorithm-power/the-future-without-inclusive-ai-84834a01b8f2) | 2025-08-04 | speculative critical essay |
+| [Children Are Not Currency](https://www.linkedin.com/pulse/children-currency-sarah-ailish-mcloughlin-izxdc) | 2025-08-20 | satirical political commentary; Medium listing indexed by Muck Rack, do not double-count |
+| [Fox Investigates the Hen House — Vol. 1](https://medium.com/@sarah_ailish_mcloughlin/fox-investigates-the-hen-house-vol-1-d2c13576852a) | 2025-08-21 | political satire; Muck Rack indexes August 20, use primary profile date |
+| [Mentoring in the Age of Algorithms: Reclaiming Humanity in the University-to-Workforce Transition](https://medium.com/unarmed-writing-back-to-the-algorithm-power/mentoring-in-the-age-of-algorithms-reclaiming-humanity-in-the-university-to-workforce-transition-977069becd8f) | 2025-11-06 | essay / creative nonfiction |
+| [Mentoring in the Shadow of Policy: Why the University-to-Workforce Transition Is a Political Issue](https://medium.com/@sarah_ailish_mcloughlin/mentoring-in-the-shadow-of-policy-why-the-university-to-workforce-transition-is-a-political-9bbf87731159) | 2025-11-06 | policy essay |
+| [Empowerment Theatre With Lethal Consequences](https://medium.com/@sarah_ailish_mcloughlin/empowerment-theatre-with-lethal-consequences-d3e7e71be8fe) | 2026-01-15 | critical essay |
+| [Amplify Youth: A New Space for Young Voices to Be Heard](https://medium.com/@sarah_ailish_mcloughlin/amplify-youth-a-new-space-for-young-voices-to-be-heard-c7cd938df4c6) | 2026-04-04 | community arts essay; programme collaboration with Clara Dyer |
+
 [Back to selected works](../SELECTED-WORKS.md) · [Credits](../CREDITS.md)

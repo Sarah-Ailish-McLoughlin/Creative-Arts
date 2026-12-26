@@ -8,6 +8,8 @@ Selected visual practice: artist-confirmed pop-art book spreads and hand-rendere
 
 Selected published books include UNARMED, Quantum Epistemology: Sacred Systems Design, The Dictionary of Extractive Economies, The Ethics We Don’t Enforce, Advocacy & Systems Strategy and The Harm Thermodynamics Lexicon. [ISBN-linked bibliography and source qualifications](PUBLICATIONS.md).
 
+Public digital writing: 17 selected bylined articles (2024–2026) across Medium, UNARMED and LinkedIn; [literary catalogue](collections/literary.md). Amazon author catalogue displays 14 Kindle listings; the [bibliography](PUBLICATIONS.md) reconciles product identities without double-counting print/Kindle variants or claiming unverified full edition credits.
+
 Selected credited writing: Versioned Silence (composition date unresolved); collaborative publications: The Index Line — Zine Copyright Manifesto and Lived Experience Glossary — Metadata Protected Edition (2025).
 
 Historical nomination, poetry recognition, anthology publication and artwork commission claims in the existing draft CV need primary-source corroboration; not included as verified achievements. Archive dates and professional qualifying years are not interchangeable. [Timeline](PRACTICE-TIMELINE.md) and [credits](CREDITS.md).

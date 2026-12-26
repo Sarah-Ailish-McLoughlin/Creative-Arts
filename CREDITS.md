@@ -11,3 +11,5 @@
 - **Publishing prototypes:** staff-finalisation reference approval is not public or learner-release approval. Alternate formats of the same proof are not distinct works.
 
 All archive modification dates are metadata, not independently verified composition dates. No underlying work is licensed for reuse by this repository. Only the seven approved supplied photographs are published as visual samples; private URLs, unrelated participant records, unreleased media and full book texts are excluded.
+
+**Public publication and retailer records:** Sarah's full-name author profile and bylines are source-linked. Amazon ASINs identify listings, not proof of sole authorship or print ISBN equivalence. We Resist Erasure retains the credited Sarah McLoughlin, Lee Thewlis and Clara Dyer from the Goodreads indexed record; edition-specific credits are pending. Unrelated same-name Muck Rack and Goodreads records are excluded. No book or article full text reproduced.
