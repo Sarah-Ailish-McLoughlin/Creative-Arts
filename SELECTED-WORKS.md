@@ -49,5 +49,6 @@ This is a descriptive portfolio, not an unrestricted sample archive. The first t
 | [EduPsyched illustrated workbook publishing](collections/publishing.md#edupsyched-illustrated-workbook-publishing) | EduPsyched — source publication context; Sarah — named author bio/signed welcome; design credits unresolved | Two public PDF design objects; source rights retained |
 | [Research communication and cultural authorship](creative-research/README.md#research-communication-and-cultural-authorship--selected-recovered-records) | Sarah — named author; referenced scholars and imagery retain credits | 2021 presentation and two 2025 research records; no peer review assumed |
 | [Symbolic learning and narrative sovereignty publications](collections/publishing.md#symbolic-learning-and-narrative-sovereignty-publications) | Sarah — named creator; source ecosystem terms retained | Three public landing pages and roadmaps; one explicitly in development |
+| [Storytelling, archival authorship and accessible publishing — selected DOI works](creative-research/README.md#orcid-and-doi-linked-creative-publishing-evidence) | Sarah — named ORCID contributor; source-specific credits retained | Public profile title/DOI evidence; selected artefacts not independently inspected |
 
 [Machine-readable catalogue](portfolio.json) · [Rights and credits](CREDITS.md)

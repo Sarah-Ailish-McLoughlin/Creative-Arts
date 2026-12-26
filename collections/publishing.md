@@ -70,3 +70,7 @@ Three distinct creator-attributed digital publication designs from McLoughlin.wo
 | [Narrative Sovereignty Toolkit](https://www.mcloughlin.world/equitablefutures/narrative-sovereignty-toolkit/) | Same named creator and 2025 source copyright; five-part design on self-authorship, framing and story-based resistance. Source describes development/waitlist, not a delivered course. |
 
 This is applied creative education and interactive editorial design, not evidence of assessed accessibility, enrolment, completion or formal accreditation. Only public landing pages were inspected; no course, class code, private templates or source media accessed or reproduced. Source-specific McLoughlin Charter / Strategic Self-Advocacy terms and contributor rights remain authoritative. [Policy Toolkit](https://www.mcloughlin.world/equitablefutures/policy-toolkit/) is an adjacent publication lead, but templates are marked coming soon and individual creator credit was not displayed; not added to the verified record count.
+
+## DOI-linked symbolic and accessible publishing
+
+See the [selected DOI catalogue](../creative-research/README.md#orcid-and-doi-linked-creative-publishing-evidence), including Digital Sovereignty Volume 17, Storytelling as Strategic Evidence, Grantmaking Toolkit, Structural Disappearance glossary, the paired AAC presentation/Easy Read version, Gatekeeping Easy Read and AAC visual prototypes. These are source-linked records, not reproduced assets or independently certified accessibility claims.

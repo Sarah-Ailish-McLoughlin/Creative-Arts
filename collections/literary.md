@@ -140,3 +140,5 @@ These remain grouped within the editorial series and outside the individually na
 | [The Irony of Logic: The Social Physics of Predictability](https://www.linkedin.com/pulse/irony-logic-social-physics-predictability-sarah-ailish-mcloughlin-goduc) | 9 November 2025 | Conceptual essay; The Index Line newsletter context |
 
 Both public pages name Sarah as author. The selected bylined article total is 27, excluding the grouped organisationally credited editorial series. The Google knowledge panel also surfaced *The Politics of “Participation”* as a Medium discovery lead; the direct title page and date were not recovered, so it is not added to the count.
+
+Two artist-supplied Medium discovery leads remain unresolved: *The Politics of “Participation”* (reported 27 July 2025) and *Escalating With Care: Introducing the Equitable Futures Course* (reported 4 August 2025). Direct article pages and publication dates not independently retrieved; the selected bylined article count remains 27.

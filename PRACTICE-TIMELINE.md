@@ -29,5 +29,6 @@
 | Date unresolved | Resources to Revenue Roadmap Starter Guide | Source PDF signed welcome and layout evidence |
 | June 2021 (provider metadata) | Research communication: psychosocial impact of asylum detention | ResearchGate presentation, named author; archive PDF corroboration, delivery date unresolved |
 | 2025 (provider dates/source copyright) | Coded Authorship, AI executive function scaffolding, symbolic learning and narrative sovereignty publications | Named records; case study chronology conflict and toolkit development status retained |
+| 2025 (ORCID/provider metadata) | Symbolic storytelling, archival authorship, lexicon design, accessible AAC paired publishing and visual prototypes | Selected source-linked title/DOI records; publication and delivery verification limited |
 
 No uninterrupted professional-practice duration or specific fellowship eligibility is inferred.

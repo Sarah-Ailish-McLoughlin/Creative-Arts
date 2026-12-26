@@ -33,7 +33,7 @@ The [Taxonomy for Recognising Extraction](https://www.mcloughlin.world/glossarie
 ### Scholarly identity links
 
 - [Google Scholar](https://scholar.google.com/citations?user=G0EXecYAAAAJ&hl=en) — artist-supplied link; automated access blocked. No publication list, citation metrics or author identity independently verified from Scholar.
-- [ORCID](https://orcid.org/0009-0007-8026-9550) — identifier shown on the provider's Digital Systems Theory and Algorithmic System Criticism pages; direct profile retrieval unavailable.
+- [ORCID](https://orcid.org/0009-0007-8026-9550) — public profile directly inspected; 42 self-asserted works displayed; selected titles/DOIs below, not citation metrics.
 - [Existing PhilPapers record](https://philpapers.org/rec/MCLMIM) — previously checked concept note.
 
 ## Multimodal creative arts methodology
@@ -51,3 +51,26 @@ The whitepaper expressly states copyright © 2025 Sarah Ailish McLoughlin, all r
 | [AI as Executive Function Scaffolding: A Neurodivergent-Led Case Study in Digital Advocacy Transformation](https://www.researchgate.net/publication/393006417_AI_as_Executive_Function_Scaffolding_A_Neurodivergent-Led_Case_Study_in_Digital_Advocacy_Transformation) | ResearchGate: February 2025, research listing, named author; DOI 10.13140/RG.2.2.26047.21923. Date conflicts with abstract's 2006–2026 study period; version chronology requires reconciliation. |
 
 The 2021 presentation is direct evidence of research communication, including sequenced slides, multilevel framing and community-related analysis, rather than a verified exhibition or conference delivery. These three records are distinct contributions to the research and publication history, not additional published books, peer-reviewed findings or separate artworks. ResearchGate repeats the same displayed author name; no separate contributor is inferred. The matching existing archive and research link directory remain in their source system. Underlying research citations, imagery and referenced material retain their credits.
+
+
+## ORCID and DOI-linked creative publishing evidence
+
+[Sarah Ailish McLoughlin's public ORCID record](https://orcid.org/0009-0007-8026-9550) was directly inspected on 26 December 2026 and displayed 42 works. The following selected records support the established practice in symbolic storytelling, accessible publishing, archival authorship, lexical design and conceptual creative research. ORCID records are self-asserted metadata; links identify source-listed DOIs, not independently resolved deposits or evidence of peer review. Full artefacts, licences, additional credits and delivery remain subject to source-level verification. The Digital Sovereignty glossary additionally has a [creator-owned publication citation](https://www.mcloughlin.world/glossaries/ssa-lexicon/glossary-of-digital-sovereignty/); the Employment Coercive Control Model has a [ResearchGate method listing](https://www.researchgate.net/publication/393518242_Employment_Coercive_Control_Model_A_Framework_for_Recognising_and_Exiting_Exploitative_Work_Dynamics).
+
+| Selected title / DOI | Source date | Practice relevance |
+| --- | --- | --- |
+| [Strategic Self-Advocacy™ Lexicon: Volume 17 – Glossary of Digital Sovereignty](https://doi.org/10.5281/zenodo.16727168) | 2025 | experimental lexical publishing / dataset design |
+| [Archive-Based Authorship Framework](https://doi.org/10.5281/zenodo.17906918) | 2025 | archival authorship / conceptual publishing |
+| [A Framework for Protecting Personal, Cognitive, and Relational Boundaries in Digital Environments](https://doi.org/10.5281/zenodo.17906973) | 2025 | conceptual design / authorship and digital boundaries |
+| [Employment Coercive Control Model: A Framework for Recognising and Exiting Exploitative Work Dynamics](https://doi.org/10.5281/zenodo.17905457) | July 2025 (ResearchGate listing) | visual framework design / practice-based research |
+| [Storytelling as Strategic Evidence: A Symbolic Toolkit for Inclusive Advocacy](https://doi.org/10.5281/zenodo.16738819) | 2025 | symbolic storytelling / inclusive editorial design |
+| [Symbolic Civic Infrastructure: Theoretical Foundations of the Equitable Futures Framework](https://doi.org/10.5281/zenodo.16742093) | 2025 | conceptual design / practice-based research |
+| [Strategic Self-Advocacy™ Grantmaking Toolkit: Infrastructure for Structural Inclusion](https://doi.org/10.5281/zenodo.16731596) | 2025 | accessible toolkit publishing / structural inclusion |
+| [Strategic Self-Advocacy™ Lexicon Glossary Of Structural Disappearance](https://doi.org/10.5281/zenodo.16783332) | 2025 | experimental lexical publishing |
+| [Strategic Self-Advocacy™: Protocol-Layer Infrastructure for Human Rights Legibility](https://doi.org/10.5281/zenodo.16777874) | 2025 | semantic design / rights-centred creative research |
+| [Empowering Voices through Communication — AAC paired dissemination](https://doi.org/10.5281/zenodo.18072567) | 2025-12-28 | paired accessible publishing / presentation design |
+| [Gatekeeping Explained: An Easy Read Guide to Access, Power, and Fairness](https://doi.org/10.5281/zenodo.17945711) | 2025-12-16 | Easy Read / accessible editorial design |
+| [AAC Communication Visual Prototypes Pack](https://doi.org/10.5281/zenodo.17844855) | 2025-12-07 | visual communication / prototype design |
+| [Rethinking Autism Advocacy: Whimsy as a Radical Model for Change](https://doi.org/10.5281/zenodo.17844596) | 2025 | creative conceptual writing / advocacy design |
+
+The AAC paired dissemination entry also links the [Easy Read companion](https://doi.org/10.5281/zenodo.18072578); both formats are one contribution. Existing PIRD, V-SAP, Advocacy Milestones, SSA AAC creative arts curriculum and Harm Thermodynamics Lexicon records are corroborated rather than duplicated. The latter's DOI version relationship remains unresolved. The self-reflection Zenodo record [16674418](https://zenodo.org/records/16674418) is an artist-supplied lead against the existing book, pending edition verification. No datasets, glossary definitions, images or underlying masters have been copied.

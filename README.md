@@ -94,7 +94,7 @@ I make and work with words, pictures, sound and digital media. I explore how peo
 
 ## Public research identities
 
-[McLoughlin.world](https://www.mcloughlin.world/about/) is the source-owned public publishing platform, alongside The Index Line and [public research references](creative-research/README.md). [Google Scholar](https://scholar.google.com/citations?user=G0EXecYAAAAJ&hl=en) is an artist-supplied profile link; its entries could not be independently retrieved. [ORCID](https://orcid.org/0009-0007-8026-9550) is provider-listed and direct profile verification is pending.
+[McLoughlin.world](https://www.mcloughlin.world/about/) is the source-owned public publishing platform, alongside The Index Line and [public research references](creative-research/README.md). [Google Scholar](https://scholar.google.com/citations?user=G0EXecYAAAAJ&hl=en) is an artist-supplied profile link; its entries could not be independently retrieved. [ORCID](https://orcid.org/0009-0007-8026-9550) was directly inspected and displays 42 self-asserted works; a selected, deduplicated [DOI-linked creative publishing catalogue](creative-research/README.md#orcid-and-doi-linked-creative-publishing-evidence) binds relevant works to this portfolio.
 
 ## Portfolio use and attribution
 
@@ -162,3 +162,5 @@ This overview will be extended with verified, rights-cleared work samples, dated
 The [Google knowledge panel](https://share.google/QXOuSaXvyhHxnrsZM) is a discovery route to original materials, not independent authentication of its summaries. Recovered [early illustrated workbook design](collections/publishing.md#edupsyched-illustrated-workbook-publishing), [the 2025 multimodal creative arts methodology](creative-research/README.md#multimodal-creative-arts-methodology), and additional credited literary writing extend the existing portfolio, keeping publication dates, contributor roles and rights source-specific.
 
 [Research communication and cultural authorship](creative-research/README.md#research-communication-and-cultural-authorship--selected-recovered-records) includes a named 2021 presentation and 2025 research records. [Symbolic learning and narrative sovereignty publications](collections/publishing.md#symbolic-learning-and-narrative-sovereignty-publications) provide evidence of authored digital learning and protected storytelling design, preserving the distinction between published landing pages, proposed courses and delivered works.
+
+The machine-readable catalogue now contains 111 work/collection records, including selected ORCID-linked publications and grouped editions; this is not a count of individual artworks, peer-reviewed articles or delivered programmes.
