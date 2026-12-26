@@ -35,3 +35,9 @@ The [Taxonomy for Recognising Extraction](https://www.mcloughlin.world/glossarie
 - [Google Scholar](https://scholar.google.com/citations?user=G0EXecYAAAAJ&hl=en) — artist-supplied link; automated access blocked. No publication list, citation metrics or author identity independently verified from Scholar.
 - [ORCID](https://orcid.org/0009-0007-8026-9550) — identifier shown on the provider's Digital Systems Theory and Algorithmic System Criticism pages; direct profile retrieval unavailable.
 - [Existing PhilPapers record](https://philpapers.org/rec/MCLMIM) — previously checked concept note.
+
+## Multimodal creative arts methodology
+
+The [public SSA Non-Verbal & AAC-Friendly Creative Arts Curriculum whitepaper](https://www.advocacyai.org/media/website_pages/advocacy-ai-pdf-downloads/White-Paper-on-Strategic-Self-Advocacy-%28SSA%29-Non-Verbal-and-AAC-Friendly-Creative-Arts-Curriculum.pdf) identifies Sarah Ailish McLoughlin as developer in 2025. It directly describes a practice-based arts methodology with eight adaptable modules spanning sound and recording, gesture and symbol, rhythm, symbolic self-expression, drama and consent, spatial and sensory storytelling, process art and collective mixed-media work. Authoring, refusal, consent, cultural safety and multiple expression modalities are integrated as design principles. This supports the established curriculum record, not a new standalone artwork, peer review or evidence of completed delivery.
+
+The whitepaper expressly states copyright © 2025 Sarah Ailish McLoughlin, all rights reserved. The archived Zenodo model listing separately lists CC BY 4.0; the relationship between the specific files and permissions is unresolved. Do not infer that the whitepaper or underlying creative work is licensed for republication.

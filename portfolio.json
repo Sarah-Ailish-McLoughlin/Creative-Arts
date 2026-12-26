@@ -49,11 +49,12 @@
       "title": "The Holy Show",
       "discipline": "literary writing",
       "date": "planning file modified 2024; manuscript files 2025",
-      "credit": "individual and anthology roles unresolved",
-      "evidence": "archive metadata verified",
-      "notes": "Existing planning and manuscript files; distinguish Sarah’s credited poem from contributions by others.",
+      "credit": "Sarah Ailish McLoughlin — named author of Holy Show in 2025 EduPsyched workbook bio; anthology and contribution credits remain unresolved",
+      "evidence": "archive metadata plus public 2025 source-owned author biography",
+      "notes": "Planning and manuscript files; the Genius Zone Audit author biography attributes Holy Show to Sarah and describes a personal narrative about resilience, identity and intergenerational change. Manuscript identity, publication date, ISBN, edition status and separate anthology contributors remain unresolved.",
       "collection": "literary",
-      "public_release": "metadata only; artwork/sample release not established"
+      "public_release": "metadata only; artwork/sample release not established",
+      "source_url": "https://www.psyched.education/media/website_pages/business-classroom/5.-Genius-Zone-Audit.pdf#page=3"
     },
     {
       "id": "sailing-ships",
@@ -127,10 +128,11 @@
       "discipline": "collaborative music",
       "date": "2021–2022",
       "credit": "Sarah — music mentor and house vocalist; other artists retain authorship",
-      "evidence": "existing dossier summarises independent reference",
-      "notes": "Supervisor corroboration recorded in existing dossier; individual work credits not verified.",
+      "evidence": "existing dossier summarises independent reference; organisation's public LinkedIn employee listing names Sarah",
+      "notes": "Supervisor corroboration recorded in existing dossier; public organisation listing corroborates affiliation, not dates or specific role. Individual work credits not verified.",
       "collection": "music",
-      "public_release": "metadata only; artwork/sample release not established"
+      "public_release": "metadata only; artwork/sample release not established",
+      "source_url": "https://au.linkedin.com/company/teammusicare"
     },
     {
       "id": "abstract-expressionism",
@@ -1755,12 +1757,18 @@
       "date": "2025",
       "collection": "creative-research",
       "credit": "Sarah Ailish McLoughlin — author; The Index Line — publisher, from captured Zenodo record",
-      "evidence": "archived Zenodo listing captured 30 November 2026; version v1, DOI and named creator checked in captured public record; live resolver unavailable",
+      "evidence": "archived Zenodo listing (v1, DOI, author) plus public 2025 whitepaper explicitly naming Sarah as developer and copyright holder; live Zenodo resolver unavailable",
       "source_url": "https://zenodo.org/records/17907462",
       "doi": "10.5281/zenodo.17907462",
       "concept_doi": "10.5281/zenodo.17907461",
-      "notes": "Resource classified as Model in source metadata; thesis precursor and curriculum proposal, not an awarded qualification, peer-reviewed article, completed delivery or standalone artwork. Source records CC BY 4.0 for this publication only.",
-      "public_release": "bibliographic record and public source link only"
+      "notes": "Resource classified as Model in archived listing; whitepaper describes eight adaptable multimodal creative-learning modules. Not an awarded qualification, peer-reviewed article, completed delivery or standalone artwork. Archived Zenodo lists CC BY 4.0 for that record; public whitepaper separately states all rights reserved. No assumption of licence equivalence or broader reuse.",
+      "public_release": "bibliographic record and public source link only",
+      "related_publication": {
+        "title": "White Paper on Strategic Self-Advocacy (SSA) Non-Verbal & AAC-Friendly Creative Arts Curriculum",
+        "url": "https://www.advocacyai.org/media/website_pages/advocacy-ai-pdf-downloads/White-Paper-on-Strategic-Self-Advocacy-%28SSA%29-Non-Verbal-and-AAC-Friendly-Creative-Arts-Curriculum.pdf",
+        "copyright": "© 2025 Sarah Ailish McLoughlin; All Rights Reserved",
+        "relationship": "overview of same curriculum; not counted as a separate creative work"
+      }
     },
     {
       "id": "ai-assisted-editorial-illustration",
@@ -1842,8 +1850,8 @@
       "discipline": "digital editorial publishing",
       "date": "2025–2026",
       "credit": "Sarah Ailish McLoughlin — named publishing account; EduPsyched | Inclusion by Design — displayed publication credit",
-      "evidence": "public profile article index checked; direct article URLs not recovered",
-      "notes": "Three related profile-listed titles, not counted in separately verified individual bylined article total; image association unverified.",
+      "evidence": "public profile article index and two direct article pages checked; Metrics of Belonging direct URL unresolved",
+      "notes": "Two direct article pages preserve organisational editorial attribution; third profile listing not individually resolved. Grouped series remains outside sole-author article total; image associations unverified.",
       "collection": "literary",
       "public_release": "bibliographic metadata and profile link only",
       "source_url": "https://au.linkedin.com/in/sarahailishmcloughlin",
@@ -1854,11 +1862,15 @@
         },
         {
           "title": "When AI Meets Empathy: Rethinking the Future of Learning",
-          "date": "2025-12-27"
+          "date": "2025-12-27",
+          "source_url": "https://www.linkedin.com/pulse/when-ai-meets-empathy-rethinking-future-learning-mcloughlin-4eucc",
+          "status": "direct public article page verified; EduPsyched | Inclusion by Design credit"
         },
         {
           "title": "Diversity in EdTech: Designing Learning That Sees Everyone",
-          "date": "2025-11-24"
+          "date": "2025-11-24",
+          "source_url": "https://www.linkedin.com/pulse/diversity-edtech-designing-learning-sees-everyone-mcloughlin-nwrvc",
+          "status": "direct public article page verified; EduPsyched | Inclusion by Design credit"
         }
       ]
     },
@@ -1876,6 +1888,64 @@
         "https://www.linkedin.com/posts/sarahailishmcloughlin_signals-in-the-system-whats-happening-in-activity-7373203918094450688-XAz5",
         "https://www.linkedin.com/posts/sarahailishmcloughlin_inclusion-organizationalchange-psychologicalsafety-activity-7398888163722600448-FeRF"
       ]
+    },
+    {
+      "id": "article-early-intervention-reform",
+      "title": "Why Early Intervention Is Failing — and What Real Reform Looks Like",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2025-07-02",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline and publication date checked",
+      "notes": "First-person advocacy nonfiction; integrates personal experience and systems critique.",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-07-02",
+        "source_url": "https://medium.com/%40sarah_ailish_mcloughlin/why-early-intervention-is-failing-and-what-real-reform-looks-like-3f0503a71af1",
+        "source_status": "public article page verified"
+      }
+    },
+    {
+      "id": "linkedin-irony-of-logic",
+      "title": "The Irony of Logic: The Social Physics of Predictability",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2025-11-09",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline and publication date checked",
+      "notes": "Conceptual essay employing metaphor to interpret workplace status, logic and automation; linked to The Index Line newsletter on public article page.",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-11-09",
+        "source_url": "https://www.linkedin.com/pulse/irony-logic-social-physics-predictability-sarah-ailish-mcloughlin-goduc",
+        "source_status": "public article page verified"
+      }
+    },
+    {
+      "id": "edupsyched-genius-zone-audit",
+      "title": "Genius Zone Audit Workbook",
+      "discipline": "applied editorial design / workbook publishing",
+      "date": "2025 (copyright footer)",
+      "credit": "EduPsyched — source publisher and rights holder per footer; Sarah Ailish McLoughlin — named author biography context; layout and illustration credits unresolved",
+      "collection": "publishing",
+      "evidence": "public source PDF inspected, cover, author biography and rights footer checked",
+      "notes": "Two cover treatments, recurring brand colour and typography, interactive response areas and skills matrix. Also corroborates author attribution for Holy Show; not proof of its release. No accessibility certification or exclusive designer claim.",
+      "public_release": "metadata and original source link only; all rights reserved, no redistribution",
+      "source_url": "https://www.psyched.education/media/website_pages/business-classroom/5.-Genius-Zone-Audit.pdf"
+    },
+    {
+      "id": "edupsyched-resources-revenue-roadmap",
+      "title": "Resources to Revenue Roadmap — Starter Guide",
+      "discipline": "applied editorial design / illustrated educational publishing",
+      "date": "publication date unresolved",
+      "credit": "Sarah Ailish McLoughlin — named author biography and signed welcome; EduPsyched — source publication context; image/design credits unresolved",
+      "collection": "publishing",
+      "evidence": "public source PDF inspected; signed welcome and visual structure checked",
+      "notes": "Staged illustrated editorial structure, recurring section design and writing prompts. Artist biography includes poetry and performance claims; specific award details still unverified. No exclusive layout or photo authorship claim.",
+      "public_release": "metadata and original source link only; no redistribution",
+      "source_url": "https://www.psyched.education/media/website_pages/business-classroom/EduPsyched-Guides-Resources-to-revenue-roadmap-starter-guide.-book-courses-resources-tools.pdf"
     }
   ],
   "retail_editions": [
@@ -2109,6 +2179,16 @@
       "id": "linkedin-author",
       "url": "https://au.linkedin.com/in/sarahailishmcloughlin",
       "status": "public named profile and dated selected article listings verified; direct articles and carousel posts separately linked"
+    },
+    {
+      "id": "google-knowledge-panel",
+      "url": "https://share.google/QXOuSaXvyhHxnrsZM",
+      "status": "artist-supplied link resolved to a Google knowledge panel for Sarah Ailish McLoughlin (kgmid /g/11xp064hfw); discovery only, not evidence of independent authorship, acclaim, identity verification, or all AI Overview claims; follow original sources."
+    },
+    {
+      "id": "strategic-advocacy-about",
+      "url": "https://www.strategicadvocacy.com.au/about/",
+      "status": "source-owned public provider page and research navigation checked; not sole authorship of every resource; Archive Based Authorship Framework page is a placeholder, not a verified publication."
     }
   ],
   "recognition": [

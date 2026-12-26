@@ -11,9 +11,9 @@
 ## The Holy Show
 
 - Date basis: planning file modified 2024; manuscript files 2025
-- Credit: individual and anthology roles unresolved
-- Evidence: archive metadata verified
-- Scope: Existing planning and manuscript files; distinguish Sarah’s credited poem from contributions by others.
+- Credit: Sarah Ailish McLoughlin is named as the author of *Holy Show* in the 2025 EduPsyched [Genius Zone Audit author biography](https://www.psyched.education/media/website_pages/business-classroom/5.-Genius-Zone-Audit.pdf#page=3); individual anthology and contributor roles remain unresolved.
+- Evidence: archive metadata plus source-owned public author biography (not a book title page).
+- Scope: Existing planning and manuscript files; the biography describes a book about personal narrative, identity and intergenerational change. Edition, ISBN, publication status and exact manuscript relationship still need verification. Preserve contributions by others.
 - Release: metadata only; artwork/sample release not established
 
 ## Sailing Ships
@@ -124,4 +124,19 @@ These are catalogue links, not reproduced texts; the series retains its source r
 | [Designing Support: What NDIS Teaches Us About Inclusion Systems](https://www.linkedin.com/pulse/designing-support-what-ndis-teaches-us-inclusion-mcloughlin-zuwrc) | 13 November 2025 | Sarah Ailish McLoughlin, EduPsyched Insights |
 | [Accessibility in 30 Minutes: The Spot-Check That Changes Everything](https://www.linkedin.com/pulse/accessibility-30-minutes-spot-check-changes-sarah-ailish-mcloughlin-byqpc) | 21 December 2025 | Sarah McLoughlin, EduPsyched Insights |
 
-Both individual article pages have been checked and extend the selected bylined article count to 25. Three further listings on the [public author profile](https://au.linkedin.com/in/sarahailishmcloughlin) carry the EduPsyched / Inclusion by Design editorial credit: *The Metrics of Belonging: Measuring What Really Matters* (2 February 2026), *When AI Meets Empathy: Rethinking the Future of Learning* (27 December 2025), and *Diversity in EdTech: Designing Learning That Sees Everyone* (24 November 2025). These remain a grouped publication lead rather than three individually verified sole-author articles. See [AI-assisted editorial illustration](visual.md#ai-assisted-editorial-illustration-and-visual-advocacy) for the thematic image trail.
+Both individual article pages have been checked. Two further direct article pages preserve the displayed EduPsyched / Inclusion by Design editorial credit:
+
+- [When AI Meets Empathy: Rethinking the Future of Learning](https://www.linkedin.com/pulse/when-ai-meets-empathy-rethinking-future-learning-mcloughlin-4eucc) (27 December 2025).
+- [Diversity in EdTech: Designing Learning That Sees Everyone](https://www.linkedin.com/pulse/diversity-edtech-designing-learning-sees-everyone-mcloughlin-nwrvc) (24 November 2025).
+- *The Metrics of Belonging: Measuring What Really Matters* (2 February 2026) remains a [profile-listed item](https://au.linkedin.com/in/sarahailishmcloughlin), with exact article permalink unresolved.
+
+These remain grouped within the editorial series and outside the individually named-author count to preserve organisational attribution. See [AI-assisted editorial illustration](visual.md#ai-assisted-editorial-illustration-and-visual-advocacy) for the thematic image trail.
+
+## Further recovered named-author digital writing
+
+| Publication | Date | Form |
+| --- | --- | --- |
+| [Why Early Intervention Is Failing — and What Real Reform Looks Like](https://medium.com/%40sarah_ailish_mcloughlin/why-early-intervention-is-failing-and-what-real-reform-looks-like-3f0503a71af1) | 2 July 2025 | First-person advocacy nonfiction |
+| [The Irony of Logic: The Social Physics of Predictability](https://www.linkedin.com/pulse/irony-logic-social-physics-predictability-sarah-ailish-mcloughlin-goduc) | 9 November 2025 | Conceptual essay; The Index Line newsletter context |
+
+Both public pages name Sarah as author. The selected bylined article total is 27, excluding the grouped organisationally credited editorial series. The Google knowledge panel also surfaced *The Politics of “Participation”* as a Medium discovery lead; the direct title page and date were not recovered, so it is not added to the count.

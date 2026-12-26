@@ -49,3 +49,12 @@ The [public V05 publication](https://github.com/Sarah-Ailish-McLoughlin/Ipswich-
 - [McLoughlin.world public knowledge infrastructure](https://www.mcloughlin.world/about/) — explicitly created and stewarded by Sarah. A practice in digital and semantic publication; site-reported 93 concepts, 17 glossaries/schemes and six formats, not individually counted as authored artworks.
 
 [Back to selected works](../SELECTED-WORKS.md) · [Credits](../CREDITS.md)
+
+## EduPsyched illustrated workbook publishing
+
+| Publication | Evidence and credit |
+| --- | --- |
+| [Genius Zone Audit Workbook](https://www.psyched.education/media/website_pages/business-classroom/5.-Genius-Zone-Audit.pdf) | 2025 EduPsyched copyright footer; named Sarah author biography; cover variants, organised response areas and skills matrix. |
+| [Resources to Revenue Roadmap — Starter Guide](https://www.psyched.education/media/website_pages/business-classroom/EduPsyched-Guides-Resources-to-revenue-roadmap-starter-guide.-book-courses-resources-tools.pdf) | Public PDF with named Sarah author biography and signed welcome; staged illustrative layouts, section typography and writing prompts. Publication date not established. |
+
+These are applied editorial and educational design examples, not evidence for sole layout, photography or illustration authorship. Underlying image rights and production credits remain source-specific. The Genius Zone Audit explicitly prohibits redistribution; catalogue links only. The author biography also provides evidence about *Holy Show*, bound to its existing literary record rather than counted again as a new book.

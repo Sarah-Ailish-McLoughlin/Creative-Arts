@@ -30,3 +30,9 @@ This is an organisational design portfolio: EduLinked remains the public provide
 [Instagram design archive](../collections/visual.md#historical-instagram-design-archive): artist-supplied former EduPsyched / @edu.linked graphics demonstrate recurring visual hierarchy, typography, pictographic communication, sequenced information and editorial layout. Original post dates, authors, templates and mastery/rights remain unverified. No claim to accessibility certification or clinical accuracy.
 
 [SSA Non-Verbal & AAC-Friendly Creative Arts Curriculum](https://zenodo.org/records/17907462), 2025, v1, DOI 10.5281/zenodo.17907462: Sarah Ailish McLoughlin, author; The Index Line, publisher. Archived public Zenodo listing confirms bibliographic metadata; live resolver unavailable. Proposed arts curriculum model, not delivery or peer review evidence.
+
+## Early applied illustrated guides
+
+[EduPsyched illustrated workbook publishing](../collections/publishing.md#edupsyched-illustrated-workbook-publishing) documents two publicly available editorial design objects: the Genius Zone Audit Workbook (2025 copyright) and Resources to Revenue Roadmap Starter Guide (date unresolved). These demonstrate a lineage of structuring information visually; neither independent accessibility testing nor sole design authorship is asserted.
+
+The [public creative arts curriculum whitepaper](https://www.advocacyai.org/media/website_pages/advocacy-ai-pdf-downloads/White-Paper-on-Strategic-Self-Advocacy-%28SSA%29-Non-Verbal-and-AAC-Friendly-Creative-Arts-Curriculum.pdf) names Sarah as developer in 2025 and describes eight adaptable creative-learning modules involving sound, symbolism, gesture, drama, spatial storytelling, process art and mixed media. It explicitly reserves copyright; this is distinct from the archived Zenodo model record's licence. See the [practice-based research evidence](../creative-research/README.md#multimodal-creative-arts-methodology).

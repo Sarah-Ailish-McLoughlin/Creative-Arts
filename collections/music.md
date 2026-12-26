@@ -36,8 +36,8 @@
 
 - Date basis: 2021–2022
 - Credit: Sarah — music mentor and house vocalist; other artists retain authorship
-- Evidence: existing dossier summarises independent reference
-- Scope: Supervisor corroboration recorded in existing dossier; individual work credits not verified.
+- Evidence: existing dossier summarises independent reference; [Team Musicare public company profile](https://au.linkedin.com/company/teammusicare) names Sarah in its employee listing.
+- Scope: Supervisor corroboration recorded in existing dossier; public listing confirms affiliation, not precise dates or roles. Individual song, performer, producer and engineer credits remain source-specific.
 - Release: metadata only; artwork/sample release not established
 
 [Back to selected works](../SELECTED-WORKS.md) · [Credits](../CREDITS.md)
