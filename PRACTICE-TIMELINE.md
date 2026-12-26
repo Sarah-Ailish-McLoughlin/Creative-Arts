@@ -13,6 +13,7 @@
 | 2021–2022 | Team Musicare | Existing dossier summarises supervisor reference |
 | 2022–2023 | Independent songwriting and reported EP; podcast files | CV and archive metadata; release unconfirmed |
 | 2023–2025 | Manuscript development, visual art collections | Archive metadata; dates are modification dates |
+| July 2025 | UNARMED; Quantum Epistemology; Dictionary of Extractive Economies | Publication dates from supplied bibliographic record and public publication pages; [bibliography](PUBLICATIONS.md) |
 | 2025 | Index Line collaborative publications | Copyright and framework attribution verified in documents |
 | 2026 onwards | Accessible creative practice, creative research and community arts | Existing programme and practice evidence; distinguish individual and organisational roles |
 

@@ -24,10 +24,11 @@ Accessibility is not simply an adjustment made after a work is finished. It is a
 ## Explore the portfolio
 
 - [Artist statement](ARTIST-STATEMENT.md) · [Artistic CV](ARTISTIC-CV.md) · [Practice timeline](PRACTICE-TIMELINE.md)
+- [Visual artwork gallery](gallery/README.md) · [Published books and bibliography](PUBLICATIONS.md)
 - [Selected works and collections](SELECTED-WORKS.md) · [Machine-readable catalogue](portfolio.json)
 - [Attribution and permissions](CREDITS.md) · [Creative research](creative-research/README.md) · [Accessible publishing](accessible-publishing/README.md) · [Community arts](community-arts/README.md)
 
-The catalogue identifies historical source evidence and candidate works without publishing unreleased masters, private archive links or third-party material. [Selected visual practice](collections/visual.md) now includes artist-confirmed pop-art book spreads, hand-rendered graphic compositions and pixel-art canvases, documented in seven supplied photographs.
+The catalogue includes seven artist-approved public photographs of selected visual works, a source-linked [bibliography of published books](PUBLICATIONS.md), and historical evidence or candidate works. Private archive links, unreleased masters and unrelated personal records are excluded. [Selected visual practice](collections/visual.md) documents the pop-art book spreads, hand-rendered graphic compositions and pixel-art canvases.
 
 ## Artistic practice and career development
 

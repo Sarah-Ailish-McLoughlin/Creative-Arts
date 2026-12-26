@@ -1,5 +1,7 @@
 # Accessible and experimental publishing
 
+See the [published-book bibliography](../PUBLICATIONS.md) for six ISBN-bearing author listings and a separate unresolved glossary-edition lead. Full text is not republished here.
+
 ## The Index Line — Zine Copyright Manifesto
 
 - Date basis: 2025
@@ -13,7 +15,7 @@
 - Date basis: 2025
 - Credit: Sarah Ailish McLoughlin and co-authors; The Index Line imprint; original framework: Sylvia Anne-Marie McLoughlin
 - Evidence: document-credit verified
-- Scope: Copyright and framework credit verified in PDF; printed ISBN matches manifesto; verify bibliographic edition identity before cataloguing separately by ISBN.
+- Scope: Copyright and framework credit verified in PDF; printed ISBN matches manifesto; verify bibliographic edition identity before cataloguing separately by ISBN. A public listing for the SSA Workbook Appendix assigns ISBN 9781923549081; reconcile edition/credit relationship before treating it as distinct.
 - Release: metadata only; artwork/sample release not established
 
 ## Index Line illustrated publishing geometry

@@ -39,6 +39,6 @@ Sarah confirms making both artworks; dates, dimensions, material and photographe
 
 ## Evidence and release
 
-Seven supplied photographs are bound to the existing private fellowship evidence records. They are documentary evidence, not seven independently verified distinct works. No private files or artwork photographs are reproduced here. Exhibition venue, formal artwork titles, dimensions, source-image rights and photographer credits still need checking.
+Seven supplied photographs are shown in the [public artwork gallery](../gallery/README.md) with artist approval on 26 December 2026. The source photos are also bound to existing private fellowship evidence records. They document the works, rather than establish seven independently verified distinct works. Exhibition venue, formal artwork titles, dimensions, source-image rights and photographer credits still need checking. No unrelated personal records are published.
 
 [Back to selected works](../SELECTED-WORKS.md) · [Credits](../CREDITS.md)

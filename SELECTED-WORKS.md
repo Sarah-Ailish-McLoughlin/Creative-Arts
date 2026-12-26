@@ -1,6 +1,6 @@
 # Selected works and collection leads
 
-This is a descriptive portfolio, not an unrestricted sample archive. The first three entries have explicit document credits. The selected visual works have artist-confirmed authorship and supplied photographic evidence; other entries identify practice evidence or candidates for further verification. Private sources and masters remain in their owning systems.
+This is a descriptive portfolio, not an unrestricted sample archive. The first three entries have explicit document credits. The selected visual works have artist-confirmed authorship and supplied photographic evidence; other entries identify practice evidence or candidates for further verification. Private sources and masters remain in their owning systems, while the seven photographs approved for public display are in the [visual gallery](gallery/README.md). Published books are listed in the [bibliography](PUBLICATIONS.md).
 
 | Work / evidence | Attribution | Evidence status |
 | --- | --- | --- |
@@ -23,5 +23,11 @@ This is a descriptive portfolio, not an unrestricted sample archive. The first t
 | [Podcast recording archive](collections/sound.md) | speaker, producer and editor credits pending | archive metadata verified |
 | [Index Line illustrated publishing geometry](collections/publishing.md) | The Index Line/EduLinked practice-method lineage; illustrator and author credits per master | existing MR3 evidence binding |
 | [Amplify Youth and Margins & Voices](collections/community.md) | Sarah — creative direction/cultural production as documented; participants own creative works | existing practice record |
+| [UNARMED: Pattern Theft and Semantic War: On the Extraction and Erasure of Marginal Frameworks in Algorithmic Systems](PUBLICATIONS.md) | Sarah Ailish McLoughlin — author; The Index Line — publisher | ISBN 9781923549005; screenshot and print-interior authorship checked; live Google Books resolver unavailable in retrieval |
+| [Quantum Epistemology: Sacred Systems Design](PUBLICATIONS.md) | Sarah Ailish McLoughlin — author; The Index Line — publisher | ISBN 9781923549067; public author, publisher, ISBN and publication date listing checked |
+| [The Dictionary of Extractive Economies](PUBLICATIONS.md) | Sarah Ailish McLoughlin — author; The Index Line — publisher | ISBN 9781923549098; public author, publisher, ISBN and publication date listing checked |
+| [The Ethics We Don’t Enforce: Inside the Quiet Economy of the NDIS](PUBLICATIONS.md) | Sarah Ailish McLoughlin — author; The Index Line — publisher | ISBN 9781923549135; public author, publisher and ISBN listing checked; publication date unresolved |
+| [Advocacy & Systems Strategy: Foundations, Frameworks, and the Future of Influence](PUBLICATIONS.md) | Sarah Ailish McLoughlin — author; The Index Line — publisher | ISBN 9781923549142; public author, publisher and ISBN listing checked; publication date unresolved |
+| [The Harm Thermodynamics Lexicon: An Integrated Dictionary for Advocacy and Systems Strategy](PUBLICATIONS.md) | Sarah Ailish McLoughlin — author; The Index Line — publisher | ISBN 9781923549159; public author, publisher and ISBN listings checked; date and DOI version unresolved (ResearchGate lists December 2025 / DOI 17796065; provider page DOI 17796066) |
 
 [Machine-readable catalogue](portfolio.json) · [Rights and credits](CREDITS.md)

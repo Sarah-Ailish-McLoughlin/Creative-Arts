@@ -1,7 +1,7 @@
 {
   "artist": "Sarah Ailish McLoughlin",
   "career_stage": "established",
-  "scope": "public descriptive projection; no underlying source files or private access links",
+  "scope": "Public portfolio with artist-approved visual photographs and bibliographic metadata; no unrestricted underlying masters or private access links.",
   "as_of": "2026-12-26",
   "source_policy": "Original archive, credited editions, MR3 evidence and existing ACC dossiers remain source-owned. Local catalogue keys are not canonical system IDs.",
   "works": [
@@ -36,7 +36,13 @@
       "evidence": "document-credit verified",
       "notes": "Copyright and framework credit verified in PDF; printed ISBN matches manifesto; verify bibliographic edition identity before cataloguing separately by ISBN.",
       "collection": "publishing",
-      "public_release": "metadata only; artwork/sample release not established"
+      "public_release": "metadata only; artwork/sample release not established",
+      "bibliographic_lead": {
+        "title": "A Foundational Framework for Ethical Artificial Intelligence — SSA Workbook Appendix: Lived Experience Glossary",
+        "isbn": "9781923549081",
+        "source": "https://www.strategicadvocacy.com.au/academic-foundation/ethical-ai-foundational-framework-lived-experience-glossary/",
+        "status": "public listing credits Sarah Ailish McLoughlin and The Index Line. Relationship to the collaborative Metadata Protected Edition and printed ISBN 9781923549012 unresolved; do not count as a distinct edition or override shared credits."
+      }
     },
     {
       "id": "the-holy-show",
@@ -146,7 +152,7 @@
       "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
       "notes": "Five supplied photographs document two book spreads and three hand-rendered graphic compositions. The 34-item archive is not individually verified. Referenced commercial/third-party imagery retains underlying rights.",
       "collection": "visual",
-      "public_release": "metadata only; artwork/sample release not established",
+      "public_release": "Selected supplied photographs approved for public portfolio display by artist, 26 December 2026; no blanket licence.",
       "visual_evidence": [
         {
           "id": "pop-reality-spread",
@@ -155,7 +161,10 @@
           "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
           "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
           "date_basis": "filename indicates 2019-09-23",
-          "release": "private evidence; no public image release"
+          "release": "artist-approved public portfolio display, 26 December 2026; rights of underlying references and photographer not transferred",
+          "asset_path": "gallery/assets/the-reality.webp",
+          "source_filename": "20190923_121149 exhibition pop art (14) (1).webp",
+          "sha256": "15021eeece9dec09de35b9da76343c582a889dbed47e23e980f3b9a5d1e3a8e2"
         },
         {
           "id": "pop-sequential-book",
@@ -164,7 +173,10 @@
           "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
           "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
           "date_basis": "filename indicates 2019-09-23",
-          "release": "private evidence; no public image release"
+          "release": "artist-approved public portfolio display, 26 December 2026; rights of underlying references and photographer not transferred",
+          "asset_path": "gallery/assets/sequential-pop-art-book.webp",
+          "source_filename": "20190923_121149 exhibition pop art (11) (1) (1).webp",
+          "sha256": "b546f53a0cf557a478d0e62336a311bfef8ce8866197ba56601c43ba4e65e398"
         },
         {
           "id": "pop-bam",
@@ -173,7 +185,10 @@
           "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
           "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
           "date_basis": "filename indicates 2019-09-23",
-          "release": "private evidence; no public image release"
+          "release": "artist-approved public portfolio display, 26 December 2026; rights of underlying references and photographer not transferred",
+          "asset_path": "gallery/assets/bam-and-the-dirt-is-gone.webp",
+          "source_filename": "20190923_121149 exhibition pop art (28) (1) (1).webp",
+          "sha256": "ad105ff1a48c7318ee0b99835d41031abd96dc27867444227085fd173d4e6cc9"
         },
         {
           "id": "pop-cropped-portrait",
@@ -182,7 +197,10 @@
           "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
           "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
           "date_basis": "filename indicates 2019-09-23",
-          "release": "private evidence; no public image release"
+          "release": "artist-approved public portfolio display, 26 December 2026; rights of underlying references and photographer not transferred",
+          "asset_path": "gallery/assets/cropped-portrait.webp",
+          "source_filename": "20190923_121149 exhibition pop art (29) (1).webp",
+          "sha256": "46fc40739daeb602f7bd1fd7fbd16c7a94c34783b532d2ffb8cc23a8343e6c49"
         },
         {
           "id": "pop-memory",
@@ -191,7 +209,10 @@
           "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
           "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
           "date_basis": "filename indicates 2019-09-23",
-          "release": "private evidence; no public image release"
+          "release": "artist-approved public portfolio display, 26 December 2026; rights of underlying references and photographer not transferred",
+          "asset_path": "gallery/assets/youre-remembering-it-all-wrong.webp",
+          "source_filename": "20190923_121149 exhibition pop art (33) (1) (1).webp",
+          "sha256": "9171d458d2ef0ac2806dec720128cbdf1fe0617350f752e4ee1a9cc15634bf1c"
         }
       ]
     },
@@ -204,7 +225,7 @@
       "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
       "notes": "Two supplied photographs document artist-made canvases referencing Ms. Pac-Man and Pac-Man imagery. Artist ownership of the physical works does not establish rights to the game characters.",
       "collection": "visual",
-      "public_release": "descriptive metadata only; image permissions not established",
+      "public_release": "Selected supplied photographs approved for public portfolio display by artist, 26 December 2026; no blanket licence.",
       "visual_evidence": [
         {
           "id": "pixel-bow",
@@ -213,7 +234,10 @@
           "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
           "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
           "date_basis": "unconfirmed",
-          "release": "private evidence; no public image release"
+          "release": "artist-approved public portfolio display, 26 December 2026; rights of underlying references and photographer not transferred",
+          "asset_path": "gallery/assets/pixel-art-figure-with-bow.webp",
+          "source_filename": "use-pacwoman-2_4204237462_o.webp",
+          "sha256": "92071de4a01bce047c123a94d106649c1dbf694b5cce70b916eab5bb11d5b203"
         },
         {
           "id": "pixel-ghost",
@@ -222,7 +246,10 @@
           "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
           "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
           "date_basis": "unconfirmed",
-          "release": "private evidence; no public image release"
+          "release": "artist-approved public portfolio display, 26 December 2026; rights of underlying references and photographer not transferred",
+          "asset_path": "gallery/assets/pixel-art-red-ghost.webp",
+          "source_filename": "pacman-ghostie-use_4203477447_o.webp",
+          "sha256": "ef4bfd72f4b2bdb7d081a245a6a3eeb8084646e0e1de21ed7d2d8f8cc7217748"
         }
       ]
     },
@@ -280,6 +307,127 @@
       "notes": "Organisational context only; no completed participant work, impact or right to publish inferred.",
       "collection": "community",
       "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "unarmed-pattern-theft",
+      "title": "UNARMED: Pattern Theft and Semantic War: On the Extraction and Erasure of Marginal Frameworks in Algorithmic Systems",
+      "discipline": "literary nonfiction / independent publishing",
+      "date": "2025-07-04",
+      "credit": "Sarah Ailish McLoughlin — author; The Index Line — imprint/publisher as catalogued",
+      "evidence": "screenshot and print-interior authorship checked; live Google Books resolver unavailable in retrieval",
+      "notes": "Critical writing on the extraction, reinterpretation and attribution of marginalised frameworks in algorithmic systems.",
+      "collection": "publishing",
+      "public_release": "bibliographic record and source links only; full text not republished",
+      "bibliography": {
+        "isbn13": "9781923549005",
+        "publication_date": "2025-07-04",
+        "author": "Sarah Ailish McLoughlin",
+        "publisher": "The Index Line",
+        "source": "Google Books bibliographic screenshot supplied by artist (4 July 2025); retained print interior credits Sarah Ailish McLoughlin and EduAlliance",
+        "source_url": "https://books.google.com/books?vid=ISBN9781923549005",
+        "source_status": "screenshot and print-interior authorship checked; live Google Books resolver unavailable in retrieval"
+      }
+    },
+    {
+      "id": "quantum-epistemology",
+      "title": "Quantum Epistemology: Sacred Systems Design",
+      "discipline": "literary nonfiction / independent publishing",
+      "date": "2025-07-08",
+      "credit": "Sarah Ailish McLoughlin — author; The Index Line — imprint/publisher as catalogued",
+      "evidence": "public author, publisher, ISBN and publication date listing checked",
+      "notes": "A framework for meaning, relational interpretation and knowledge integrity in technological systems.",
+      "collection": "publishing",
+      "public_release": "bibliographic record and source links only; full text not republished",
+      "bibliography": {
+        "isbn13": "9781923549067",
+        "publication_date": "2025-07-08",
+        "author": "Sarah Ailish McLoughlin",
+        "publisher": "The Index Line",
+        "source": "Strategic Advocacy Australia publication details",
+        "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/quantum-epistemology-sacred-systems-design/",
+        "source_status": "public author, publisher, ISBN and publication date listing checked"
+      }
+    },
+    {
+      "id": "dictionary-extractive-economies",
+      "title": "The Dictionary of Extractive Economies",
+      "discipline": "literary nonfiction / independent publishing",
+      "date": "2025-07-10",
+      "credit": "Sarah Ailish McLoughlin — author; The Index Line — imprint/publisher as catalogued",
+      "evidence": "public author, publisher, ISBN and publication date listing checked",
+      "notes": "A specialist glossary of conceptual extraction, appropriation, and resistance.",
+      "collection": "publishing",
+      "public_release": "bibliographic record and source links only; full text not republished",
+      "bibliography": {
+        "isbn13": "9781923549098",
+        "publication_date": "2025-07-10",
+        "author": "Sarah Ailish McLoughlin",
+        "publisher": "The Index Line",
+        "source": "Strategic Advocacy Australia publication details",
+        "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/dictionary-of-extractive-economies/",
+        "source_status": "public author, publisher, ISBN and publication date listing checked"
+      }
+    },
+    {
+      "id": "ethics-we-dont-enforce",
+      "title": "The Ethics We Don’t Enforce: Inside the Quiet Economy of the NDIS",
+      "discipline": "literary nonfiction / independent publishing",
+      "date": "publication date unconfirmed",
+      "credit": "Sarah Ailish McLoughlin — author; The Index Line — imprint/publisher as catalogued",
+      "evidence": "public author, publisher and ISBN listing checked; publication date unresolved",
+      "notes": "Critical writing on distributed responsibility, ethics and institutional accountability.",
+      "collection": "publishing",
+      "public_release": "bibliographic record and source links only; full text not republished",
+      "bibliography": {
+        "isbn13": "9781923549135",
+        "publication_date": null,
+        "author": "Sarah Ailish McLoughlin",
+        "publisher": "The Index Line",
+        "source": "Strategic Advocacy Australia publication details",
+        "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/ethics-we-dont-enforce/",
+        "source_status": "public author, publisher and ISBN listing checked; publication date unresolved"
+      }
+    },
+    {
+      "id": "advocacy-and-systems-strategy",
+      "title": "Advocacy & Systems Strategy: Foundations, Frameworks, and the Future of Influence",
+      "discipline": "literary nonfiction / independent publishing",
+      "date": "publication date unconfirmed",
+      "credit": "Sarah Ailish McLoughlin — author; The Index Line — imprint/publisher as catalogued",
+      "evidence": "public author, publisher and ISBN listing checked; publication date unresolved",
+      "notes": "Foundations and methods of influence and advocacy across complex systems.",
+      "collection": "publishing",
+      "public_release": "bibliographic record and source links only; full text not republished",
+      "bibliography": {
+        "isbn13": "9781923549142",
+        "publication_date": null,
+        "author": "Sarah Ailish McLoughlin",
+        "publisher": "The Index Line",
+        "source": "Strategic Advocacy Australia publication details",
+        "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/advocacy-systems-strategy/",
+        "source_status": "public author, publisher and ISBN listing checked; publication date unresolved"
+      }
+    },
+    {
+      "id": "harm-thermodynamics-lexicon",
+      "title": "The Harm Thermodynamics Lexicon: An Integrated Dictionary for Advocacy and Systems Strategy",
+      "discipline": "literary nonfiction / independent publishing",
+      "date": "publication date unconfirmed",
+      "credit": "Sarah Ailish McLoughlin — author; The Index Line — imprint/publisher as catalogued",
+      "evidence": "public author, publisher and ISBN listings checked; date and DOI version unresolved (ResearchGate lists December 2025 / DOI 17796065; provider page DOI 17796066)",
+      "notes": "An organised vocabulary of the structural and relational dynamics of harm.",
+      "collection": "publishing",
+      "public_release": "bibliographic record and source links only; full text not republished",
+      "bibliography": {
+        "isbn13": "9781923549159",
+        "publication_date": null,
+        "author": "Sarah Ailish McLoughlin",
+        "publisher": "The Index Line",
+        "source": "Strategic Advocacy Australia publication details and ResearchGate book listing",
+        "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/harm-thermodynamics-lexicon/",
+        "source_status": "public author, publisher and ISBN listings checked; date and DOI version unresolved (ResearchGate lists December 2025 / DOI 17796065; provider page DOI 17796066)",
+        "additional_source": "https://www.researchgate.net/publication/398268818_The_Harm_Thermodynamics_Lexicon_An_Integrated_Dictionary_for_Advocacy_and_Systems_Strategy"
+      }
     }
   ]
 }
