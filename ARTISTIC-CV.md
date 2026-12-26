@@ -8,7 +8,11 @@ Selected visual practice: artist-confirmed pop-art book spreads and hand-rendere
 
 Selected published books include UNARMED, Quantum Epistemology: Sacred Systems Design, The Dictionary of Extractive Economies, The Ethics We Don’t Enforce, Advocacy & Systems Strategy and The Harm Thermodynamics Lexicon. [ISBN-linked bibliography and source qualifications](PUBLICATIONS.md).
 
-Public digital writing: 17 selected bylined articles (2024–2026) across Medium, UNARMED and LinkedIn; [literary catalogue](collections/literary.md). Amazon author catalogue displays 14 Kindle listings; the [bibliography](PUBLICATIONS.md) reconciles product identities without double-counting print/Kindle variants or claiming unverified full edition credits.
+Public digital writing: 23 selected bylined articles (2024–2026) across Medium, UNARMED, LinkedIn and Brainz Magazine; [literary catalogue](collections/literary.md). Amazon author catalogue displays 14 Kindle listings; the [bibliography](PUBLICATIONS.md) reconciles product identities without double-counting print/Kindle variants or claiming unverified full edition credits.
+
+External publication role: [Brainz Magazine Senior Level Executive Contributor](https://www.brainzmagazine.com/executive-contributor/sarah-ailish-mcloughlin), with six selected bylined articles. The publisher profile displays named CREA Global Awards and Brainz 500 Global Awards recognition entries; years are not specified on that page. These are broader professional recognitions, not verified arts grants or fellowships.
+
+Conceptual research: [Meaning Integrity Model Concept Note](https://philpapers.org/rec/MCLMIM), PhilPapers MCLMIM, indexed author record (not verified peer-reviewed). Applied design practice: [EduLinked Free Toolkits](https://www.edulinked.com.au/free-toolkit/), a collectively produced public accessible communication and publishing portfolio.
 
 Selected credited writing: Versioned Silence (composition date unresolved); collaborative publications: The Index Line — Zine Copyright Manifesto and Lived Experience Glossary — Metadata Protected Edition (2025).
 

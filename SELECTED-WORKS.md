@@ -29,7 +29,10 @@ This is a descriptive portfolio, not an unrestricted sample archive. The first t
 | [The Ethics We Don’t Enforce: Inside the Quiet Economy of the NDIS](PUBLICATIONS.md) | Sarah Ailish McLoughlin — author; The Index Line — publisher | ISBN 9781923549135; public author, publisher and ISBN listing checked; publication date unresolved |
 | [Advocacy & Systems Strategy: Foundations, Frameworks, and the Future of Influence](PUBLICATIONS.md) | Sarah Ailish McLoughlin — author; The Index Line — publisher | ISBN 9781923549142; public author, publisher and ISBN listing checked; publication date unresolved |
 | [The Harm Thermodynamics Lexicon: An Integrated Dictionary for Advocacy and Systems Strategy](PUBLICATIONS.md) | Sarah Ailish McLoughlin — author; The Index Line — publisher | ISBN 9781923549159; public author, publisher and ISBN listings checked; date and DOI version unresolved (ResearchGate lists December 2025 / DOI 17796065; provider page DOI 17796066) |
-| [Public essays and creative nonfiction](collections/literary.md#public-essays-commentary-and-creative-nonfiction) | Sarah Ailish McLoughlin — author | 17 selected bylined articles from 2024–2026 |
+| [Public essays and creative nonfiction](collections/literary.md#public-essays-commentary-and-creative-nonfiction) | Sarah Ailish McLoughlin — author | 23 selected bylined articles from 2024–2026 |
 | [We Resist Erasure and additional Kindle editions](PUBLICATIONS.md#amazon-kindle-catalogue--14-retailer-listings) | author catalogue; collaborative credits retained | 14 ASINs, edition relationships qualified |
+| [Brainz Magazine contributions](collections/literary.md#brainz-magazine--executive-contributor) | Sarah Ailish McLoughlin — author; Brainz Magazine — publication | Six bylined articles |
+| [Meaning Integrity Model Concept Note](creative-research/README.md#meaning-integrity-model-concept-note) | Sarah Ailish McLoughlin — indexed author | PhilPapers MCLMIM; concept note, not proven peer-reviewed |
+| [EduLinked Free Toolkits](accessible-publishing/README.md#applied-accessible-visual-communication--edulinked-free-toolkits) | EduLinked — provider; Sarah — practice context; item-level credits retained | Public request page; five variants and eight guide families |
 
 [Machine-readable catalogue](portfolio.json) · [Rights and credits](CREDITS.md)

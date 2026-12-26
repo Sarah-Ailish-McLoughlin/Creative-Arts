@@ -45,7 +45,11 @@ This selected bibliography documents published-book evidence from the artist’s
 
 ## Public essays and digital publications
 
-See [literary arts — public essays](collections/literary.md#public-essays-commentary-and-creative-nonfiction) for 17 selected attributable articles and the UNARMED Medium publication. Digital periodical articles are separate from the book bibliography.
+See [literary arts — public essays](collections/literary.md#public-essays-commentary-and-creative-nonfiction) for 17 selected attributable articles and the UNARMED Medium publication, and [six Brainz Magazine contributions](collections/literary.md#brainz-magazine--executive-contributor). Digital periodical articles are separate from the book bibliography.
+
+## Indexed conceptual research
+
+[Meaning Integrity Model Concept Note](https://philpapers.org/rec/MCLMIM), Sarah Ailish McLoughlin, PhilPapers record MCLMIM. The index links [DOI 10.5281/zenodo.17906875](https://doi.org/10.5281/zenodo.17906875); direct resolution unavailable during retrieval; publication date and version not confirmed. This is an indexed concept note, not verified peer-reviewed research. [Creative research context](creative-research/README.md).
 
 ## Collaborative editions and unresolved bibliographic relationships
 

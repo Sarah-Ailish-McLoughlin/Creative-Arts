@@ -56,4 +56,17 @@ These 17 selected publications carry Sarah Ailish McLoughlin's public byline. Th
 | [Empowerment Theatre With Lethal Consequences](https://medium.com/@sarah_ailish_mcloughlin/empowerment-theatre-with-lethal-consequences-d3e7e71be8fe) | 2026-01-15 | critical essay |
 | [Amplify Youth: A New Space for Young Voices to Be Heard](https://medium.com/@sarah_ailish_mcloughlin/amplify-youth-a-new-space-for-young-voices-to-be-heard-c7cd938df4c6) | 2026-04-04 | community arts essay; programme collaboration with Clara Dyer |
 
+## Brainz Magazine — executive contributor
+
+[Publisher contributor profile](https://www.brainzmagazine.com/executive-contributor/sarah-ailish-mcloughlin) identifies Sarah Ailish McLoughlin as Senior Level Executive Contributor and Founder & Learning Systems Architect. These six original bylined magazine contributions are separate from Medium and book editions. Four dates display month/day only; 2026 is inferred from the sequence and source recency, not independently verified against publication metadata. Article titles are bibliographic metadata, not endorsements of their factual claims.
+
+| Article | Publication date | Practice relevance |
+| --- | --- | --- |
+| [Human Verification Is Becoming the Most Valuable Skill in the AI Economy](https://www.brainzmagazine.com/post/human-verification-is-becoming-the-most-valuable-skill-in-the-ai-economy) | 2026-07-28 (year inferred) | editorial judgement, provenance and originality |
+| [AI is a Feedback Accelerator, Not Just a Productivity Tool](https://www.brainzmagazine.com/post/ai-is-a-feedback-accelerator-not-just-a-productivity-tool) | 2026-07-10 (year inferred) | creative process and reflective iteration |
+| [Designing AI for Different Brains and the Missing Layer in Ethical AI](https://www.brainzmagazine.com/post/designing-ai-for-different-brains-and-the-missing-layer-in-ethical-ai) | 2026-04-01 (year inferred) | inclusive design and accessible technology |
+| [What is Metadata Sovereignty in AI and Why It Changes Everything](https://www.brainzmagazine.com/post/what-is-metadata-sovereignty-in-ai-and-why-it-changes-everything) | 2026-03-31 (year inferred) | meaning, attribution and authorship |
+| [Designing Support Systems That Protect Your Self-Advocacy Energy](https://www.brainzmagazine.com/post/designing-support-systems-that-protect-your-self-advocacy-energy) | 2025-12-01 | reflective nonfiction and support design |
+| [Why Self-Advocacy Is the Number 1 Predictor of Success and How to Build It Strategically](https://www.brainzmagazine.com/post/why-self-advocacy-is-the-number-1-predictor-of-success-and-how-to-build-it-strategically) | 2025-08-22 | advocacy and professional commentary |
+
 [Back to selected works](../SELECTED-WORKS.md) · [Credits](../CREDITS.md)

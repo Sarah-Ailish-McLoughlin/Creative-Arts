@@ -762,6 +762,253 @@
         "source_url": "https://www.amazon.com.au/dp/B0FGWPWMHP",
         "source_status": "author catalogue association; complete credit roster unverified"
       }
+    },
+    {
+      "id": "brainz-human-verification",
+      "title": "Human Verification Is Becoming the Most Valuable Skill in the AI Economy",
+      "discipline": "literary nonfiction / magazine contribution",
+      "date": "2026-07-28",
+      "credit": "Sarah Ailish McLoughlin — author; Brainz Magazine — publication",
+      "collection": "literary",
+      "evidence": "publisher contributor profile and individual article byline checked",
+      "notes": "editorial judgement, provenance and originality; day and month explicit; 2026 inferred from article sequence and recency",
+      "public_release": "bibliographic record and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication": "Brainz Magazine",
+        "publication_date": "2026-07-28",
+        "date_status": "day and month explicit; 2026 inferred from article sequence and recency",
+        "date_display": "Jul 28",
+        "source_url": "https://www.brainzmagazine.com/post/human-verification-is-becoming-the-most-valuable-skill-in-the-ai-economy",
+        "source_status": "public article byline and publisher profile checked"
+      }
+    },
+    {
+      "id": "brainz-feedback-accelerator",
+      "title": "AI is a Feedback Accelerator, Not Just a Productivity Tool",
+      "discipline": "literary nonfiction / magazine contribution",
+      "date": "2026-07-10",
+      "credit": "Sarah Ailish McLoughlin — author; Brainz Magazine — publication",
+      "collection": "literary",
+      "evidence": "publisher contributor profile and individual article byline checked",
+      "notes": "creative process and reflective iteration; day and month explicit; 2026 inferred from article sequence and recency",
+      "public_release": "bibliographic record and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication": "Brainz Magazine",
+        "publication_date": "2026-07-10",
+        "date_status": "day and month explicit; 2026 inferred from article sequence and recency",
+        "date_display": "Jul 10",
+        "source_url": "https://www.brainzmagazine.com/post/ai-is-a-feedback-accelerator-not-just-a-productivity-tool",
+        "source_status": "public article byline and publisher profile checked"
+      }
+    },
+    {
+      "id": "brainz-different-brains",
+      "title": "Designing AI for Different Brains and the Missing Layer in Ethical AI",
+      "discipline": "literary nonfiction / magazine contribution",
+      "date": "2026-04-01",
+      "credit": "Sarah Ailish McLoughlin — author; Brainz Magazine — publication",
+      "collection": "literary",
+      "evidence": "publisher contributor profile and individual article byline checked",
+      "notes": "inclusive design and accessible technology; day and month explicit; 2026 inferred from article sequence and recency",
+      "public_release": "bibliographic record and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication": "Brainz Magazine",
+        "publication_date": "2026-04-01",
+        "date_status": "day and month explicit; 2026 inferred from article sequence and recency",
+        "date_display": "Apr 1",
+        "source_url": "https://www.brainzmagazine.com/post/designing-ai-for-different-brains-and-the-missing-layer-in-ethical-ai",
+        "source_status": "public article byline and publisher profile checked"
+      }
+    },
+    {
+      "id": "brainz-metadata-sovereignty",
+      "title": "What is Metadata Sovereignty in AI and Why It Changes Everything",
+      "discipline": "literary nonfiction / magazine contribution",
+      "date": "2026-03-31",
+      "credit": "Sarah Ailish McLoughlin — author; Brainz Magazine — publication",
+      "collection": "literary",
+      "evidence": "publisher contributor profile and individual article byline checked",
+      "notes": "meaning, attribution and authorship; day and month explicit; 2026 inferred from article sequence and recency",
+      "public_release": "bibliographic record and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication": "Brainz Magazine",
+        "publication_date": "2026-03-31",
+        "date_status": "day and month explicit; 2026 inferred from article sequence and recency",
+        "date_display": "Mar 31",
+        "source_url": "https://www.brainzmagazine.com/post/what-is-metadata-sovereignty-in-ai-and-why-it-changes-everything",
+        "source_status": "public article byline and publisher profile checked"
+      }
+    },
+    {
+      "id": "brainz-self-advocacy-energy",
+      "title": "Designing Support Systems That Protect Your Self-Advocacy Energy",
+      "discipline": "literary nonfiction / magazine contribution",
+      "date": "2025-12-01",
+      "credit": "Sarah Ailish McLoughlin — author; Brainz Magazine — publication",
+      "collection": "literary",
+      "evidence": "publisher contributor profile and individual article byline checked",
+      "notes": "reflective nonfiction and support design; explicit full date",
+      "public_release": "bibliographic record and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication": "Brainz Magazine",
+        "publication_date": "2025-12-01",
+        "date_status": "explicit full date",
+        "date_display": "Dec 1, 2025",
+        "source_url": "https://www.brainzmagazine.com/post/designing-support-systems-that-protect-your-self-advocacy-energy",
+        "source_status": "public article byline and publisher profile checked"
+      }
+    },
+    {
+      "id": "brainz-self-advocacy-success",
+      "title": "Why Self-Advocacy Is the Number 1 Predictor of Success and How to Build It Strategically",
+      "discipline": "literary nonfiction / magazine contribution",
+      "date": "2025-08-22",
+      "credit": "Sarah Ailish McLoughlin — author; Brainz Magazine — publication",
+      "collection": "literary",
+      "evidence": "publisher contributor profile and individual article byline checked",
+      "notes": "advocacy and professional commentary; explicit full date",
+      "public_release": "bibliographic record and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication": "Brainz Magazine",
+        "publication_date": "2025-08-22",
+        "date_status": "explicit full date",
+        "date_display": "Aug 22, 2025",
+        "source_url": "https://www.brainzmagazine.com/post/why-self-advocacy-is-the-number-1-predictor-of-success-and-how-to-build-it-strategically",
+        "source_status": "public article byline and publisher profile checked"
+      }
+    },
+    {
+      "id": "meaning-integrity-model-concept-note",
+      "title": "Meaning Integrity Model Concept Note",
+      "discipline": "conceptual research / philosophy of communication",
+      "date": "publication date unverified",
+      "credit": "Sarah Ailish McLoughlin — author as indexed by PhilPapers",
+      "collection": "creative-research",
+      "evidence": "PhilPapers record MCLMIM and abstract checked; DOI linked by index, resolver not independently verified",
+      "notes": "Conceptual framework about preserving intended meaning across communication and interpretation. Relevant to accessible publishing, authorship and semantic integrity; not evidence of peer review, empirical validation or an individual artwork.",
+      "public_release": "bibliographic record and source links only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "source_url": "https://philpapers.org/rec/MCLMIM",
+        "record_id": "MCLMIM",
+        "doi": "10.5281/zenodo.17906875",
+        "doi_status": "extracted from PhilPapers outgoing DOI link; direct resolution unavailable",
+        "publication_date": null
+      }
+    },
+    {
+      "id": "edulinked-free-toolkit-portfolio",
+      "title": "EduLinked Free Toolkits — accessible visual communication and publishing",
+      "discipline": "applied visual communication / accessible publishing / participatory design",
+      "date": "public page observed 2026-12-26; creation dates unverified",
+      "credit": "EduLinked Pty Ltd — public provider/publisher; Sarah Ailish McLoughlin — founder and learning systems architect (practice context); item-level designers, writers, illustrators, co-designers and partner credits remain with their source records",
+      "collection": "publishing",
+      "evidence": "live public toolkit page; five selectable toolkit variants and eight guide families in PDF/Word displayed",
+      "notes": "Free request-based packs; direct downloads are page access guides, not complete packs. Auslan script/transcript is production support, not evidence of completed Auslan video. No delivery counts, efficacy, individual authorship or accessibility certification inferred.",
+      "public_release": "public-source metadata and link only",
+      "source_url": "https://www.edulinked.com.au/free-toolkit/",
+      "outputs": {
+        "toolkits": [
+          {
+            "title": "Community Communication Toolkit",
+            "description": "large-print symbol cards, printable sheets and instructions"
+          },
+          {
+            "title": "Community Communication Toolkit — Specialised Supported Employment version",
+            "description": "workplace-specific option in the request form; pack content not inspected"
+          },
+          {
+            "title": "Connection & Connectivity Confidence Toolkit",
+            "description": "visual troubleshooting prompts, guidance and checklist"
+          },
+          {
+            "title": "Connecting Safely Online Toolkit",
+            "description": "visual safety prompts, activity and poster"
+          },
+          {
+            "title": "Practical Accessibility Supports Toolkit",
+            "description": "adjustment prompts and printable reference sheets"
+          }
+        ],
+        "accessible_guides": [
+          {
+            "title": "Easy Read guide",
+            "formats": [
+              "PDF",
+              "Word"
+            ],
+            "status": "listed on public page; individual file contents not inspected"
+          },
+          {
+            "title": "Large print guide",
+            "formats": [
+              "PDF",
+              "Word"
+            ],
+            "status": "listed on public page; individual file contents not inspected"
+          },
+          {
+            "title": "Which toolkit should I choose?",
+            "formats": [
+              "PDF",
+              "Word"
+            ],
+            "status": "listed on public page; individual file contents not inspected"
+          },
+          {
+            "title": "How to request a toolkit",
+            "formats": [
+              "PDF",
+              "Word"
+            ],
+            "status": "listed on public page; individual file contents not inspected"
+          },
+          {
+            "title": "Privacy and consent guide",
+            "formats": [
+              "PDF",
+              "Word"
+            ],
+            "status": "listed on public page; individual file contents not inspected"
+          },
+          {
+            "title": "Communication support card",
+            "formats": [
+              "PDF",
+              "Word"
+            ],
+            "status": "listed on public page; individual file contents not inspected"
+          },
+          {
+            "title": "Support worker and educator checklist",
+            "formats": [
+              "PDF",
+              "Word"
+            ],
+            "status": "listed on public page; individual file contents not inspected"
+          },
+          {
+            "title": "Auslan script and transcript",
+            "formats": [
+              "PDF",
+              "Word"
+            ],
+            "status": "listed on public page; individual file contents not inspected"
+          }
+        ],
+        "partners_listed": [
+          "Regional Tech Hub",
+          "Good Things Foundation",
+          "Local and regional partners",
+          "EduPsyched"
+        ]
+      }
     }
   ],
   "retail_editions": [
@@ -945,6 +1192,39 @@
       "id": "goodreads-author",
       "url": "https://www.goodreads.com/author/show/34475588.Sarah_McLoughlin",
       "status": "search-index lead for collaborative work only; mixed-name page"
+    },
+    {
+      "id": "brainz-contributor",
+      "url": "https://www.brainzmagazine.com/executive-contributor/sarah-ailish-mcloughlin",
+      "status": "publisher profile verified; Senior Level Executive Contributor, six listed articles"
+    },
+    {
+      "id": "philpapers-meaning-integrity",
+      "url": "https://philpapers.org/rec/MCLMIM",
+      "status": "indexed concept note, author and abstract verified; DOI link not independently resolved"
+    },
+    {
+      "id": "edulinked-public-toolkit",
+      "url": "https://www.edulinked.com.au/free-toolkit/",
+      "status": "public programme and accessible guide inventory verified; no sole authorship or completed delivery claim"
+    }
+  ],
+  "recognition": [
+    {
+      "title": "CREA Global Awards",
+      "source_url": "https://www.brainzmagazine.com/executive-contributor/sarah-ailish-mcloughlin",
+      "recipient": "Sarah Ailish McLoughlin",
+      "issuer": "Brainz Magazine",
+      "status": "named recognition entry shown on publisher profile; year not stated on profile; not an arts fellowship or grant",
+      "year": null
+    },
+    {
+      "title": "Brainz 500 Global Awards",
+      "source_url": "https://www.brainzmagazine.com/executive-contributor/sarah-ailish-mcloughlin",
+      "recipient": "Sarah Ailish McLoughlin",
+      "issuer": "Brainz Magazine",
+      "status": "named recognition entry shown on publisher profile; year not stated on profile; not an arts fellowship or grant",
+      "year": null
     }
   ]
 }
