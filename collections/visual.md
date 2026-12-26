@@ -74,3 +74,24 @@ Repeated tiles and colour variants are not counted twice. This is an archival de
 Seven supplied photographs are shown in the [public artwork gallery](../gallery/README.md) with artist approval on 26 December 2026. The source photos are also bound to existing private fellowship evidence records. They document the works, rather than establish seven independently verified distinct works. Exhibition venue, formal artwork titles, dimensions, source-image rights and photographer credits still need checking. No unrelated personal records are published.
 
 [Back to selected works](../SELECTED-WORKS.md) · [Credits](../CREDITS.md)
+
+## AI-assisted editorial illustration and visual advocacy
+
+Artist-supplied search-result reference identifies AI-generated art used in public-facing communication. The digital illustrations use crochet-like textures and miniature figures as a visual language for belonging, accessibility and navigating support systems. This is a digital illustration/creative-technology strand, **not physical textile craft**. The artist's description establishes AI involvement; the generation tools, prompt/editing role, collaborator credits and exact publication identity remain unverified.
+
+| Visible image lead (as supplied) | Public source trail |
+| --- | --- |
+| Measure with Heart / Belonging | [LinkedIn profile](https://au.linkedin.com/in/sarahailishmcloughlin), which lists *The Metrics of Belonging: Measuring What Really Matters*, 2 February 2026. |
+| Belonging is a Feeling | Screenshot lead; original post not recovered. |
+| Accessibility in 30 Minutes — Inclusion by Design | [Related article, 21 December 2025](https://www.linkedin.com/pulse/accessibility-30-minutes-spot-check-changes-sarah-ailish-mcloughlin-byqpc). |
+| Understanding, one piece at a time | [Related NDIS article, 13 November 2025](https://www.linkedin.com/pulse/designing-support-what-ndis-teaches-us-inclusion-mcloughlin-zuwrc); original illustration post unresolved. |
+| Inclusion starts with understanding the system | Navigation-themed image; same related NDIS article is a discovery lead, not a verified image match. |
+
+The public articles and posting account are independently checked; exact image-to-post relationships are not. [Instagram @edu.linked](https://www.instagram.com/edu.linked/) remains a source lead; live retrieval did not establish individual post dates or permalinks. No images, search screenshots, private Canva links or source masters are redistributed. The artistic interpretation is that approachable visual metaphors may communicate complex concepts; neither audience impact nor accessibility conformance is independently established.
+
+## Accessible visual editorial carousels
+
+- [Signals in the System](https://www.linkedin.com/posts/sarahailishmcloughlin_signals-in-the-system-whats-happening-in-activity-7373203918094450688-XAz5) — named public post with six slide descriptions, including visual hierarchy, symbols and calls to action. This is direct evidence of purposeful image–text composition and text alternatives.
+- [Inclusion diagnostic resource](https://www.linkedin.com/posts/sarahailishmcloughlin_inclusion-organizationalchange-psychologicalsafety-activity-7398888163722600448-FeRF) — named public post describing a five-page visual/editorial diagnostic structure. The original design credits and complete pages remain unverified.
+
+These are separate examples of accessible editorial storytelling; no AI production method is inferred for either carousel.

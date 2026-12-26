@@ -23,5 +23,7 @@
 | Historical, dates unresolved | EduPsyched / @edu.linked visual communication and creative-participation archive | Artist-supplied screenshots; post dates, item credits, and masters pending |
 | 2025 | SSA Non-Verbal & AAC-Friendly Creative Arts Curriculum | Archived Zenodo public listing, named author, publisher and DOI; model not delivered programme |
 | 2026 onwards | Accessible creative practice, creative research and community arts | Existing programme and practice evidence; distinguish individual and organisational roles |
+| November–December 2025; February 2026 | Related EduPsyched editorial publications on support systems, accessibility and belonging | Two public dated articles and one dated profile listing; exact AI illustration production dates unverified |
+| Date unconfirmed | AI-assisted editorial illustration and accessible visual carousels | Artist-supplied reference plus two public carousel posts, no image redistribution |
 
 No uninterrupted professional-practice duration or specific fellowship eligibility is inferred.

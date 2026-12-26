@@ -116,3 +116,12 @@ Six individually checked pages identify this series; wider scope, individual byl
 These are catalogue links, not reproduced texts; the series retains its source rights and attribution requirements.
 
 [Back to selected works](../SELECTED-WORKS.md) · [Credits](../CREDITS.md)
+
+## LinkedIn editorial publications and Inclusion by Design
+
+| Publication | Date | Attribution |
+| --- | --- | --- |
+| [Designing Support: What NDIS Teaches Us About Inclusion Systems](https://www.linkedin.com/pulse/designing-support-what-ndis-teaches-us-inclusion-mcloughlin-zuwrc) | 13 November 2025 | Sarah Ailish McLoughlin, EduPsyched Insights |
+| [Accessibility in 30 Minutes: The Spot-Check That Changes Everything](https://www.linkedin.com/pulse/accessibility-30-minutes-spot-check-changes-sarah-ailish-mcloughlin-byqpc) | 21 December 2025 | Sarah McLoughlin, EduPsyched Insights |
+
+Both individual article pages have been checked and extend the selected bylined article count to 25. Three further listings on the [public author profile](https://au.linkedin.com/in/sarahailishmcloughlin) carry the EduPsyched / Inclusion by Design editorial credit: *The Metrics of Belonging: Measuring What Really Matters* (2 February 2026), *When AI Meets Empathy: Rethinking the Future of Learning* (27 December 2025), and *Diversity in EdTech: Designing Learning That Sees Everyone* (24 November 2025). These remain a grouped publication lead rather than three individually verified sole-author articles. See [AI-assisted editorial illustration](visual.md#ai-assisted-editorial-illustration-and-visual-advocacy) for the thematic image trail.

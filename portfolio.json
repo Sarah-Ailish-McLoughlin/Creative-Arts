@@ -1761,6 +1761,121 @@
       "concept_doi": "10.5281/zenodo.17907461",
       "notes": "Resource classified as Model in source metadata; thesis precursor and curriculum proposal, not an awarded qualification, peer-reviewed article, completed delivery or standalone artwork. Source records CC BY 4.0 for this publication only.",
       "public_release": "bibliographic record and public source link only"
+    },
+    {
+      "id": "ai-assisted-editorial-illustration",
+      "title": "AI-assisted editorial illustration and visual advocacy",
+      "discipline": "creative technology / digital illustration / editorial visual storytelling",
+      "date": "artwork dates unconfirmed; related publications 2025–2026",
+      "credit": "Sarah Ailish McLoughlin — artist-supplied practice reference and named publishing-account context; EduPsyched publication context; individual image production and model details unresolved",
+      "evidence": "artist confirms AI art; screenshot shows LinkedIn search result and related image tiles; no exact post-to-image match verified",
+      "notes": "Crochet-like digitally generated imagery, tactile visual metaphor, representation of belonging and inclusion, disability support and navigation. Not physical crochet, hand-made textile objects or a claim of exclusive image copyright. Exact creative process and collaborator credits remain to verify.",
+      "collection": "visual",
+      "public_release": "descriptive metadata and public source links only; supplied screenshot and images not uploaded",
+      "sources": [
+        "https://au.linkedin.com/in/sarahailishmcloughlin",
+        "https://www.instagram.com/edu.linked/"
+      ],
+      "visible_image_leads": [
+        {
+          "label": "Measure with Heart / Belonging",
+          "status": "artist-supplied screenshot; related Metrics of Belonging article listed 2026-02-02; exact match unverified"
+        },
+        {
+          "label": "Belonging is a Feeling",
+          "status": "screenshot only; original post unresolved"
+        },
+        {
+          "label": "Accessibility in 30 Minutes — Inclusion by Design",
+          "status": "related dated article; exact image match unverified",
+          "related_publication": "https://www.linkedin.com/pulse/accessibility-30-minutes-spot-check-changes-sarah-ailish-mcloughlin-byqpc"
+        },
+        {
+          "label": "Understanding, one piece at a time",
+          "status": "NDIS-related imagery; exact post unresolved",
+          "related_publication": "https://www.linkedin.com/pulse/designing-support-what-ndis-teaches-us-inclusion-mcloughlin-zuwrc"
+        },
+        {
+          "label": "Inclusion starts with understanding the system",
+          "status": "navigation imagery; exact post unresolved",
+          "related_publication": "https://www.linkedin.com/pulse/designing-support-what-ndis-teaches-us-inclusion-mcloughlin-zuwrc"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-accessibility-30-minutes",
+      "title": "Accessibility in 30 Minutes: The Spot-Check That Changes Everything",
+      "discipline": "literary nonfiction / editorial publication",
+      "date": "2025-12-21",
+      "credit": "Sarah Ailish McLoughlin — named author/account; EduPsyched Insights — publication context",
+      "collection": "literary",
+      "evidence": "public article page, author and date checked",
+      "notes": "Practical accessibility essay; thematic connection to supplied illustration, not verified image identity.",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-12-21",
+        "source_url": "https://www.linkedin.com/pulse/accessibility-30-minutes-spot-check-changes-sarah-ailish-mcloughlin-byqpc",
+        "source_status": "public article page verified; image production credit not verified"
+      }
+    },
+    {
+      "id": "linkedin-designing-support",
+      "title": "Designing Support: What NDIS Teaches Us About Inclusion Systems",
+      "discipline": "literary nonfiction / editorial publication",
+      "date": "2025-11-13",
+      "credit": "Sarah Ailish McLoughlin — named author/account; EduPsyched Insights — publication context",
+      "collection": "literary",
+      "evidence": "public article page, author and date checked",
+      "notes": "Inclusion and support system essay; thematic connection to NDIS/navigation illustrations, not verified image identity.",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-11-13",
+        "source_url": "https://www.linkedin.com/pulse/designing-support-what-ndis-teaches-us-inclusion-mcloughlin-zuwrc",
+        "source_status": "public article page verified; image production credit not verified"
+      }
+    },
+    {
+      "id": "linkedin-inclusion-by-design-editorial",
+      "title": "EduPsyched — Inclusion by Design editorial series (selected profile listings)",
+      "discipline": "digital editorial publishing",
+      "date": "2025–2026",
+      "credit": "Sarah Ailish McLoughlin — named publishing account; EduPsyched | Inclusion by Design — displayed publication credit",
+      "evidence": "public profile article index checked; direct article URLs not recovered",
+      "notes": "Three related profile-listed titles, not counted in separately verified individual bylined article total; image association unverified.",
+      "collection": "literary",
+      "public_release": "bibliographic metadata and profile link only",
+      "source_url": "https://au.linkedin.com/in/sarahailishmcloughlin",
+      "entries": [
+        {
+          "title": "The Metrics of Belonging: Measuring What Really Matters",
+          "date": "2026-02-02"
+        },
+        {
+          "title": "When AI Meets Empathy: Rethinking the Future of Learning",
+          "date": "2025-12-27"
+        },
+        {
+          "title": "Diversity in EdTech: Designing Learning That Sees Everyone",
+          "date": "2025-11-24"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-visual-editorial-carousels",
+      "title": "Accessible visual editorial carousels — Signals in the System and inclusion diagnostic",
+      "discipline": "accessible visual storytelling / information design",
+      "date": "publication dates unresolved",
+      "credit": "Sarah Ailish McLoughlin — named posting account; design, illustration and collaborator credits unresolved",
+      "evidence": "two public LinkedIn posts checked; six-slide accessibility text and five-page diagnostic resource described",
+      "notes": "The six-slide Signals carousel includes slide-by-slide descriptions of colour, icons, information and calls to action. The second post describes a five-page diagnostic resource. No inference that AI produced either work; no independent accessibility conformance or effectiveness assessment.",
+      "collection": "visual",
+      "public_release": "metadata and original post links only",
+      "sources": [
+        "https://www.linkedin.com/posts/sarahailishmcloughlin_signals-in-the-system-whats-happening-in-activity-7373203918094450688-XAz5",
+        "https://www.linkedin.com/posts/sarahailishmcloughlin_inclusion-organizationalchange-psychologicalsafety-activity-7398888163722600448-FeRF"
+      ]
     }
   ],
   "retail_editions": [
@@ -1989,6 +2104,11 @@
       "id": "instagram-edu-linked",
       "url": "https://www.instagram.com/edu.linked/",
       "status": "artist-supplied historical archive and account identity screenshot; original post dates/permalinks and live account not verified"
+    },
+    {
+      "id": "linkedin-author",
+      "url": "https://au.linkedin.com/in/sarahailishmcloughlin",
+      "status": "public named profile and dated selected article listings verified; direct articles and carousel posts separately linked"
     }
   ],
   "recognition": [
