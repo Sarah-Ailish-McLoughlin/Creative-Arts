@@ -1,0 +1,2132 @@
+{
+  "artist": "Sarah Ailish McLoughlin",
+  "career_stage": "established",
+  "scope": "Public portfolio with artist-approved visual photographs and bibliographic metadata; no unrestricted underlying masters or private access links.",
+  "as_of": "2026-12-26",
+  "source_policy": "Original archive, credited editions, MR3 evidence and existing ACC dossiers remain source-owned. Local catalogue keys are not canonical system IDs.",
+  "works": [
+    {
+      "id": "versioned-silence",
+      "title": "Versioned Silence",
+      "discipline": "poetry",
+      "date": "date unconfirmed",
+      "credit": "Sarah Ailish McLoughlin — poet",
+      "evidence": "document-credit verified",
+      "notes": "Text-only extract identifies Sarah explicitly; private fellowship review only. Original visual presentation not recovered.",
+      "collection": "literary",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "zine-copyright-manifesto",
+      "title": "The Index Line — Zine Copyright Manifesto",
+      "discipline": "experimental publishing",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin and co-authors; The Index Line imprint of EduAlliance Pty Ltd; original framework: Sylvia Anne-Marie McLoughlin",
+      "evidence": "document-credit verified",
+      "notes": "Copyright declaration verified; ISBN 978-1-923549-01-2. Full contributor roster and sample permissions unresolved.",
+      "collection": "publishing",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "lived-experience-glossary",
+      "title": "Lived Experience Glossary — Metadata Protected Edition",
+      "discipline": "experimental publishing",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin and co-authors; The Index Line imprint; original framework: Sylvia Anne-Marie McLoughlin",
+      "evidence": "document-credit verified",
+      "notes": "Copyright and framework credit verified in PDF; printed ISBN matches manifesto; verify bibliographic edition identity before cataloguing separately by ISBN.",
+      "collection": "publishing",
+      "public_release": "metadata only; artwork/sample release not established",
+      "bibliographic_lead": {
+        "title": "A Foundational Framework for Ethical Artificial Intelligence — SSA Workbook Appendix: Lived Experience Glossary",
+        "isbn": "9781923549081",
+        "source": "https://www.strategicadvocacy.com.au/academic-foundation/ethical-ai-foundational-framework-lived-experience-glossary/",
+        "status": "public listing credits Sarah Ailish McLoughlin and The Index Line. Relationship to the collaborative Metadata Protected Edition and printed ISBN 9781923549012 unresolved; do not count as a distinct edition or override shared credits."
+      }
+    },
+    {
+      "id": "the-holy-show",
+      "title": "The Holy Show",
+      "discipline": "literary writing",
+      "date": "planning file modified 2024; manuscript files 2025",
+      "credit": "individual and anthology roles unresolved",
+      "evidence": "archive metadata verified",
+      "notes": "Existing planning and manuscript files; distinguish Sarah’s credited poem from contributions by others.",
+      "collection": "literary",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "sailing-ships",
+      "title": "Sailing Ships",
+      "discipline": "writing",
+      "date": "file modified 2023",
+      "credit": "unconfirmed",
+      "evidence": "archive metadata verified",
+      "notes": "Named document; literary form, authorship and date require inspection.",
+      "collection": "literary",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "childrens-book",
+      "title": "Children’s book development",
+      "discipline": "literature and illustration",
+      "date": "archive 2021–2023",
+      "credit": "unconfirmed",
+      "evidence": "archive metadata verified",
+      "notes": "Concept document and reference imagery; do not claim illustration ownership.",
+      "collection": "literary",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "album-development",
+      "title": "Independent songwriting and recording",
+      "discipline": "music and sound",
+      "date": "2022–2023 artist-reported; archive 2023",
+      "credit": "Sarah — reported songwriter and vocalist; track credits pending",
+      "evidence": "archive metadata and dossier",
+      "notes": "Album genre folders, recording-session documentation and project files. Genre labels describe archive organisation, not verified releases.",
+      "collection": "music",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "make-some-room",
+      "title": "Make Some Room",
+      "discipline": "songwriting and production",
+      "date": "lyric revision file modified 2020; Logic project archived 2023",
+      "credit": "unconfirmed",
+      "evidence": "archive metadata verified",
+      "notes": "Named lyric revision and project file; no release or sole composition claim.",
+      "collection": "music",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "recording-session",
+      "title": "Recording-session song candidates",
+      "discipline": "songwriting",
+      "date": "date unconfirmed",
+      "credit": "unconfirmed",
+      "evidence": "dossier corroboration",
+      "notes": "Existing dossier identifies CTRL ALT DELETE, The Heart Beat Song, Nevermore Lenore, Repent and You’re Leaving. No lyrics or playback; verify each credited role.",
+      "collection": "music",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "live-performance",
+      "title": "Live performance and High Shine",
+      "discipline": "vocal performance",
+      "date": "archive files 2019–2023",
+      "credit": "Sarah — reported vocalist; venue, band and photo credits pending",
+      "evidence": "archive metadata and dossier",
+      "notes": "19 gig photographs; High Shine performance material and covers. Distinguish performance rights from composition.",
+      "collection": "music",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "team-musicare",
+      "title": "Team Musicare",
+      "discipline": "collaborative music",
+      "date": "2021–2022",
+      "credit": "Sarah — music mentor and house vocalist; other artists retain authorship",
+      "evidence": "existing dossier summarises independent reference",
+      "notes": "Supervisor corroboration recorded in existing dossier; individual work credits not verified.",
+      "collection": "music",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "abstract-expressionism",
+      "title": "Abstract expressionism collection",
+      "discipline": "visual art",
+      "date": "archive modified 2023",
+      "credit": "unconfirmed per work",
+      "evidence": "archive metadata verified",
+      "notes": "4 immediate entries; no image or authorship confirmation.",
+      "collection": "visual",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "pop-art-exhibition",
+      "title": "Pop art exhibition collection",
+      "discipline": "visual art",
+      "date": "Five supplied photographs have filenames indicating 23 September 2019; original work dates and exhibition event details unconfirmed.",
+      "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
+      "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
+      "notes": "Five supplied photographs document two book spreads and three hand-rendered graphic compositions. The 34-item archive is not individually verified. Referenced commercial/third-party imagery retains underlying rights.",
+      "collection": "visual",
+      "public_release": "Selected supplied photographs approved for public portfolio display by artist, 26 December 2026; no blanket licence.",
+      "visual_evidence": [
+        {
+          "id": "pop-reality-spread",
+          "label": "The Reality… — collage spread",
+          "description": "Mixed-media book spread juxtaposing domestic objects, garment imagery, washing-machine motifs and comic-style figures.",
+          "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
+          "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
+          "date_basis": "filename indicates 2019-09-23",
+          "release": "artist-approved public portfolio display, 26 December 2026; rights of underlying references and photographer not transferred",
+          "asset_path": "gallery/assets/the-reality.webp",
+          "source_filename": "20190923_121149 exhibition pop art (14) (1).webp",
+          "sha256": "15021eeece9dec09de35b9da76343c582a889dbed47e23e980f3b9a5d1e3a8e2"
+        },
+        {
+          "id": "pop-sequential-book",
+          "label": "Sequential pop-art book spread (descriptive title)",
+          "description": "A two-page strip sequence alternating fragmented monochrome imagery and colour pop-art panels.",
+          "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
+          "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
+          "date_basis": "filename indicates 2019-09-23",
+          "release": "artist-approved public portfolio display, 26 December 2026; rights of underlying references and photographer not transferred",
+          "asset_path": "gallery/assets/sequential-pop-art-book.webp",
+          "source_filename": "20190923_121149 exhibition pop art (11) (1) (1).webp",
+          "sha256": "b546f53a0cf557a478d0e62336a311bfef8ce8866197ba56601c43ba4e65e398"
+        },
+        {
+          "id": "pop-bam",
+          "label": "BAM and the Dirt Is Gone",
+          "description": "Hand-rendered comic-style starburst and advertising phrase, in red, yellow and blue.",
+          "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
+          "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
+          "date_basis": "filename indicates 2019-09-23",
+          "release": "artist-approved public portfolio display, 26 December 2026; rights of underlying references and photographer not transferred",
+          "asset_path": "gallery/assets/bam-and-the-dirt-is-gone.webp",
+          "source_filename": "20190923_121149 exhibition pop art (28) (1) (1).webp",
+          "sha256": "ad105ff1a48c7318ee0b99835d41031abd96dc27867444227085fd173d4e6cc9"
+        },
+        {
+          "id": "pop-cropped-portrait",
+          "label": "Cropped portrait (descriptive title)",
+          "description": "Graphic portrait of the lower face and neck, bold outlines, colour blocks and dotted garment.",
+          "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
+          "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
+          "date_basis": "filename indicates 2019-09-23",
+          "release": "artist-approved public portfolio display, 26 December 2026; rights of underlying references and photographer not transferred",
+          "asset_path": "gallery/assets/cropped-portrait.webp",
+          "source_filename": "20190923_121149 exhibition pop art (29) (1).webp",
+          "sha256": "46fc40739daeb602f7bd1fd7fbd16c7a94c34783b532d2ffb8cc23a8343e6c49"
+        },
+        {
+          "id": "pop-memory",
+          "label": "You're Remembering It All Wrong!",
+          "description": "Hand-rendered pop-art portrait with glasses, colourful hair and a thought bubble; the text foregrounds contested memory.",
+          "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
+          "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
+          "date_basis": "filename indicates 2019-09-23",
+          "release": "artist-approved public portfolio display, 26 December 2026; rights of underlying references and photographer not transferred",
+          "asset_path": "gallery/assets/youre-remembering-it-all-wrong.webp",
+          "source_filename": "20190923_121149 exhibition pop art (33) (1) (1).webp",
+          "sha256": "9171d458d2ef0ac2806dec720128cbdf1fe0617350f752e4ee1a9cc15634bf1c"
+        }
+      ]
+    },
+    {
+      "id": "pixel-art-canvases",
+      "title": "Pixel-art canvas studies",
+      "discipline": "visual art / painting / popular culture",
+      "date": "creation and photograph dates unconfirmed",
+      "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
+      "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
+      "notes": "Two supplied photographs document artist-made canvases referencing Ms. Pac-Man and Pac-Man imagery. Artist ownership of the physical works does not establish rights to the game characters.",
+      "collection": "visual",
+      "public_release": "Selected supplied photographs approved for public portfolio display by artist, 26 December 2026; no blanket licence.",
+      "visual_evidence": [
+        {
+          "id": "pixel-bow",
+          "label": "Pixel-art figure with bow (descriptive title)",
+          "description": "Square canvas of a yellow pixelated figure with a red bow, referencing Ms. Pac-Man.",
+          "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
+          "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
+          "date_basis": "unconfirmed",
+          "release": "artist-approved public portfolio display, 26 December 2026; rights of underlying references and photographer not transferred",
+          "asset_path": "gallery/assets/pixel-art-figure-with-bow.webp",
+          "source_filename": "use-pacwoman-2_4204237462_o.webp",
+          "sha256": "92071de4a01bce047c123a94d106649c1dbf694b5cce70b916eab5bb11d5b203"
+        },
+        {
+          "id": "pixel-ghost",
+          "label": "Pixel-art red ghost (descriptive title)",
+          "description": "Square canvas depicting a red pixelated ghost, referencing Pac-Man.",
+          "credit": "Sarah Ailish McLoughlin — artist (confirmed by artist on 26 December 2026)",
+          "evidence": "artist-confirmed authorship; supplied photograph visually inspected",
+          "date_basis": "unconfirmed",
+          "release": "artist-approved public portfolio display, 26 December 2026; rights of underlying references and photographer not transferred",
+          "asset_path": "gallery/assets/pixel-art-red-ghost.webp",
+          "source_filename": "pacman-ghostie-use_4203477447_o.webp",
+          "sha256": "ef4bfd72f4b2bdb7d081a245a6a3eeb8084646e0e1de21ed7d2d8f8cc7217748"
+        }
+      ]
+    },
+    {
+      "id": "art-studio-satire",
+      "title": "Art studio and satire collections",
+      "discipline": "visual art",
+      "date": "archive modified 2023",
+      "credit": "unconfirmed per work",
+      "evidence": "archive metadata verified",
+      "notes": "14 studio and 6 satire entries. Exclude reference images and other artists’ work.",
+      "collection": "visual",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "dressmaking",
+      "title": "Dressmaking and textile design",
+      "discipline": "textile arts",
+      "date": "file modification dates 2008–2021",
+      "credit": "unconfirmed per garment and photograph",
+      "evidence": "archive metadata verified",
+      "notes": "32 folder entries including children's garments; apparent duplicates; select non-identifying photographs and verify maker/photographer.",
+      "collection": "textile",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "podcast",
+      "title": "Podcast recording archive",
+      "discipline": "spoken word/audio",
+      "date": "archive files modified 2023",
+      "credit": "speaker, producer and editor credits pending",
+      "evidence": "archive metadata verified",
+      "notes": "23 WAV entries over two levels; apparent duplicate files; episode/release status unverified.",
+      "collection": "sound",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "index-line-geometry",
+      "title": "Index Line illustrated publishing geometry",
+      "discipline": "creative technology",
+      "date": "2026",
+      "credit": "The Index Line/EduLinked practice-method lineage; illustrator and author credits per master",
+      "evidence": "existing MR3 evidence binding",
+      "notes": "Private staff-finalisation reference families and prototype format-conversion proofs; not separate artworks, final approval or accessibility certification.",
+      "collection": "publishing",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "amplify-youth",
+      "title": "Amplify Youth and Margins & Voices",
+      "discipline": "participatory arts",
+      "date": "2026 onwards",
+      "credit": "Sarah — creative direction/cultural production as documented; participants own creative works",
+      "evidence": "existing practice record",
+      "notes": "Organisational context only; no completed participant work, impact or right to publish inferred.",
+      "collection": "community",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "unarmed-pattern-theft",
+      "title": "UNARMED: Pattern Theft and Semantic War: On the Extraction and Erasure of Marginal Frameworks in Algorithmic Systems",
+      "discipline": "literary nonfiction / independent publishing",
+      "date": "2025-07-04",
+      "credit": "Sarah Ailish McLoughlin — author; The Index Line — imprint/publisher as catalogued",
+      "evidence": "screenshot and print-interior authorship checked; live Google Books resolver unavailable in retrieval",
+      "notes": "Critical writing on the extraction, reinterpretation and attribution of marginalised frameworks in algorithmic systems.",
+      "collection": "publishing",
+      "public_release": "bibliographic record and source links only; full text not republished",
+      "bibliography": {
+        "isbn13": "9781923549005",
+        "publication_date": "2025-07-04",
+        "author": "Sarah Ailish McLoughlin",
+        "publisher": "The Index Line",
+        "source": "Google Books bibliographic screenshot supplied by artist (4 July 2025); retained print interior credits Sarah Ailish McLoughlin and EduAlliance",
+        "source_url": "https://books.google.com/books?vid=ISBN9781923549005",
+        "source_status": "screenshot and print-interior authorship checked; live Google Books resolver unavailable in retrieval"
+      },
+      "related_framework": {
+        "title": "Semantic Warfare Theory",
+        "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/semantic-war-theory/",
+        "wikidata": "Q137324303",
+        "credit": "Sarah Ailish McLoughlin — named author",
+        "status": "provider explicitly identifies UNARMED as describing this framework; link existing work rather than count as separate publication"
+      }
+    },
+    {
+      "id": "quantum-epistemology",
+      "title": "Quantum Epistemology: Sacred Systems Design",
+      "discipline": "literary nonfiction / independent publishing",
+      "date": "2025-07-08",
+      "credit": "Sarah Ailish McLoughlin — author; The Index Line — imprint/publisher as catalogued",
+      "evidence": "public author, publisher, ISBN and publication date listing checked",
+      "notes": "A framework for meaning, relational interpretation and knowledge integrity in technological systems.",
+      "collection": "publishing",
+      "public_release": "bibliographic record and source links only; full text not republished",
+      "bibliography": {
+        "isbn13": "9781923549067",
+        "publication_date": "2025-07-08",
+        "author": "Sarah Ailish McLoughlin",
+        "publisher": "The Index Line",
+        "source": "Strategic Advocacy Australia publication details",
+        "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/quantum-epistemology-sacred-systems-design/",
+        "source_status": "public author, publisher, ISBN and publication date listing checked"
+      }
+    },
+    {
+      "id": "dictionary-extractive-economies",
+      "title": "The Dictionary of Extractive Economies",
+      "discipline": "literary nonfiction / independent publishing",
+      "date": "2025-07-10",
+      "credit": "Sarah Ailish McLoughlin — author; The Index Line — imprint/publisher as catalogued",
+      "evidence": "public author, publisher, ISBN and publication date listing checked",
+      "notes": "A specialist glossary of conceptual extraction, appropriation, and resistance.",
+      "collection": "publishing",
+      "public_release": "bibliographic record and source links only; full text not republished",
+      "bibliography": {
+        "isbn13": "9781923549098",
+        "publication_date": "2025-07-10",
+        "author": "Sarah Ailish McLoughlin",
+        "publisher": "The Index Line",
+        "source": "Strategic Advocacy Australia publication details",
+        "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/dictionary-of-extractive-economies/",
+        "source_status": "public author, publisher, ISBN and publication date listing checked"
+      }
+    },
+    {
+      "id": "ethics-we-dont-enforce",
+      "title": "The Ethics We Don’t Enforce: Inside the Quiet Economy of the NDIS",
+      "discipline": "literary nonfiction / independent publishing",
+      "date": "publication date unconfirmed",
+      "credit": "Sarah Ailish McLoughlin — author; The Index Line — imprint/publisher as catalogued",
+      "evidence": "public author, publisher and ISBN listing checked; publication date unresolved",
+      "notes": "Critical writing on distributed responsibility, ethics and institutional accountability.",
+      "collection": "publishing",
+      "public_release": "bibliographic record and source links only; full text not republished",
+      "bibliography": {
+        "isbn13": "9781923549135",
+        "publication_date": null,
+        "author": "Sarah Ailish McLoughlin",
+        "publisher": "The Index Line",
+        "source": "Strategic Advocacy Australia publication details",
+        "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/ethics-we-dont-enforce/",
+        "source_status": "public author, publisher and ISBN listing checked; publication date unresolved"
+      }
+    },
+    {
+      "id": "advocacy-and-systems-strategy",
+      "title": "Advocacy & Systems Strategy: Foundations, Frameworks, and the Future of Influence",
+      "discipline": "literary nonfiction / independent publishing",
+      "date": "publication date unconfirmed",
+      "credit": "Sarah Ailish McLoughlin — author; The Index Line — imprint/publisher as catalogued",
+      "evidence": "public author, publisher and ISBN listing checked; publication date unresolved",
+      "notes": "Foundations and methods of influence and advocacy across complex systems.",
+      "collection": "publishing",
+      "public_release": "bibliographic record and source links only; full text not republished",
+      "bibliography": {
+        "isbn13": "9781923549142",
+        "publication_date": null,
+        "author": "Sarah Ailish McLoughlin",
+        "publisher": "The Index Line",
+        "source": "Strategic Advocacy Australia publication details",
+        "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/advocacy-systems-strategy/",
+        "source_status": "public author, publisher and ISBN listing checked; publication date unresolved"
+      }
+    },
+    {
+      "id": "harm-thermodynamics-lexicon",
+      "title": "The Harm Thermodynamics Lexicon: An Integrated Dictionary for Advocacy and Systems Strategy",
+      "discipline": "literary nonfiction / independent publishing",
+      "date": "publication date unconfirmed",
+      "credit": "Sarah Ailish McLoughlin — author; The Index Line — imprint/publisher as catalogued",
+      "evidence": "public author, publisher and ISBN listings checked; date and DOI version unresolved (ResearchGate lists December 2025 / DOI 17796065; provider page DOI 17796066)",
+      "notes": "An organised vocabulary of the structural and relational dynamics of harm.",
+      "collection": "publishing",
+      "public_release": "bibliographic record and source links only; full text not republished",
+      "bibliography": {
+        "isbn13": "9781923549159",
+        "publication_date": null,
+        "author": "Sarah Ailish McLoughlin",
+        "publisher": "The Index Line",
+        "source": "Strategic Advocacy Australia publication details and ResearchGate book listing",
+        "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/harm-thermodynamics-lexicon/",
+        "source_status": "public author, publisher and ISBN listings checked; date and DOI version unresolved (ResearchGate lists December 2025 / DOI 17796065; provider page DOI 17796066)",
+        "additional_source": "https://www.researchgate.net/publication/398268818_The_Harm_Thermodynamics_Lexicon_An_Integrated_Dictionary_for_Advocacy_and_Systems_Strategy"
+      }
+    },
+    {
+      "id": "article-accessibility-passport",
+      "title": "Open Letter to Tech Industry Leaders, Policymakers, and Advocates: A Call for Feedback on the User Accessibility Passport",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2024-11-12",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline / profile checked",
+      "notes": "open letter / accessibility design",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2024-11-12",
+        "source_url": "https://medium.com/@sarah_ailish_mcloughlin/open-letter-to-tech-industry-leaders-a-call-for-accessibility-and-inclusion-for-neurodivergent-f77c2a19b800",
+        "source_status": "public author byline / profile checked"
+      }
+    },
+    {
+      "id": "article-three-archetypes",
+      "title": "3 Archetypes the System Spat Out – And Why They’re Building Meaning in an Age of AI",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2025-06-30",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline / profile checked",
+      "notes": "conceptual essay",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-06-30",
+        "source_url": "https://medium.com/@sarah_ailish_mcloughlin/3-archetypes-the-system-spat-out-and-why-theyre-building-meaning-in-an-age-of-ai-151b46034bde",
+        "source_status": "public author byline / profile checked"
+      }
+    },
+    {
+      "id": "article-social-calculator",
+      "title": "ChatGPT as a Social Calculator: Why Autistic Minds Use AI Differently",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2025-07-01",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline / profile checked",
+      "notes": "personal essay / AI and authorship",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-07-01",
+        "source_url": "https://medium.com/@sarah_ailish_mcloughlin/chatgpt-as-a-social-calculator-why-autistic-minds-use-ai-differently-adb4aef4e1d6",
+        "source_status": "public author byline / profile checked"
+      }
+    },
+    {
+      "id": "article-unconscionable-conduct",
+      "title": "Open Letter: On Unconscionable Conduct, Ethics, and Coming for What’s Ours",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2025-07-22",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline / profile checked",
+      "notes": "open letter",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-07-22",
+        "source_url": "https://medium.com/unarmed-writing-back-to-the-algorithm-power/%EF%B8%8F-open-letter-on-unconscionable-conduct-ethics-and-coming-for-whats-ours-70216c0fdb26",
+        "source_status": "public author byline / profile checked"
+      }
+    },
+    {
+      "id": "article-system-undermines",
+      "title": "When the System Doesn’t Just Fail You — It Undermines You",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2025-07-11",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline / profile checked",
+      "notes": "critical essay",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-07-11",
+        "source_url": "https://medium.com/@sarah_ailish_mcloughlin/when-the-system-doesnt-just-fail-you-it-undermines-you-93b8f647f4f8",
+        "source_status": "public author byline / profile checked"
+      }
+    },
+    {
+      "id": "article-linguistic-laundering",
+      "title": "Linguistic Laundering: How Systems Reformat Lived Experience to Protect Themselves",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2025-07-11",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline / profile checked",
+      "notes": "critical essay / semantics",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-07-11",
+        "source_url": "https://medium.com/@sarah_ailish_mcloughlin/linguistic-laundering-how-systems-reformat-lived-experience-to-protect-themselves-fc4df5ae7c29",
+        "source_status": "public author byline / profile checked"
+      }
+    },
+    {
+      "id": "article-identity-hijacked",
+      "title": "Digital Identity Hijacked: How I Reclaimed My Name After a Silent Breach",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2025-07-12",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline / profile checked",
+      "notes": "first-person essay / identity",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-07-12",
+        "source_url": "https://medium.com/@sarah_ailish_mcloughlin/digital-identity-hijacked-how-i-reclaimed-my-name-after-a-silent-breach-af08988b9534",
+        "source_status": "public author byline / profile checked"
+      }
+    },
+    {
+      "id": "article-compliance-consent",
+      "title": "What Happens When Systems Confuse Compliance with Consent?",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2025-07-21",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline / profile checked",
+      "notes": "critical essay / UNARMED inaugural issue",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-07-21",
+        "source_url": "https://medium.com/@sarah_ailish_mcloughlin/what-happens-when-systems-confuse-compliance-with-consent-c5770c8cf017",
+        "source_status": "public author byline / profile checked"
+      }
+    },
+    {
+      "id": "article-who-speaks",
+      "title": "Who Speaks for the Silent?",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2025-07-24",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline / profile checked",
+      "notes": "essay / communication justice",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-07-24",
+        "source_url": "https://medium.com/@sarah_ailish_mcloughlin/who-speaks-for-the-silent-47b231fdf2c0",
+        "source_status": "public author byline / profile checked"
+      }
+    },
+    {
+      "id": "article-institutional-language",
+      "title": "Why We Must Decode Institutional Language Before It’s Digitised",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2025-08-01",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline / profile checked",
+      "notes": "essay / lexicon and accessible publishing",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-08-01",
+        "source_url": "https://medium.com/unarmed-writing-back-to-the-algorithm-power/why-we-must-decode-institutional-language-before-its-digitised-20dac33fc36c",
+        "source_status": "public author byline / profile checked"
+      }
+    },
+    {
+      "id": "article-future-inclusive-ai",
+      "title": "The Future Without Inclusive AI",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2025-08-04",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline / profile checked",
+      "notes": "speculative critical essay",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-08-04",
+        "source_url": "https://medium.com/unarmed-writing-back-to-the-algorithm-power/the-future-without-inclusive-ai-84834a01b8f2",
+        "source_status": "public author byline / profile checked"
+      }
+    },
+    {
+      "id": "article-children-not-currency",
+      "title": "Children Are Not Currency",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2025-08-20",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline / profile checked",
+      "notes": "satirical political commentary; Medium listing indexed by Muck Rack, do not double-count",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-08-20",
+        "source_url": "https://www.linkedin.com/pulse/children-currency-sarah-ailish-mcloughlin-izxdc",
+        "source_status": "public author byline / profile checked"
+      }
+    },
+    {
+      "id": "article-fox-hen-house",
+      "title": "Fox Investigates the Hen House — Vol. 1",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2025-08-21",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline / profile checked",
+      "notes": "political satire; Muck Rack indexes August 20, use primary profile date",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-08-21",
+        "source_url": "https://medium.com/@sarah_ailish_mcloughlin/fox-investigates-the-hen-house-vol-1-d2c13576852a",
+        "source_status": "public author byline / profile checked"
+      }
+    },
+    {
+      "id": "article-mentoring-algorithms",
+      "title": "Mentoring in the Age of Algorithms: Reclaiming Humanity in the University-to-Workforce Transition",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2025-11-06",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline / profile checked",
+      "notes": "essay / creative nonfiction",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-11-06",
+        "source_url": "https://medium.com/unarmed-writing-back-to-the-algorithm-power/mentoring-in-the-age-of-algorithms-reclaiming-humanity-in-the-university-to-workforce-transition-977069becd8f",
+        "source_status": "public author byline / profile checked"
+      }
+    },
+    {
+      "id": "article-mentoring-policy",
+      "title": "Mentoring in the Shadow of Policy: Why the University-to-Workforce Transition Is a Political Issue",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2025-11-06",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline / profile checked",
+      "notes": "policy essay",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-11-06",
+        "source_url": "https://medium.com/@sarah_ailish_mcloughlin/mentoring-in-the-shadow-of-policy-why-the-university-to-workforce-transition-is-a-political-9bbf87731159",
+        "source_status": "public author byline / profile checked"
+      }
+    },
+    {
+      "id": "article-empowerment-theatre",
+      "title": "Empowerment Theatre With Lethal Consequences",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2026-01-15",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline / profile checked",
+      "notes": "critical essay",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2026-01-15",
+        "source_url": "https://medium.com/@sarah_ailish_mcloughlin/empowerment-theatre-with-lethal-consequences-d3e7e71be8fe",
+        "source_status": "public author byline / profile checked"
+      }
+    },
+    {
+      "id": "article-amplify-youth-essay",
+      "title": "Amplify Youth: A New Space for Young Voices to Be Heard",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2026-04-04",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline / profile checked",
+      "notes": "community arts essay; programme collaboration with Clara Dyer",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2026-04-04",
+        "source_url": "https://medium.com/@sarah_ailish_mcloughlin/amplify-youth-a-new-space-for-young-voices-to-be-heard-c7cd938df4c6",
+        "source_status": "public author byline / profile checked"
+      }
+    },
+    {
+      "id": "we-resist-erasure",
+      "title": "We Resist Erasure: The Charter of Lived Experience and Digital and Artificial Intelligence Sovereignty: The McLoughlin Charter",
+      "discipline": "literary nonfiction / independent publishing",
+      "date": "publication date unverified",
+      "credit": "Sarah McLoughlin, Lee Thewlis and Clara Dyer — credited by Goodreads indexed record; full edition credits pending",
+      "collection": "publishing",
+      "evidence": "Amazon author page listing verified",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "asin": "B0FGX2Q9Y9",
+        "source_url": "https://www.amazon.com.au/dp/B0FGX2Q9Y9",
+        "source_status": "Goodreads search-index record credits Sarah McLoughlin, Lee Thewlis and Clara Dyer; edition credits pending"
+      }
+    },
+    {
+      "id": "sovereign-ai-treaty",
+      "title": "Sovereign AI Treaty Charter-AI-01 v1.0 — Sacred Framework: Activated Under the Guardians of Digital Sovereignty",
+      "discipline": "literary nonfiction / independent publishing",
+      "date": "publication date unverified",
+      "credit": "Sarah Ailish McLoughlin — listed in author catalogue; full edition credits pending",
+      "collection": "publishing",
+      "evidence": "Amazon author page listing verified",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "asin": "B0FH6X22WR",
+        "source_url": "https://www.amazon.com.au/dp/B0FH6X22WR",
+        "source_status": "author catalogue association; complete credit roster unverified"
+      }
+    },
+    {
+      "id": "ssa-power-of-self-reflection",
+      "title": "Strategic Self-Advocacy: The Power of Self-Reflection: SSA Methods for Adaptive Systems Architecture: Contextual Rebalancing Techniques for Complex Systems Practitioners",
+      "discipline": "literary nonfiction / independent publishing",
+      "date": "publication date unverified",
+      "credit": "Sarah Ailish McLoughlin — listed in author catalogue; full edition credits pending",
+      "collection": "publishing",
+      "evidence": "Amazon author page listing verified",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "asin": "B0FGWPWMHP",
+        "source_url": "https://www.amazon.com.au/dp/B0FGWPWMHP",
+        "source_status": "author catalogue association; complete credit roster unverified"
+      }
+    },
+    {
+      "id": "brainz-human-verification",
+      "title": "Human Verification Is Becoming the Most Valuable Skill in the AI Economy",
+      "discipline": "literary nonfiction / magazine contribution",
+      "date": "2026-07-28",
+      "credit": "Sarah Ailish McLoughlin — author; Brainz Magazine — publication",
+      "collection": "literary",
+      "evidence": "publisher contributor profile and individual article byline checked",
+      "notes": "editorial judgement, provenance and originality; day and month explicit; 2026 inferred from article sequence and recency",
+      "public_release": "bibliographic record and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication": "Brainz Magazine",
+        "publication_date": "2026-07-28",
+        "date_status": "day and month explicit; 2026 inferred from article sequence and recency",
+        "date_display": "Jul 28",
+        "source_url": "https://www.brainzmagazine.com/post/human-verification-is-becoming-the-most-valuable-skill-in-the-ai-economy",
+        "source_status": "public article byline and publisher profile checked"
+      }
+    },
+    {
+      "id": "brainz-feedback-accelerator",
+      "title": "AI is a Feedback Accelerator, Not Just a Productivity Tool",
+      "discipline": "literary nonfiction / magazine contribution",
+      "date": "2026-07-10",
+      "credit": "Sarah Ailish McLoughlin — author; Brainz Magazine — publication",
+      "collection": "literary",
+      "evidence": "publisher contributor profile and individual article byline checked",
+      "notes": "creative process and reflective iteration; day and month explicit; 2026 inferred from article sequence and recency",
+      "public_release": "bibliographic record and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication": "Brainz Magazine",
+        "publication_date": "2026-07-10",
+        "date_status": "day and month explicit; 2026 inferred from article sequence and recency",
+        "date_display": "Jul 10",
+        "source_url": "https://www.brainzmagazine.com/post/ai-is-a-feedback-accelerator-not-just-a-productivity-tool",
+        "source_status": "public article byline and publisher profile checked"
+      }
+    },
+    {
+      "id": "brainz-different-brains",
+      "title": "Designing AI for Different Brains and the Missing Layer in Ethical AI",
+      "discipline": "literary nonfiction / magazine contribution",
+      "date": "2026-04-01",
+      "credit": "Sarah Ailish McLoughlin — author; Brainz Magazine — publication",
+      "collection": "literary",
+      "evidence": "publisher contributor profile and individual article byline checked",
+      "notes": "inclusive design and accessible technology; day and month explicit; 2026 inferred from article sequence and recency",
+      "public_release": "bibliographic record and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication": "Brainz Magazine",
+        "publication_date": "2026-04-01",
+        "date_status": "day and month explicit; 2026 inferred from article sequence and recency",
+        "date_display": "Apr 1",
+        "source_url": "https://www.brainzmagazine.com/post/designing-ai-for-different-brains-and-the-missing-layer-in-ethical-ai",
+        "source_status": "public article byline and publisher profile checked"
+      }
+    },
+    {
+      "id": "brainz-metadata-sovereignty",
+      "title": "What is Metadata Sovereignty in AI and Why It Changes Everything",
+      "discipline": "literary nonfiction / magazine contribution",
+      "date": "2026-03-31",
+      "credit": "Sarah Ailish McLoughlin — author; Brainz Magazine — publication",
+      "collection": "literary",
+      "evidence": "publisher contributor profile and individual article byline checked",
+      "notes": "meaning, attribution and authorship; day and month explicit; 2026 inferred from article sequence and recency",
+      "public_release": "bibliographic record and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication": "Brainz Magazine",
+        "publication_date": "2026-03-31",
+        "date_status": "day and month explicit; 2026 inferred from article sequence and recency",
+        "date_display": "Mar 31",
+        "source_url": "https://www.brainzmagazine.com/post/what-is-metadata-sovereignty-in-ai-and-why-it-changes-everything",
+        "source_status": "public article byline and publisher profile checked"
+      }
+    },
+    {
+      "id": "brainz-self-advocacy-energy",
+      "title": "Designing Support Systems That Protect Your Self-Advocacy Energy",
+      "discipline": "literary nonfiction / magazine contribution",
+      "date": "2025-12-01",
+      "credit": "Sarah Ailish McLoughlin — author; Brainz Magazine — publication",
+      "collection": "literary",
+      "evidence": "publisher contributor profile and individual article byline checked",
+      "notes": "reflective nonfiction and support design; explicit full date",
+      "public_release": "bibliographic record and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication": "Brainz Magazine",
+        "publication_date": "2025-12-01",
+        "date_status": "explicit full date",
+        "date_display": "Dec 1, 2025",
+        "source_url": "https://www.brainzmagazine.com/post/designing-support-systems-that-protect-your-self-advocacy-energy",
+        "source_status": "public article byline and publisher profile checked"
+      }
+    },
+    {
+      "id": "brainz-self-advocacy-success",
+      "title": "Why Self-Advocacy Is the Number 1 Predictor of Success and How to Build It Strategically",
+      "discipline": "literary nonfiction / magazine contribution",
+      "date": "2025-08-22",
+      "credit": "Sarah Ailish McLoughlin — author; Brainz Magazine — publication",
+      "collection": "literary",
+      "evidence": "publisher contributor profile and individual article byline checked",
+      "notes": "advocacy and professional commentary; explicit full date",
+      "public_release": "bibliographic record and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication": "Brainz Magazine",
+        "publication_date": "2025-08-22",
+        "date_status": "explicit full date",
+        "date_display": "Aug 22, 2025",
+        "source_url": "https://www.brainzmagazine.com/post/why-self-advocacy-is-the-number-1-predictor-of-success-and-how-to-build-it-strategically",
+        "source_status": "public article byline and publisher profile checked"
+      }
+    },
+    {
+      "id": "meaning-integrity-model-concept-note",
+      "title": "Meaning Integrity Model Concept Note",
+      "discipline": "conceptual research / philosophy of communication",
+      "date": "publication date unverified",
+      "credit": "Sarah Ailish McLoughlin — author as indexed by PhilPapers",
+      "collection": "creative-research",
+      "evidence": "PhilPapers record MCLMIM and abstract checked; DOI linked by index, resolver not independently verified",
+      "notes": "Conceptual framework about preserving intended meaning across communication and interpretation. Relevant to accessible publishing, authorship and semantic integrity; not evidence of peer review, empirical validation or an individual artwork.",
+      "public_release": "bibliographic record and source links only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "source_url": "https://philpapers.org/rec/MCLMIM",
+        "record_id": "MCLMIM",
+        "doi": "10.5281/zenodo.17906875",
+        "doi_status": "extracted from PhilPapers outgoing DOI link; direct resolution unavailable",
+        "publication_date": null
+      }
+    },
+    {
+      "id": "edulinked-free-toolkit-portfolio",
+      "title": "EduLinked Free Toolkits — accessible visual communication and publishing",
+      "discipline": "applied visual communication / accessible publishing / participatory design",
+      "date": "public page observed 2026-12-26; creation dates unverified",
+      "credit": "EduLinked Pty Ltd — public provider/publisher; Sarah Ailish McLoughlin — founder and learning systems architect (practice context); item-level designers, writers, illustrators, co-designers and partner credits remain with their source records",
+      "collection": "publishing",
+      "evidence": "live public toolkit page; five selectable toolkit variants and eight guide families in PDF/Word displayed",
+      "notes": "Free request-based packs; direct downloads are page access guides, not complete packs. Auslan script/transcript is production support, not evidence of completed Auslan video. No delivery counts, efficacy, individual authorship or accessibility certification inferred.",
+      "public_release": "public-source metadata and link only",
+      "source_url": "https://www.edulinked.com.au/free-toolkit/",
+      "outputs": {
+        "toolkits": [
+          {
+            "title": "Community Communication Toolkit",
+            "description": "large-print symbol cards, printable sheets and instructions"
+          },
+          {
+            "title": "Community Communication Toolkit — Specialised Supported Employment version",
+            "description": "workplace-specific option in the request form; pack content not inspected"
+          },
+          {
+            "title": "Connection & Connectivity Confidence Toolkit",
+            "description": "visual troubleshooting prompts, guidance and checklist"
+          },
+          {
+            "title": "Connecting Safely Online Toolkit",
+            "description": "visual safety prompts, activity and poster"
+          },
+          {
+            "title": "Practical Accessibility Supports Toolkit",
+            "description": "adjustment prompts and printable reference sheets"
+          }
+        ],
+        "accessible_guides": [
+          {
+            "title": "Easy Read guide",
+            "formats": [
+              "PDF",
+              "Word"
+            ],
+            "status": "listed on public page; individual file contents not inspected"
+          },
+          {
+            "title": "Large print guide",
+            "formats": [
+              "PDF",
+              "Word"
+            ],
+            "status": "listed on public page; individual file contents not inspected"
+          },
+          {
+            "title": "Which toolkit should I choose?",
+            "formats": [
+              "PDF",
+              "Word"
+            ],
+            "status": "listed on public page; individual file contents not inspected"
+          },
+          {
+            "title": "How to request a toolkit",
+            "formats": [
+              "PDF",
+              "Word"
+            ],
+            "status": "listed on public page; individual file contents not inspected"
+          },
+          {
+            "title": "Privacy and consent guide",
+            "formats": [
+              "PDF",
+              "Word"
+            ],
+            "status": "listed on public page; individual file contents not inspected"
+          },
+          {
+            "title": "Communication support card",
+            "formats": [
+              "PDF",
+              "Word"
+            ],
+            "status": "listed on public page; individual file contents not inspected"
+          },
+          {
+            "title": "Support worker and educator checklist",
+            "formats": [
+              "PDF",
+              "Word"
+            ],
+            "status": "listed on public page; individual file contents not inspected"
+          },
+          {
+            "title": "Auslan script and transcript",
+            "formats": [
+              "PDF",
+              "Word"
+            ],
+            "status": "listed on public page; individual file contents not inspected"
+          }
+        ],
+        "partners_listed": [
+          "Regional Tech Hub",
+          "Good Things Foundation",
+          "Local and regional partners",
+          "EduPsyched"
+        ]
+      }
+    },
+    {
+      "id": "margins-voices-v05",
+      "title": "Margins & Voices — Ipswich Reflections, V05 Open Learning & Teaching Resource Library",
+      "discipline": "participatory arts / accessible zine publishing / visual communication",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator metadata for nine learning publications; Ipswich City Council Viva Cribb Bursary — funding acknowledgement; individual AAC icon creators not verified",
+      "evidence": "public publication README, V05 release README, manifest and rights record checked",
+      "notes": "Nine learning publications plus 47 AAC icons; manifest still contains prepublication status, superseded only for public repository availability by current publication README. No completed physical zine or printing, measured outcomes, reviewed AAC descriptions, heritage work authorship or participant authorship inferred.",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/publication/README.md",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_rights": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/RIGHTS.md",
+      "source_release": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/README.md",
+      "related_work_id": "amplify-youth",
+      "outputs": {
+        "learning_publications": [
+          "MV-LEARN-001",
+          "MV-LEARN-002",
+          "MV-LEARN-003",
+          "MV-LEARN-004",
+          "MV-LEARN-005",
+          "MV-LEARN-006",
+          "MV-LEARN-007",
+          "MV-LEARN-008",
+          "MV-LEARN-009"
+        ],
+        "aac_icons": {
+          "count": 47,
+          "ids": [
+            "MV-AAC-001",
+            "MV-AAC-002",
+            "MV-AAC-003",
+            "MV-AAC-004",
+            "MV-AAC-005",
+            "MV-AAC-006",
+            "MV-AAC-007",
+            "MV-AAC-008",
+            "MV-AAC-009",
+            "MV-AAC-010",
+            "MV-AAC-011",
+            "MV-AAC-012",
+            "MV-AAC-013",
+            "MV-AAC-014",
+            "MV-AAC-015",
+            "MV-AAC-016",
+            "MV-AAC-017",
+            "MV-AAC-018",
+            "MV-AAC-019",
+            "MV-AAC-020",
+            "MV-AAC-021",
+            "MV-AAC-022",
+            "MV-AAC-023",
+            "MV-AAC-024",
+            "MV-AAC-025",
+            "MV-AAC-026",
+            "MV-AAC-027",
+            "MV-AAC-028",
+            "MV-AAC-029",
+            "MV-AAC-030",
+            "MV-AAC-031",
+            "MV-AAC-032",
+            "MV-AAC-033",
+            "MV-AAC-034",
+            "MV-AAC-035",
+            "MV-AAC-036",
+            "MV-AAC-037",
+            "MV-AAC-038",
+            "MV-AAC-039",
+            "MV-AAC-040",
+            "MV-AAC-041",
+            "MV-AAC-042",
+            "MV-AAC-043",
+            "MV-AAC-044",
+            "MV-AAC-045",
+            "MV-AAC-046",
+            "MV-AAC-047"
+          ],
+          "creator_status": "unverified",
+          "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json"
+        }
+      },
+      "licence": "CC BY 4.0 applies to source-cleared original educational content only; third-party and family heritage rights excluded"
+    },
+    {
+      "id": "MV-LEARN-001",
+      "title": "Create Change workbook",
+      "discipline": "accessible zine / educational publishing / creative information design",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator as stated in V05 manifest; retain additional original item credits",
+      "evidence": "source manifest credits Sarah; corresponding text transcript recovered; PDF visual credit not separately audited",
+      "notes": "9 pages; Supplementary learning resource evidence; not proof of printing or direct Ipswich historical evidence",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/resources/learning/MV-LEARN-001--create-change-workbook.pdf",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_transcript": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/text/MV-LEARN-001--create-change-workbook.txt",
+      "source_sha256": "58816f9a5bffbefc2cff4f680f3eca0cfee5e7651357f646906e44ce9a612bac",
+      "related_work_id": "margins-voices-v05",
+      "licence": "CC BY 4.0 for covered original educational content only, source rights apply"
+    },
+    {
+      "id": "MV-LEARN-002",
+      "title": "EL-FREE-ZINES-01 — Start Here — v02 (1)",
+      "discipline": "accessible zine / educational publishing / creative information design",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator as stated in V05 manifest; retain additional original item credits",
+      "evidence": "source manifest credits Sarah; corresponding text transcript recovered; PDF visual credit not separately audited",
+      "notes": "4 pages; Supplementary learning resource evidence; not proof of printing or direct Ipswich historical evidence",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/resources/learning/MV-LEARN-002--el-free-zines-01-start-here-v02.pdf",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_transcript": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/text/MV-LEARN-002--el-free-zines-01-start-here-v02.txt",
+      "source_sha256": "0c1821f77f47a4b21559207271ae539a8d03c28fc9c0c8acf65cf1f6f5c1c294",
+      "related_work_id": "margins-voices-v05",
+      "licence": "CC BY 4.0 for covered original educational content only, source rights apply"
+    },
+    {
+      "id": "MV-LEARN-003",
+      "title": "EL-FREE-ZINES-02 — The Evolution of Voice — BOOKLET — v04 (1)",
+      "discipline": "accessible zine / educational publishing / creative information design",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator as stated in V05 manifest; retain additional original item credits",
+      "evidence": "source manifest credits Sarah; corresponding text transcript recovered; PDF visual credit not separately audited",
+      "notes": "8 pages; Supplementary learning resource evidence; not proof of printing or direct Ipswich historical evidence",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/resources/learning/MV-LEARN-003--el-free-zines-02-the-evolution-of-voice-booklet-v04.pdf",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_transcript": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/text/MV-LEARN-003--el-free-zines-02-the-evolution-of-voice-booklet-v04.txt",
+      "source_sha256": "b7579b6324acfa14c13ea68a4f22f8c9330f63a4d6c470cb4a98a76efa7a4422",
+      "related_work_id": "margins-voices-v05",
+      "licence": "CC BY 4.0 for covered original educational content only, source rights apply"
+    },
+    {
+      "id": "MV-LEARN-004",
+      "title": "EL-FREE-ZINES-04 — Your Voice Matters (1)",
+      "discipline": "accessible zine / educational publishing / creative information design",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator as stated in V05 manifest; retain additional original item credits",
+      "evidence": "source manifest credits Sarah; corresponding text transcript recovered; PDF visual credit not separately audited",
+      "notes": "6 pages; Supplementary learning resource evidence; not proof of printing or direct Ipswich historical evidence",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/resources/learning/MV-LEARN-004--el-free-zines-04-your-voice-matters.pdf",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_transcript": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/text/MV-LEARN-004--el-free-zines-04-your-voice-matters.txt",
+      "source_sha256": "51bb726ac3cf4ba3c30bd5c833036cf29ee865e7756676f8936a81d986035e89",
+      "related_work_id": "margins-voices-v05",
+      "licence": "CC BY 4.0 for covered original educational content only, source rights apply"
+    },
+    {
+      "id": "MV-LEARN-005",
+      "title": "Go Digital learning workbook",
+      "discipline": "accessible zine / educational publishing / creative information design",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator as stated in V05 manifest; retain additional original item credits",
+      "evidence": "source manifest credits Sarah; corresponding text transcript recovered; PDF visual credit not separately audited",
+      "notes": "10 pages; Supplementary learning resource evidence; not proof of printing or direct Ipswich historical evidence",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/resources/learning/MV-LEARN-005--go-digital-learning-workbook.pdf",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_transcript": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/text/MV-LEARN-005--go-digital-learning-workbook.txt",
+      "source_sha256": "da4d998f9a78b48edfca983953a4e4bf2745eb85c4bdd58635c59f5a25832e05",
+      "related_work_id": "margins-voices-v05",
+      "licence": "CC BY 4.0 for covered original educational content only, source rights apply"
+    },
+    {
+      "id": "MV-LEARN-006",
+      "title": "Make Your Own Zine workbook",
+      "discipline": "accessible zine / educational publishing / creative information design",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator as stated in V05 manifest; retain additional original item credits",
+      "evidence": "source manifest credits Sarah; corresponding text transcript recovered; PDF visual credit not separately audited",
+      "notes": "8 pages; Supplementary learning resource evidence; not proof of printing or direct Ipswich historical evidence",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/resources/learning/MV-LEARN-006--make-your-own-zine-workbook.pdf",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_transcript": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/text/MV-LEARN-006--make-your-own-zine-workbook.txt",
+      "source_sha256": "6ad438ac7f29ecadc03d94c240abd658e17a598776b19c3b10900e7e274b4bbd",
+      "related_work_id": "margins-voices-v05",
+      "licence": "CC BY 4.0 for covered original educational content only, source rights apply"
+    },
+    {
+      "id": "MV-LEARN-007",
+      "title": "Your Story, Your Rights workbook",
+      "discipline": "accessible zine / educational publishing / creative information design",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator as stated in V05 manifest; retain additional original item credits",
+      "evidence": "source manifest credits Sarah; corresponding text transcript recovered; PDF visual credit not separately audited",
+      "notes": "9 pages; Supplementary learning resource evidence; not proof of printing or direct Ipswich historical evidence",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/resources/learning/MV-LEARN-007--your-story-your-rights-workbook.pdf",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_transcript": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/text/MV-LEARN-007--your-story-your-rights-workbook.txt",
+      "source_sha256": "e2cf724b0c15884ed48fec52998785c93aff48ac5eb02047fda832ccdb89af66",
+      "related_work_id": "margins-voices-v05",
+      "licence": "CC BY 4.0 for covered original educational content only, source rights apply"
+    },
+    {
+      "id": "MV-LEARN-008",
+      "title": "Zines Changed the World learning guide (1)",
+      "discipline": "accessible zine / educational publishing / creative information design",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator as stated in V05 manifest; retain additional original item credits",
+      "evidence": "source manifest credits Sarah; corresponding text transcript recovered; PDF visual credit not separately audited",
+      "notes": "6 pages; Supplementary learning resource evidence; not proof of printing or direct Ipswich historical evidence",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/resources/learning/MV-LEARN-008--zines-changed-the-world-learning-guide.pdf",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_transcript": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/text/MV-LEARN-008--zines-changed-the-world-learning-guide.txt",
+      "source_sha256": "270ecbe88ea54dbc1e7f38509c45b3c714ac0d914a801d7e605684e79b6a0751",
+      "related_work_id": "margins-voices-v05",
+      "licence": "CC BY 4.0 for covered original educational content only, source rights apply"
+    },
+    {
+      "id": "MV-LEARN-009",
+      "title": "Zines for Everyone workbook",
+      "discipline": "accessible zine / educational publishing / creative information design",
+      "date": "public release observed 2026-12-26; original creation date unverified",
+      "collection": "publishing",
+      "public_release": "source-owned public reference; no file copy",
+      "credit": "Sarah Ailish McLoughlin — creator as stated in V05 manifest; retain additional original item credits",
+      "evidence": "source manifest credits Sarah; corresponding text transcript recovered; PDF visual credit not separately audited",
+      "notes": "10 pages; Supplementary learning resource evidence; not proof of printing or direct Ipswich historical evidence",
+      "source_url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/resources/learning/MV-LEARN-009--zines-for-everyone-workbook.pdf",
+      "source_manifest": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json",
+      "source_transcript": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/text/MV-LEARN-009--zines-for-everyone-workbook.txt",
+      "source_sha256": "b7782e672ac245c51ec53a95203b8ac26fbd8aa1668594f82825094a5f360601",
+      "related_work_id": "margins-voices-v05",
+      "licence": "CC BY 4.0 for covered original educational content only, source rights apply"
+    },
+    {
+      "id": "reading-brethna-against-extractor",
+      "title": "Reading the Brethna Against the Extractor — Brethna collection",
+      "discipline": "conceptual literature / cultural commentary / experimental nonfiction",
+      "date": "2025-07-26 (collection index dates)",
+      "collection": "literary",
+      "credit": "McLoughlin.world — published collection; Sarah Ailish McLoughlin — explicitly identified site creator and steward; individual author bylines not visible on sampled pages",
+      "evidence": "public collection index lists 24 dated entries; three article pages inspected and series title corroborated",
+      "notes": "Interprets Irish legal and oral traditions as conceptual writing on memory, authorship and digital systems. Historical/legal claims not independently validated; do not count 24 as independently verified sole-authored works.",
+      "source_url": "https://www.mcloughlin.world/brethna/",
+      "source_stewardship": "https://www.mcloughlin.world/about/",
+      "public_release": "catalogue and links only",
+      "indexed_entries": [
+        {
+          "title": "Colonial Erasure, Contemporary Crisis",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Why Colonialism Targeted the Brethna",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "The Stars Were Witnesses",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "When the Weather Nullified Law",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "The Moon Signed It",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/the-moon-signed-it/",
+          "verification": "individual page and index checked"
+        },
+        {
+          "title": "The Law Waited With You",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Silence Was an Author",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/silence-was-an-author/",
+          "verification": "individual page and index checked"
+        },
+        {
+          "title": "You Could Gesture a Contract",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Kin Loops, Not Ledgers",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "The Document Refused to Load",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Semantic Survivance",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Poetic Recall Was Authorship",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/poetic-recall-was-authorship/",
+          "verification": "individual page and index checked"
+        },
+        {
+          "title": "Fosterage Was a Legal Technology",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Memory Was the Ledger",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "No Borders, Just Breach",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "You Swore With Your Body",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "The Satire Clause",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Law in the Season",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Dispute as Protocol, Not Punishment",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "The Archive Refused to Load",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Glossaries With Multiple Authors",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Why the Brethna Never Indexed Well",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "Of Honour-Price and Precedent Refusal",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        },
+        {
+          "title": "What is the brethna",
+          "date": "2025-07-26",
+          "source_url": "https://www.mcloughlin.world/brethna/",
+          "verification": "collection index only"
+        }
+      ]
+    },
+    {
+      "id": "brethna-broken-schema",
+      "title": "The Brethna and the Broken Schema — experimental glossary-as-genre series",
+      "discipline": "experimental literary form / conceptual writing / lexicography",
+      "date": "publication dates unverified",
+      "collection": "literary",
+      "credit": "McLoughlin.world — publisher; Sarah Ailish McLoughlin — site creator and steward; individual bylines not visible",
+      "evidence": "six individual public pages recovered and identify the series",
+      "notes": "Glossary-as-literary-genre and conceptual commentary. Series scope incomplete; historical and legal claims not independently assessed. Six checked pages are nested entries, not additional catalogue records.",
+      "source_url": "https://www.mcloughlin.world/news/",
+      "source_stewardship": "https://www.mcloughlin.world/about/",
+      "public_release": "catalogue and source links only",
+      "indexed_entries": [
+        {
+          "title": "Glossaries That Bleed: Legal Commentary from the Protocol Layer",
+          "source_url": "https://www.mcloughlin.world/news/glossaries-that-bleed/",
+          "verification": "individual page checked; author byline not displayed"
+        },
+        {
+          "title": "Preconditions as Poetics: A Lexicon of Semantic Sovereignty",
+          "source_url": "https://www.mcloughlin.world/news/preconditions-as-poetics/",
+          "verification": "individual page checked; author byline not displayed"
+        },
+        {
+          "title": "The Ontology of Refusal: A Speculative Essay",
+          "source_url": "https://www.mcloughlin.world/news/ontology-of-refusal/",
+          "verification": "individual page checked; author byline not displayed"
+        },
+        {
+          "title": "The Brethna and the Broken Schema",
+          "source_url": "https://www.mcloughlin.world/news/the-brethna-and-the-broken-schema/",
+          "verification": "individual page checked; author byline not displayed"
+        },
+        {
+          "title": "When the Platform Forgets Me: Poetics of Machine-Legible Memory",
+          "source_url": "https://www.mcloughlin.world/news/when-the-platform-forgets-me/",
+          "verification": "individual page checked; author byline not displayed"
+        },
+        {
+          "title": "What Happens When Two Incompatible Glossaries Meet?",
+          "source_url": "https://www.mcloughlin.world/news/two-incompatible-glossaries/",
+          "verification": "individual page checked; author byline not displayed"
+        }
+      ]
+    },
+    {
+      "id": "mcloughlin-world-knowledge-publishing",
+      "title": "McLoughlin.world — Public Knowledge Infrastructure",
+      "discipline": "experimental semantic publishing / digital information design",
+      "date": "public site observed 2026-12-26",
+      "collection": "publishing",
+      "credit": "Sarah Ailish McLoughlin — creator and steward explicitly stated by About page; retain individual source credits and licences",
+      "evidence": "public home, about, publications and glossaries pages checked",
+      "notes": "Public site reports 93 concepts, 17 glossaries/concept schemes and six open data formats. These are site-reported infrastructure counts, not individually audited artistic works. No blanket licence transfer or peer-review claim.",
+      "source_url": "https://www.mcloughlin.world/",
+      "source_stewardship": "https://www.mcloughlin.world/about/",
+      "source_publications": "https://www.mcloughlin.world/publications/",
+      "source_glossaries": "https://www.mcloughlin.world/glossaries/",
+      "public_release": "public references only"
+    },
+    {
+      "id": "paired-inclusive-research-dissemination",
+      "title": "Paired Inclusive Research Dissemination (PIRD): An Archival Authorship Method",
+      "discipline": "practice-based research / experimental accessible publishing",
+      "date": "source publication date unverified",
+      "collection": "creative-research",
+      "credit": "Sarah Ailish McLoughlin — author; The Index Line — publisher, both source pages",
+      "evidence": "paired public full scholarly concept note and Easy Read companion checked",
+      "notes": "Two co-equal forms of one intellectual contribution; separate DOI references, not two unrelated works. DOI links as listed by source; no independent deposit resolution, peer review or accessibility certification. Missing icon placeholders observed on Easy Read page.",
+      "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/paired-inclusive-research-dissemination-pird/",
+      "public_release": "bibliographic records and links only",
+      "editions": [
+        {
+          "format": "scholarly concept note",
+          "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/paired-inclusive-research-dissemination-pird/",
+          "doi": "10.5281/zenodo.17946324"
+        },
+        {
+          "format": "Easy Read companion",
+          "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/paired-inclusive-research-dissemination-pird-easy-read/",
+          "doi": "10.5281/zenodo.17946435"
+        }
+      ]
+    },
+    {
+      "id": "visual-symbolic-advocacy-protocol",
+      "title": "V-SAP: A Visual-Symbolic Advocacy Protocol for AAC-Friendly Advocacy",
+      "discipline": "visual communication / accessible creative technology / learning resource design",
+      "date": "2025",
+      "collection": "publishing",
+      "credit": "Sarah Ailish McLoughlin — creator and project leader; The Index Line — publisher; preserve other item contributors",
+      "evidence": "public provider's publication details checked",
+      "notes": "Public description lists visual flashcards, rights explainer, game-based symbol glossary, AAC scaffolds and design philosophy; source describes community participation, but full credits, content, efficacy and individual design assets were not audited.",
+      "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/v-sap-a-visual-symbolic-advocacy-protocol-for-aac-friendly-advocacy/",
+      "public_release": "bibliographic and design collection metadata only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publisher": "The Index Line",
+        "doi": "10.5281/zenodo.16759252",
+        "doi_status": "provider-listed reference, resolver not checked",
+        "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/v-sap-a-visual-symbolic-advocacy-protocol-for-aac-friendly-advocacy/"
+      }
+    },
+    {
+      "id": "advocacy-milestones-presentation",
+      "title": "Advocacy Milestones: Identifying Your Path in Advocacy",
+      "discipline": "visual information design / structured presentation",
+      "date": "2025",
+      "collection": "publishing",
+      "credit": "Sarah Ailish McLoughlin — creator and project leader; The Index Line — publisher",
+      "evidence": "public provider presentation/dataset record checked",
+      "notes": "Structured map of advocacy development; public description not independent validation of the framework or a completed artistic exhibition.",
+      "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/identifying-your-path-in-advocacy/",
+      "public_release": "bibliographic record and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publisher": "The Index Line",
+        "doi": "10.5281/zenodo.17138441",
+        "doi_status": "provider-listed reference, resolver not checked",
+        "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/identifying-your-path-in-advocacy/"
+      }
+    },
+    {
+      "id": "ssa-ontology-v010",
+      "title": "Strategic Self-Advocacy Ontology — v0.1.0",
+      "discipline": "semantic publishing / experimental lexicography / digital information design",
+      "date": "2026-07-29",
+      "collection": "creative-research",
+      "credit": "Sarah Ailish McLoughlin — creator and steward of the publishing infrastructure; individual ontology contributors and release file credits retain source authority",
+      "evidence": "public ontology, release history and download inventory checked",
+      "notes": "Test release of publishing model; 93 concept pages and 17 schemes, not 110 separate artworks. Site advertises CC BY 4.0 for ontology; no licence transfer to unrelated work. Release package/checksums not downloaded or audited. Semantic relationships explicitly incomplete.",
+      "source_url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/",
+      "source_stewardship": "https://www.mcloughlin.world/about/",
+      "release_url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/releases/",
+      "downloads_url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/downloads/",
+      "parent_work_id": "mcloughlin-world-knowledge-publishing",
+      "version": "0.1.0",
+      "indexed_schemes": [
+        "Glossary of Accessibility Abuse",
+        "Glossary of Co-opted Patterns",
+        "Glossary of Coercive Collaboration",
+        "Glossary of Digital Extraction",
+        "Glossary of Digital Sovereignty",
+        "Glossary of Extractive Allyship",
+        "Glossary of Gatekeeping Devices",
+        "Glossary of Institutional Mimicry",
+        "Glossary of Legislation Laundering",
+        "Glossary of Narrative Laundering",
+        "Glossary of Neurodivergent Pattern Theft",
+        "Glossary of Structural Disappearance",
+        "Glossary of System-Led Distortion",
+        "Glossary of Systemic Bypass",
+        "Glossary of Weaponised Access",
+        "Glossary of Weaponised Positivity",
+        "Strategic Self-Advocacy™ Lexicon"
+      ],
+      "public_release": "bibliographic record and source links only"
+    },
+    {
+      "id": "taxonomy-recognising-extraction",
+      "title": "Taxonomy for Recognising Extraction",
+      "discipline": "conceptual writing / lexicographic design / practice-based research",
+      "date": "public draft observed 2026-12-26; date not displayed",
+      "collection": "creative-research",
+      "credit": "Sarah Ailish McLoughlin — named author in source suggested citation",
+      "evidence": "public full draft v0.1.0 and suggested citation checked",
+      "notes": "Descriptive vocabulary for identifying patterns of contribution and value return; source explicitly distinguishes recognition from legal accusation. Draft, no peer review or implementation validation claimed.",
+      "source_url": "https://www.mcloughlin.world/glossaries/taxonomy-for-recognising-extraction/",
+      "version": "draft v0.1.0",
+      "parent_work_id": "mcloughlin-world-knowledge-publishing",
+      "public_release": "bibliographic record and source link only"
+    },
+    {
+      "id": "digital-systems-theory",
+      "title": "Digital Systems Theory",
+      "discipline": "conceptual research / critical writing",
+      "date": "publication date not displayed",
+      "collection": "creative-research",
+      "credit": "Sarah Ailish McLoughlin — named author; publisher not asserted",
+      "evidence": "public framework description and named author inspected",
+      "notes": "Conceptual treatment of digital environments as structures that mediate interpretation and behaviour. Web framework record, not independently peer-reviewed research, book, or separate creative artwork; source-listed Wikidata identity not independently checked.",
+      "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/digital-systems-theory/",
+      "wikidata": "Q137324326",
+      "public_release": "bibliographic record and source link only"
+    },
+    {
+      "id": "algorithmic-system-criticism",
+      "title": "Algorithmic System Criticism",
+      "discipline": "conceptual research / critical writing",
+      "date": "publication date not displayed",
+      "collection": "creative-research",
+      "credit": "Sarah Ailish McLoughlin — named author; The Index Line — publisher; Strategic Advocacy Australia — provider",
+      "evidence": "public framework description and named author inspected",
+      "notes": "Critical framework for examining how algorithmic architectures shape representations and meaning. Web framework record, not independently peer-reviewed research, book, or separate creative artwork; source-listed Wikidata identity not independently checked.",
+      "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/algorithmic-system-criticism/",
+      "wikidata": "Q137324306",
+      "public_release": "bibliographic record and source link only"
+    },
+    {
+      "id": "critical-neurodivergent-studies",
+      "title": "Critical Neurodivergent Studies",
+      "discipline": "conceptual research / critical writing",
+      "date": "publication date not displayed",
+      "collection": "creative-research",
+      "credit": "Sarah Ailish McLoughlin — named author; The Index Line — publisher; Strategic Advocacy Australia — provider",
+      "evidence": "public framework description and named author inspected",
+      "notes": "Conceptual treatment of cognitive difference, institutional interpretation and knowledge integrity. Web framework record, not independently peer-reviewed research, book, or separate creative artwork; source-listed Wikidata identity not independently checked.",
+      "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/critical-neurodivergent-studies/",
+      "wikidata": "Q137324395",
+      "public_release": "bibliographic record and source link only"
+    },
+    {
+      "id": "extractive-economy-theory",
+      "title": "Extractive Economy Theory",
+      "discipline": "conceptual research / critical writing",
+      "date": "publication date not displayed",
+      "collection": "creative-research",
+      "credit": "Sarah Ailish McLoughlin — named author; The Index Line — publisher; Strategic Advocacy Australia — provider",
+      "evidence": "public framework description and named author inspected",
+      "notes": "Theoretical framing of cultural, emotional, labour and knowledge extraction. Related to the existing Dictionary of Extractive Economies, not an additional book edition. Web framework record, not independently peer-reviewed research, book, or separate creative artwork; source-listed Wikidata identity not independently checked.",
+      "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/extractive-economy-theory/",
+      "wikidata": "Q137324384",
+      "public_release": "bibliographic record and source link only"
+    },
+    {
+      "id": "neurodivergent-pattern-recognition",
+      "title": "Neurodivergent Pattern Recognition",
+      "discipline": "conceptual research / critical writing",
+      "date": "publication date not displayed",
+      "collection": "creative-research",
+      "credit": "Sarah Ailish McLoughlin — named author; The Index Line — publisher; Strategic Advocacy Australia — provider",
+      "evidence": "public framework description and named author inspected",
+      "notes": "Conceptual account of pattern perception and interpretation across systems. Web framework record, not independently peer-reviewed research, book, or separate creative artwork; source-listed Wikidata identity not independently checked.",
+      "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/neurodivergent-pattern-recognition/",
+      "wikidata": "Q137324386",
+      "public_release": "bibliographic record and source link only"
+    },
+    {
+      "id": "connectivity-confidence-toolkit",
+      "title": "Connectivity Confidence Toolkit",
+      "discipline": "accessible publishing / visual communication design",
+      "date": "public announcement observed 2026-12-26; exact release date unresolved",
+      "collection": "publishing",
+      "credit": "Sarah Ailish McLoughlin — public announcement of collaborative toolkit; Regional Tech Hub, EduPsyched, EduLinked and The Index Line acknowledged; individual design/author/publisher roles require source master confirmation",
+      "evidence": "Sarah's public post describes toolkit, printable sample and DOI",
+      "notes": "AAC-supported, Easy Read and printable toolkit. Post describes visual cards, troubleshooting pathways, support guidance and accessible complaints. Source claims a PIDR-based design; no independent accessibility assessment or full toolkit verification. DOI resolution unavailable.",
+      "source_url": "https://www.linkedin.com/posts/sarahailishmcloughlin_accessible-connectivity-communication-toolkit-activity-7442733267579056128-KODT",
+      "doi": "10.5281/zenodo.19227983",
+      "public_release": "public announcement metadata and link only"
+    },
+    {
+      "id": "instagram-child-agency-graphic",
+      "title": "How to Support Your Child's Agency",
+      "discipline": "graphic design / educational visual communication",
+      "credit": "Sarah Ailish McLoughlin — artist-supplied historical work, search result associates graphic with @edu.linked full-name profile; account-level attribution, original design master pending",
+      "notes": "Yellow title block, charcoal field and hand-lettered three-part layout. Source design not republished; no claim to sole authorship of underlying educational concepts.",
+      "date": "historical archive, original dates unverified",
+      "collection": "visual",
+      "evidence": "artist-supplied Instagram archive screenshots and search result captures, supplied 26 December 2026; underlying post permalinks and dates not recovered",
+      "source_url": "https://www.instagram.com/edu.linked/",
+      "public_release": "descriptive metadata only; full screenshots retained privately; live account retrieval unavailable"
+    },
+    {
+      "id": "instagram-psychological-safety-graphic",
+      "title": "Psychological Safety in the Workplace",
+      "discipline": "graphic design / editorial information design",
+      "credit": "Sarah Ailish McLoughlin — name visible on the graphic; original asset and full design credits pending",
+      "notes": "Charcoal and yellow graphic with safety-sign motif and textual hierarchy.",
+      "date": "historical archive, original dates unverified",
+      "collection": "visual",
+      "evidence": "artist-supplied Instagram archive screenshots and search result captures, supplied 26 December 2026; underlying post permalinks and dates not recovered",
+      "source_url": "https://www.instagram.com/edu.linked/",
+      "public_release": "descriptive metadata only; full screenshots retained privately; live account retrieval unavailable"
+    },
+    {
+      "id": "instagram-educational-infographic-series",
+      "title": "EduPsyched / EduLinked historical educational infographic collection",
+      "discipline": "editorial design / social media publishing / visual communication",
+      "credit": "EduPsyched / @edu.linked — account/brand source; Sarah supplied archive as her older work; individual authors, templates, photographers, quoted sources and designers unresolved",
+      "notes": "Distinct visible titles indexed, repeat tiles and colour variants consolidated; no educational/medical statistics or claims reproduced or validated. No claim to third-party photography, quotes or imagery.",
+      "indexed_entries": [
+        "What is NDIS Support Coordination?",
+        "Our Guide to NDIS Consumables",
+        "Learned Helplessness in Children",
+        "Brief Guide to Autistic Masking",
+        "The Cycle of Stress",
+        "Tips to Support Neurodiverse Persons in the Workplace",
+        "7 Pillars of Inclusion",
+        "Unhelpful Thinking Styles",
+        "Question Guide to Reasonable Adjustments for the Neurodiverse",
+        "Teach Your Kids to Love Reading",
+        "Ways to Grow Resilient Children",
+        "What Is My Child's Learning Style?",
+        "Obsessive Compulsive Disorder",
+        "Sensory Processing Disorder",
+        "Autism and Drowning — Future Focus"
+      ],
+      "date": "historical archive, original dates unverified",
+      "collection": "visual",
+      "evidence": "artist-supplied Instagram archive screenshots and search result captures, supplied 26 December 2026; underlying post permalinks and dates not recovered",
+      "source_url": "https://www.instagram.com/edu.linked/",
+      "public_release": "descriptive metadata only; full screenshots retained privately; live account retrieval unavailable"
+    },
+    {
+      "id": "instagram-visual-learning-supports",
+      "title": "Historical visual learning and emotional communication supports",
+      "discipline": "accessible communication / visual learning design",
+      "credit": "EduPsyched / @edu.linked — source account; Sarah supplied archive as her older work; individual graphic, icon and resource credits pending",
+      "notes": "Visible mood-meter and transition flashcard previews; titles descriptive where original label truncated. No accessibility certification, effectiveness or item-level exclusivity asserted.",
+      "indexed_entries": [
+        "How am I feeling? — mood meter",
+        "Transition flashcards (partial preview)"
+      ],
+      "date": "historical archive, original dates unverified",
+      "collection": "visual",
+      "evidence": "artist-supplied Instagram archive screenshots and search result captures, supplied 26 December 2026; underlying post permalinks and dates not recovered",
+      "source_url": "https://www.instagram.com/edu.linked/",
+      "public_release": "descriptive metadata only; full screenshots retained privately; live account retrieval unavailable"
+    },
+    {
+      "id": "instagram-participatory-creative-practice",
+      "title": "Historical photography and multimodal creative participation archive",
+      "discipline": "participatory arts / creative facilitation context",
+      "credit": "@edu.linked — account documenting creative activity; participant photography and performance not attributed to Sarah; exact facilitator/photographer roles unresolved",
+      "notes": "Archive shows photography classes, music instruments, art materials and creative visits. The caption describes The Aristocorns as her latest work (another creator not identified here); retain participant authorship. No images of participants, families or third-party artworks released. No claimed attendance dates or exhibition of Sarah's work.",
+      "indexed_entries": [
+        "The Aristocorns — participant photographic work, not Sarah's authorship",
+        "Creative process and musical activity — context only"
+      ],
+      "date": "historical archive, original dates unverified",
+      "collection": "community",
+      "evidence": "artist-supplied Instagram archive screenshots and search result captures, supplied 26 December 2026; underlying post permalinks and dates not recovered",
+      "source_url": "https://www.instagram.com/edu.linked/",
+      "public_release": "descriptive metadata only; full screenshots retained privately; live account retrieval unavailable"
+    },
+    {
+      "id": "ssa-aac-creative-arts-curriculum",
+      "title": "Strategic Self-Advocacy™ (SSA) Non-Verbal & AAC-Friendly Creative Arts Curriculum: Designing Access, Authorship, and Agency Across Creative Modalities",
+      "discipline": "practice-based research / accessible arts curriculum design",
+      "date": "2025",
+      "collection": "creative-research",
+      "credit": "Sarah Ailish McLoughlin — author; The Index Line — publisher, from captured Zenodo record",
+      "evidence": "archived Zenodo listing captured 30 November 2026; version v1, DOI and named creator checked in captured public record; live resolver unavailable",
+      "source_url": "https://zenodo.org/records/17907462",
+      "doi": "10.5281/zenodo.17907462",
+      "concept_doi": "10.5281/zenodo.17907461",
+      "notes": "Resource classified as Model in source metadata; thesis precursor and curriculum proposal, not an awarded qualification, peer-reviewed article, completed delivery or standalone artwork. Source records CC BY 4.0 for this publication only.",
+      "public_release": "bibliographic record and public source link only"
+    },
+    {
+      "id": "ai-assisted-editorial-illustration",
+      "title": "AI-assisted editorial illustration and visual advocacy",
+      "discipline": "creative technology / digital illustration / editorial visual storytelling",
+      "date": "artwork dates unconfirmed; related publications 2025–2026",
+      "credit": "Sarah Ailish McLoughlin — artist-supplied practice reference and named publishing-account context; EduPsyched publication context; individual image production and model details unresolved",
+      "evidence": "artist confirms AI art; screenshot shows LinkedIn search result and related image tiles; no exact post-to-image match verified",
+      "notes": "Crochet-like digitally generated imagery, tactile visual metaphor, representation of belonging and inclusion, disability support and navigation. Not physical crochet, hand-made textile objects or a claim of exclusive image copyright. Exact creative process and collaborator credits remain to verify.",
+      "collection": "visual",
+      "public_release": "descriptive metadata and public source links only; supplied screenshot and images not uploaded",
+      "sources": [
+        "https://au.linkedin.com/in/sarahailishmcloughlin",
+        "https://www.instagram.com/edu.linked/"
+      ],
+      "visible_image_leads": [
+        {
+          "label": "Measure with Heart / Belonging",
+          "status": "artist-supplied screenshot; related Metrics of Belonging article listed 2026-02-02; exact match unverified"
+        },
+        {
+          "label": "Belonging is a Feeling",
+          "status": "screenshot only; original post unresolved"
+        },
+        {
+          "label": "Accessibility in 30 Minutes — Inclusion by Design",
+          "status": "related dated article; exact image match unverified",
+          "related_publication": "https://www.linkedin.com/pulse/accessibility-30-minutes-spot-check-changes-sarah-ailish-mcloughlin-byqpc"
+        },
+        {
+          "label": "Understanding, one piece at a time",
+          "status": "NDIS-related imagery; exact post unresolved",
+          "related_publication": "https://www.linkedin.com/pulse/designing-support-what-ndis-teaches-us-inclusion-mcloughlin-zuwrc"
+        },
+        {
+          "label": "Inclusion starts with understanding the system",
+          "status": "navigation imagery; exact post unresolved",
+          "related_publication": "https://www.linkedin.com/pulse/designing-support-what-ndis-teaches-us-inclusion-mcloughlin-zuwrc"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-accessibility-30-minutes",
+      "title": "Accessibility in 30 Minutes: The Spot-Check That Changes Everything",
+      "discipline": "literary nonfiction / editorial publication",
+      "date": "2025-12-21",
+      "credit": "Sarah Ailish McLoughlin — named author/account; EduPsyched Insights — publication context",
+      "collection": "literary",
+      "evidence": "public article page, author and date checked",
+      "notes": "Practical accessibility essay; thematic connection to supplied illustration, not verified image identity.",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-12-21",
+        "source_url": "https://www.linkedin.com/pulse/accessibility-30-minutes-spot-check-changes-sarah-ailish-mcloughlin-byqpc",
+        "source_status": "public article page verified; image production credit not verified"
+      }
+    },
+    {
+      "id": "linkedin-designing-support",
+      "title": "Designing Support: What NDIS Teaches Us About Inclusion Systems",
+      "discipline": "literary nonfiction / editorial publication",
+      "date": "2025-11-13",
+      "credit": "Sarah Ailish McLoughlin — named author/account; EduPsyched Insights — publication context",
+      "collection": "literary",
+      "evidence": "public article page, author and date checked",
+      "notes": "Inclusion and support system essay; thematic connection to NDIS/navigation illustrations, not verified image identity.",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-11-13",
+        "source_url": "https://www.linkedin.com/pulse/designing-support-what-ndis-teaches-us-inclusion-mcloughlin-zuwrc",
+        "source_status": "public article page verified; image production credit not verified"
+      }
+    },
+    {
+      "id": "linkedin-inclusion-by-design-editorial",
+      "title": "EduPsyched — Inclusion by Design editorial series (selected profile listings)",
+      "discipline": "digital editorial publishing",
+      "date": "2025–2026",
+      "credit": "Sarah Ailish McLoughlin — named publishing account; EduPsyched | Inclusion by Design — displayed publication credit",
+      "evidence": "public profile article index checked; direct article URLs not recovered",
+      "notes": "Three related profile-listed titles, not counted in separately verified individual bylined article total; image association unverified.",
+      "collection": "literary",
+      "public_release": "bibliographic metadata and profile link only",
+      "source_url": "https://au.linkedin.com/in/sarahailishmcloughlin",
+      "entries": [
+        {
+          "title": "The Metrics of Belonging: Measuring What Really Matters",
+          "date": "2026-02-02"
+        },
+        {
+          "title": "When AI Meets Empathy: Rethinking the Future of Learning",
+          "date": "2025-12-27"
+        },
+        {
+          "title": "Diversity in EdTech: Designing Learning That Sees Everyone",
+          "date": "2025-11-24"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-visual-editorial-carousels",
+      "title": "Accessible visual editorial carousels — Signals in the System and inclusion diagnostic",
+      "discipline": "accessible visual storytelling / information design",
+      "date": "publication dates unresolved",
+      "credit": "Sarah Ailish McLoughlin — named posting account; design, illustration and collaborator credits unresolved",
+      "evidence": "two public LinkedIn posts checked; six-slide accessibility text and five-page diagnostic resource described",
+      "notes": "The six-slide Signals carousel includes slide-by-slide descriptions of colour, icons, information and calls to action. The second post describes a five-page diagnostic resource. No inference that AI produced either work; no independent accessibility conformance or effectiveness assessment.",
+      "collection": "visual",
+      "public_release": "metadata and original post links only",
+      "sources": [
+        "https://www.linkedin.com/posts/sarahailishmcloughlin_signals-in-the-system-whats-happening-in-activity-7373203918094450688-XAz5",
+        "https://www.linkedin.com/posts/sarahailishmcloughlin_inclusion-organizationalchange-psychologicalsafety-activity-7398888163722600448-FeRF"
+      ]
+    }
+  ],
+  "retail_editions": [
+    {
+      "asin": "B0G4SZZSHQ",
+      "title": "The Harm Thermodynamics Lexicon: An Integrated Dictionary for Advocacy and Systems Strategy",
+      "format": "Kindle",
+      "url": "https://www.amazon.com.au/dp/B0G4SZZSHQ",
+      "source_url": "https://www.amazon.com.au/stores/Sarah-Ailish-McLoughlin/author/B0FHB46P5D",
+      "observed": "2026-12-26",
+      "related_work_id": "harm-thermodynamics-lexicon",
+      "relationship_note": "title match; date and edition details unresolved",
+      "credit_status": "Author catalogue association verified; complete edition-level bylines not independently checked."
+    },
+    {
+      "asin": "B0FWGMG5BJ",
+      "title": "The Ethics We Don’t Enforce: Inside the Quiet Economy of the NDIS",
+      "format": "Kindle",
+      "url": "https://www.amazon.com.au/dp/B0FWGMG5BJ",
+      "source_url": "https://www.amazon.com.au/stores/Sarah-Ailish-McLoughlin/author/B0FHB46P5D",
+      "observed": "2026-12-26",
+      "related_work_id": "ethics-we-dont-enforce",
+      "relationship_note": "title match; edition details unresolved",
+      "credit_status": "Author catalogue association verified; complete edition-level bylines not independently checked."
+    },
+    {
+      "asin": "B0FH591Q8L",
+      "title": "SSA Workbook Appendix: Lived Experience Glossary",
+      "format": "Kindle",
+      "url": "https://www.amazon.com.au/dp/B0FH591Q8L",
+      "source_url": "https://www.amazon.com.au/stores/Sarah-Ailish-McLoughlin/author/B0FHB46P5D",
+      "observed": "2026-12-26",
+      "related_work_id": "lived-experience-glossary",
+      "relationship_note": "related listing; not established equivalent to protected PDF",
+      "credit_status": "Author catalogue association verified; complete edition-level bylines not independently checked."
+    },
+    {
+      "asin": "B0FHBC24YQ",
+      "title": "The Dictionary of Extractive Economies: A Living Lexicon for Semantic Resistance and Knowledge Sovereignty",
+      "format": "Kindle",
+      "url": "https://www.amazon.com.au/dp/B0FHBC24YQ",
+      "source_url": "https://www.amazon.com.au/stores/Sarah-Ailish-McLoughlin/author/B0FHB46P5D",
+      "observed": "2026-12-26",
+      "related_work_id": "dictionary-extractive-economies",
+      "relationship_note": "title-family match; edition details unresolved",
+      "credit_status": "Author catalogue association verified; complete edition-level bylines not independently checked."
+    },
+    {
+      "asin": "B0FH6Y8R71",
+      "title": "A Foundational Framework for Ethical Artificial Intelligence: SSA Workbook Appendix: Lived Experience Glossary",
+      "format": "Kindle",
+      "url": "https://www.amazon.com.au/dp/B0FH6Y8R71",
+      "source_url": "https://www.amazon.com.au/stores/Sarah-Ailish-McLoughlin/author/B0FHB46P5D",
+      "observed": "2026-12-26",
+      "related_work_id": "lived-experience-glossary",
+      "relationship_note": "related listing; publisher's ISBN 9781923549081; edition relationship unresolved",
+      "credit_status": "Author catalogue association verified; complete edition-level bylines not independently checked."
+    },
+    {
+      "asin": "B0FH6X22WR",
+      "title": "Sovereign AI Treaty Charter-AI-01 v1.0 — Sacred Framework: Activated Under the Guardians of Digital Sovereignty",
+      "format": "Kindle",
+      "url": "https://www.amazon.com.au/dp/B0FH6X22WR",
+      "source_url": "https://www.amazon.com.au/stores/Sarah-Ailish-McLoughlin/author/B0FHB46P5D",
+      "observed": "2026-12-26",
+      "related_work_id": "sovereign-ai-treaty",
+      "relationship_note": "author catalogue association; complete credit roster unverified",
+      "credit_status": "Author catalogue association verified; complete edition-level bylines not independently checked."
+    },
+    {
+      "asin": "B0FH59WZZY",
+      "title": "Strategic Self-Advocacy A Mini Manifesto: We reject performative empowerment that soothes systems but abandons people.",
+      "format": "Kindle",
+      "url": "https://www.amazon.com.au/dp/B0FH59WZZY",
+      "source_url": "https://www.amazon.com.au/stores/Sarah-Ailish-McLoughlin/author/B0FHB46P5D",
+      "observed": "2026-12-26",
+      "related_work_id": "zine-copyright-manifesto",
+      "relationship_note": "related listing; not established equivalent to Zine Copyright Manifesto",
+      "credit_status": "Author catalogue association verified; complete edition-level bylines not independently checked."
+    },
+    {
+      "asin": "B0FH4V5VLF",
+      "title": "A Foundational Framework for Quantum Epistemology: Sacred Systems Design: Embedding Relational AI into Systems Architecture",
+      "format": "Kindle",
+      "url": "https://www.amazon.com.au/dp/B0FH4V5VLF",
+      "source_url": "https://www.amazon.com.au/stores/Sarah-Ailish-McLoughlin/author/B0FHB46P5D",
+      "observed": "2026-12-26",
+      "related_work_id": "quantum-epistemology",
+      "relationship_note": "matched publisher ASIN and ISBN 9781923549067",
+      "credit_status": "Author catalogue association verified; complete edition-level bylines not independently checked."
+    },
+    {
+      "asin": "B0FH3YSV1D",
+      "title": "UNARMED: Pattern Theft and Semantic War: Semantic War Theory",
+      "format": "Kindle",
+      "url": "https://www.amazon.com.au/dp/B0FH3YSV1D",
+      "source_url": "https://www.amazon.com.au/stores/Sarah-Ailish-McLoughlin/author/B0FHB46P5D",
+      "observed": "2026-12-26",
+      "related_work_id": "unarmed-pattern-theft",
+      "relationship_note": "UNARMED title family; not established print edition equivalence",
+      "credit_status": "Author catalogue association verified; complete edition-level bylines not independently checked."
+    },
+    {
+      "asin": "B0FGX2Q9Y9",
+      "title": "We Resist Erasure: The Charter of Lived Experience and Digital and Artificial Intelligence Sovereignty: The McLoughlin Charter",
+      "format": "Kindle",
+      "url": "https://www.amazon.com.au/dp/B0FGX2Q9Y9",
+      "source_url": "https://www.amazon.com.au/stores/Sarah-Ailish-McLoughlin/author/B0FHB46P5D",
+      "observed": "2026-12-26",
+      "related_work_id": "we-resist-erasure",
+      "relationship_note": "Goodreads search-index record credits Sarah McLoughlin, Lee Thewlis and Clara Dyer; edition credits pending",
+      "credit_status": "Author catalogue association verified; complete edition-level bylines not independently checked."
+    },
+    {
+      "asin": "B0FGWPWMHP",
+      "title": "Strategic Self-Advocacy: The Power of Self-Reflection: SSA Methods for Adaptive Systems Architecture: Contextual Rebalancing Techniques for Complex Systems Practitioners",
+      "format": "Kindle",
+      "url": "https://www.amazon.com.au/dp/B0FGWPWMHP",
+      "source_url": "https://www.amazon.com.au/stores/Sarah-Ailish-McLoughlin/author/B0FHB46P5D",
+      "observed": "2026-12-26",
+      "related_work_id": "ssa-power-of-self-reflection",
+      "relationship_note": "author catalogue association; complete credit roster unverified",
+      "credit_status": "Author catalogue association verified; complete edition-level bylines not independently checked."
+    },
+    {
+      "asin": "B0FGW4K6Q9",
+      "title": "UNARMED: Pattern Theft and Semantic War: How Neurodivergent Ideas Are Stolen, Sanitised, and Sold Back to Us",
+      "format": "Kindle",
+      "url": "https://www.amazon.com.au/dp/B0FGW4K6Q9",
+      "source_url": "https://www.amazon.com.au/stores/Sarah-Ailish-McLoughlin/author/B0FHB46P5D",
+      "observed": "2026-12-26",
+      "related_work_id": "unarmed-pattern-theft",
+      "relationship_note": "series book 1 of 3; not established print edition equivalence",
+      "credit_status": "Author catalogue association verified; complete edition-level bylines not independently checked."
+    },
+    {
+      "asin": "B0FGQCGSBN",
+      "title": "UNARMED: Pattern Theft and Semantic War: The Pattern Is Always Taken",
+      "format": "Kindle",
+      "url": "https://www.amazon.com.au/dp/B0FGQCGSBN",
+      "source_url": "https://www.amazon.com.au/stores/Sarah-Ailish-McLoughlin/author/B0FHB46P5D",
+      "observed": "2026-12-26",
+      "related_work_id": "unarmed-pattern-theft",
+      "relationship_note": "series book 2 of 3; not established print edition equivalence",
+      "credit_status": "Author catalogue association verified; complete edition-level bylines not independently checked."
+    },
+    {
+      "asin": "B0FGQJTBVC",
+      "title": "UNARMED: Pattern Theft and Semantic War: What Is Semantic War? The Quiet Violence of Language Control",
+      "format": "Kindle",
+      "url": "https://www.amazon.com.au/dp/B0FGQJTBVC",
+      "source_url": "https://www.amazon.com.au/stores/Sarah-Ailish-McLoughlin/author/B0FHB46P5D",
+      "observed": "2026-12-26",
+      "related_work_id": "unarmed-pattern-theft",
+      "relationship_note": "series book 3 of 3; not established print edition equivalence",
+      "credit_status": "Author catalogue association verified; complete edition-level bylines not independently checked."
+    }
+  ],
+  "public_profiles": [
+    {
+      "id": "amazon-author",
+      "url": "https://www.amazon.com.au/stores/Sarah-Ailish-McLoughlin/author/B0FHB46P5D",
+      "status": "live author profile verified; fourteen Kindle listings"
+    },
+    {
+      "id": "medium-author",
+      "url": "https://medium.com/@sarah_ailish_mcloughlin",
+      "status": "public full-name profile verified"
+    },
+    {
+      "id": "medium-unarmed-publication",
+      "url": "https://medium.com/unarmed-writing-back-to-the-algorithm-power",
+      "status": "public publication verified; not identical to print editions"
+    },
+    {
+      "id": "muck-rack",
+      "url": "https://muckrack.com/sarah-mcloughlin/articles",
+      "status": "mixed-name aggregator; never attribute nonmatching bylines"
+    },
+    {
+      "id": "goodreads-author",
+      "url": "https://www.goodreads.com/author/show/34475588.Sarah_McLoughlin",
+      "status": "search-index lead for collaborative work only; mixed-name page"
+    },
+    {
+      "id": "brainz-contributor",
+      "url": "https://www.brainzmagazine.com/executive-contributor/sarah-ailish-mcloughlin",
+      "status": "publisher profile verified; Senior Level Executive Contributor, six listed articles"
+    },
+    {
+      "id": "philpapers-meaning-integrity",
+      "url": "https://philpapers.org/rec/MCLMIM",
+      "status": "indexed concept note, author and abstract verified; DOI link not independently resolved"
+    },
+    {
+      "id": "edulinked-public-toolkit",
+      "url": "https://www.edulinked.com.au/free-toolkit/",
+      "status": "public programme and accessible guide inventory verified; no sole authorship or completed delivery claim"
+    },
+    {
+      "id": "mcloughlin-world",
+      "url": "https://www.mcloughlin.world/about/",
+      "status": "public creator and stewardship statement checked"
+    },
+    {
+      "id": "margins-voices-publication",
+      "url": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/publication/README.md",
+      "status": "existing public source repository; nine creator-attributed learning publications and 47 AAC icons"
+    },
+    {
+      "id": "strategic-advocacy-publication-source",
+      "url": "https://www.strategicadvocacy.com.au/academic-foundation/v-sap-a-visual-symbolic-advocacy-protocol-for-aac-friendly-advocacy/",
+      "status": "public resource metadata and author/publisher roles checked; DOI resolution unverified"
+    },
+    {
+      "id": "google-scholar",
+      "url": "https://scholar.google.com/citations?user=G0EXecYAAAAJ&hl=en",
+      "status": "artist-supplied profile URL; both web and browser retrieval blocked by Google automated-query protection; publication list, citation metrics and profile identity not independently verified"
+    },
+    {
+      "id": "orcid",
+      "url": "https://orcid.org/0009-0007-8026-9550",
+      "status": "ORCID listed by named-author Digital Systems Theory and Algorithmic System Criticism pages; direct profile retrieval unavailable; no imported works or verified profile metrics"
+    },
+    {
+      "id": "instagram-edu-linked",
+      "url": "https://www.instagram.com/edu.linked/",
+      "status": "artist-supplied historical archive and account identity screenshot; original post dates/permalinks and live account not verified"
+    },
+    {
+      "id": "linkedin-author",
+      "url": "https://au.linkedin.com/in/sarahailishmcloughlin",
+      "status": "public named profile and dated selected article listings verified; direct articles and carousel posts separately linked"
+    }
+  ],
+  "recognition": [
+    {
+      "title": "CREA Global Awards",
+      "source_url": "https://www.brainzmagazine.com/executive-contributor/sarah-ailish-mcloughlin",
+      "recipient": "Sarah Ailish McLoughlin",
+      "issuer": "Brainz Magazine",
+      "status": "named recognition entry shown on publisher profile; year not stated on profile; not an arts fellowship or grant",
+      "year": null
+    },
+    {
+      "title": "Brainz 500 Global Awards",
+      "source_url": "https://www.brainzmagazine.com/executive-contributor/sarah-ailish-mcloughlin",
+      "recipient": "Sarah Ailish McLoughlin",
+      "issuer": "Brainz Magazine",
+      "status": "named recognition entry shown on publisher profile; year not stated on profile; not an arts fellowship or grant",
+      "year": null
+    }
+  ]
+}

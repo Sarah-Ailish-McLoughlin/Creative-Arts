@@ -3,7 +3,7 @@
 **Established interdisciplinary artist, writer, vocalist, experimental publisher and creative practice researcher**  
 Brisbane, Queensland, Australia
 
-My artistic practice spans visual art, digital photography, poetry, songwriting, vocal performance, independent publishing, experimental information design and creative technology. Across these forms, I explore memory, authorship, cultural representation, narrative sovereignty and who gets to participate in the creation and circulation of knowledge.
+My artistic practice spans visual art, digital photography, textile design and dressmaking, poetry, songwriting, vocal performance, podcast recording, independent publishing, experimental information design and creative technology. Across these forms, I explore memory, authorship, cultural representation, narrative sovereignty and who gets to participate in the creation and circulation of knowledge.
 
 Accessibility is not simply an adjustment made after a work is finished. It is a creative method: a way to rethink how a work is conceived, composed, read, performed, experienced and shared. My current practice brings together accessible expression, multimodal storytelling and the design of publishing systems that support people to author and communicate their own stories.
 
@@ -12,12 +12,23 @@ Accessibility is not simply an adjustment made after a work is finished. It is a
 | Practice area | Artistic approach |
 | --- | --- |
 | Visual art and photography | Mixed media, image-making, digital photography and visual storytelling. |
+| Textile arts | Garment construction and dressmaking; historical archive evidence from 2008. |
+| Podcast and spoken audio | Recording and spoken expression; episode and contributor credits remain under review. |
 | Writing and poetry | Original writing, poetic expression, memory, voice and the ethics of representation. |
 | Music and sound | Vocal performance, songwriting, recording and collaborative music-making. |
 | Experimental publishing | Independent publications, zines, editorial practice, typography, layout and alternative reading experiences. |
 | Creative technology | Digital and multimodal forms, accessible visual languages and the infrastructure through which creative works can be authored and shared. |
 | Participatory and community arts | Collaborative storytelling, cultural production, creative facilitation and pathways for people to participate as artists and authors. |
 | Practice-based research | Investigating how design, access, authorship and knowledge representation shape creative participation. |
+
+## Explore the portfolio
+
+- [Artist statement](ARTIST-STATEMENT.md) · [Artistic CV](ARTISTIC-CV.md) · [Practice timeline](PRACTICE-TIMELINE.md)
+- [Visual artwork gallery](gallery/README.md) · [Published books and bibliography](PUBLICATIONS.md)
+- [Selected works and collections](SELECTED-WORKS.md) · [Machine-readable catalogue](portfolio.json)
+- [Attribution and permissions](CREDITS.md) · [Creative research](creative-research/README.md) · [Accessible publishing](accessible-publishing/README.md) · [Community arts](community-arts/README.md)
+
+The catalogue includes seven artist-approved public photographs of selected visual works, a source-linked [bibliography of published books and 14 Kindle listings](PUBLICATIONS.md), [25 selected public essays, magazine contributions and commentary pieces](collections/literary.md#public-essays-commentary-and-creative-nonfiction), a [PhilPapers-indexed concept note](creative-research/README.md#meaning-integrity-model-concept-note), [applied toolkit design evidence](accessible-publishing/README.md#applied-accessible-visual-communication--edulinked-free-toolkits), [nine source-attributed zine and workbook publications](collections/publishing.md#margins--voices--original-accessible-zine-publications), [experimental cultural writing collections](collections/literary.md#experimental-cultural-and-conceptual-writing--mcloughlinworld), a [dated semantic publishing release and named-author conceptual research catalogue](creative-research/README.md#digital-knowledge-design-and-semantic-publishing), and historical evidence or candidate works. Private archive links, unreleased masters and unrelated personal records are excluded. [Selected visual practice](collections/visual.md) documents the pop-art book spreads, hand-rendered graphic compositions and pixel-art canvases.
 
 ## Artistic practice and career development
 
@@ -77,6 +88,14 @@ Individual artistic practice, collaborative practice and organisational delivery
 
 I make and work with words, pictures, sound and digital media. I explore how people can tell their own stories and share creative work in different ways. I use accessible publishing and design to make creative participation possible for more people. I also research how these creative forms and technologies work.
 
+## Historical visual communication archive
+
+[Historical Instagram design evidence](collections/visual.md#historical-instagram-design-archive) covers graphic layouts, accessible visual learning supports and participatory creative contexts. Account-level evidence is distinct from individual design authorship, original asset rights and verified chronology. The archive is descriptive only; screenshots containing participants or mixed third-party material are not republished.
+
+## Public research identities
+
+[McLoughlin.world](https://www.mcloughlin.world/about/) is the source-owned public publishing platform, alongside The Index Line and [public research references](creative-research/README.md). [Google Scholar](https://scholar.google.com/citations?user=G0EXecYAAAAJ&hl=en) is an artist-supplied profile link; its entries could not be independently retrieved. [ORCID](https://orcid.org/0009-0007-8026-9550) is provider-listed and direct profile verification is pending.
+
 ## Portfolio use and attribution
 
 This repository is the public overview of Sarah Ailish McLoughlin's artistic practice. It describes the practice, rather than serving as an unrestricted archive of original artworks, private research, application records or collaborators' materials.
@@ -104,6 +123,8 @@ The following structured summary is intended to support discovery and accurate r
   "location": "Brisbane, Queensland, Australia",
   "disciplines": [
     "visual art",
+    "textile arts and dressmaking",
+    "podcasting and spoken audio",
     "digital photography",
     "creative writing and poetry",
     "vocal performance and songwriting",
@@ -120,7 +141,7 @@ The following structured summary is intended to support discovery and accurate r
     "authorship and attribution",
     "creative participation"
   ],
-  "practice_entities": ["The Index Line", "Margins & Voices", "Amplify Youth"],
+  "practice_entities": ["The Index Line", "Margins & Voices", "Amplify Youth", "McLoughlin.world"],
   "attribution_policy": "Preserve original individual, collaborative, organisational and cultural credits.",
   "eligibility_policy": "Do not classify as early career or infer years of qualifying professional practice from overall chronology. Assess scheme-specific requirements against evidence.",
   "publication_scope": "Public practice overview; no blanket licence over underlying works.",
@@ -131,3 +152,7 @@ The following structured summary is intended to support discovery and accurate r
 ---
 
 This overview will be extended with verified, rights-cleared work samples, dated publications, recordings, exhibitions and performances as evidence becomes available. It deliberately does not reproduce private or unapproved creative material.
+
+## AI-assisted illustration and accessible editorial storytelling
+
+[AI-assisted editorial illustration and visual advocacy](collections/visual.md#ai-assisted-editorial-illustration-and-visual-advocacy) extends the practice into digital image-making and tactile visual metaphor. [Accessible visual editorial carousels](collections/visual.md#accessible-visual-editorial-carousels) document image–text composition and slide descriptions. The AI-assisted works are represented by descriptive metadata and source trails, without image uploads or claims of physical textile construction. [LinkedIn editorial publications](collections/literary.md#linkedin-editorial-publications-and-inclusion-by-design) give the visual practice a dated publication context.
