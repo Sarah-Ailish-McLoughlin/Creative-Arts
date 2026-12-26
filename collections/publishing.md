@@ -74,3 +74,5 @@ This is applied creative education and interactive editorial design, not evidenc
 ## DOI-linked symbolic and accessible publishing
 
 See the [selected DOI catalogue](../creative-research/README.md#orcid-and-doi-linked-creative-publishing-evidence), including Digital Sovereignty Volume 17, Storytelling as Strategic Evidence, Grantmaking Toolkit, Structural Disappearance glossary, the paired AAC presentation/Easy Read version, Gatekeeping Easy Read and AAC visual prototypes. These are source-linked records, not reproduced assets or independently certified accessibility claims.
+
+The [remaining ORCID reconciliation](../creative-research/README.md#remaining-orcid-records--practice-context-and-edition-reconciliation) includes a paired inclusive research publication and advocacy resource. Three glossary DOI leads remain edition-reconciliation candidates, preserving existing book and collaboration credits.

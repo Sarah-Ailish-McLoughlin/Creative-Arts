@@ -80,3 +80,5 @@ Public access to bibliographic data does not grant rights to reproduce full book
 - [National Library of Australia catalogue 10155908](https://catalogue.nla.gov.au/catalog/10155908): artist-supplied catalogue lead; record access unavailable. Title, contributor relationship and edition remain unknown, so no new book or library holding attributed until checked.
 
 - [Selected DOI-linked creative publishing and research records](creative-research/README.md#orcid-and-doi-linked-creative-publishing-evidence): 13 additional catalogue records, including an AAC paired publication, symbolic storytelling, archival authorship and the Digital Sovereignty dataset. Existing books are not recounted. The ORCID profile is self-asserted metadata; direct Zenodo retrieval unavailable.
+
+- [Remaining ORCID records](creative-research/README.md#remaining-orcid-records--practice-context-and-edition-reconciliation): eight additional title-level records, plus contextual and possible-version references not counted as separate works. The Extractive Economies Glossary DOI is a possible related edition, not an additional ISBN-bearing publication.

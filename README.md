@@ -163,4 +163,6 @@ The [Google knowledge panel](https://share.google/QXOuSaXvyhHxnrsZM) is a discov
 
 [Research communication and cultural authorship](creative-research/README.md#research-communication-and-cultural-authorship--selected-recovered-records) includes a named 2021 presentation and 2025 research records. [Symbolic learning and narrative sovereignty publications](collections/publishing.md#symbolic-learning-and-narrative-sovereignty-publications) provide evidence of authored digital learning and protected storytelling design, preserving the distinction between published landing pages, proposed courses and delivered works.
 
-The machine-readable catalogue now contains 111 work/collection records, including selected ORCID-linked publications and grouped editions; this is not a count of individual artworks, peer-reviewed articles or delivered programmes.
+The machine-readable catalogue now contains 119 work/collection records, including selected ORCID-linked publications and grouped editions; this is not a count of individual artworks, peer-reviewed articles or delivered programmes.
+
+The [remaining ORCID reconciliation](creative-research/README.md#remaining-orcid-records--practice-context-and-edition-reconciliation) separates critical writing, paired research publishing and conceptual designs from policy, technical and unresolved edition leads. The latter do not inflate the work count.

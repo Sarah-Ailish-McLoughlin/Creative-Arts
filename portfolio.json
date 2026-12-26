@@ -374,7 +374,9 @@
         "publisher": "The Index Line",
         "source": "Strategic Advocacy Australia publication details",
         "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/dictionary-of-extractive-economies/",
-        "source_status": "public author, publisher, ISBN and publication date listing checked"
+        "source_status": "public author, publisher, ISBN and publication date listing checked",
+        "related_doi_lead": "10.5281/zenodo.15862385",
+        "related_doi_status": "ORCID title Extractive Economies Glossary; relationship to ISBN edition unresolved."
       }
     },
     {
@@ -2238,6 +2240,118 @@
       "doi_status": "Source-listed DOI; live deposit not independently resolved",
       "notes": "Named ORCID work; relevant to creative framing and narrative practice, full content not inspected.",
       "public_release": "bibliographic metadata and source links only; no licence expansion or full content reproduced"
+    },
+    {
+      "id": "ssa-infrastructure-ndis",
+      "title": "Strategic Self-Advocacy Infrastructure for NDIS Participants",
+      "doi": "10.5281/zenodo.17157537",
+      "collection": "creative-research",
+      "discipline": "participatory systems and communication design",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin — named self-asserted ORCID contributor; full source credit roster unverified",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "evidence": "Title and DOI visible in prior direct public ORCID inspection (26 Dec 2026); direct deposit/full content not independently retrieved",
+      "doi_status": "Source-listed DOI; live deposit unverified",
+      "notes": "Context for accessible advocacy design, not a delivered arts programme or individual visual artwork.",
+      "public_release": "Bibliographic metadata and links only; no source files reproduced"
+    },
+    {
+      "id": "inclusion-audits-grants-pird",
+      "title": "Inclusion Audits of Australian Government Grants (2025): A Structural Equity Review",
+      "doi": "10.5281/zenodo.17957549",
+      "collection": "creative-research",
+      "discipline": "paired inclusive research publishing",
+      "date": "2025-12-17",
+      "credit": "Sarah Ailish McLoughlin — named self-asserted ORCID contributor; full source credit roster unverified",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "evidence": "Title and DOI visible in prior direct public ORCID inspection (26 Dec 2026); direct deposit/full content not independently retrieved",
+      "doi_status": "Source-listed DOI; live deposit unverified",
+      "notes": "ORCID description identifies this as part of a paired inclusive research dissemination set; companion identity not established. One work record only, not an assessment of findings.",
+      "public_release": "Bibliographic metadata and links only; no source files reproduced"
+    },
+    {
+      "id": "web-advocacy-model",
+      "title": "The Web Advocacy Model: Rights-Centred, Evidence-Linked, Human-First",
+      "doi": "10.5281/zenodo.17933581",
+      "collection": "creative-research",
+      "discipline": "conceptual information design",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin — named self-asserted ORCID contributor; full source credit roster unverified",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "evidence": "Title and DOI visible in prior direct public ORCID inspection (26 Dec 2026); direct deposit/full content not independently retrieved",
+      "doi_status": "Source-listed DOI; live deposit unverified",
+      "notes": "Title-level framework evidence, not verified website deployment or participant outcomes.",
+      "public_release": "Bibliographic metadata and links only; no source files reproduced"
+    },
+    {
+      "id": "metadata-justice-semantic-sovereignty",
+      "title": "Metadata Justice and Semantic Sovereignty A Framework for AI Ethics",
+      "doi": "10.13140/RG.2.2.15631.91046",
+      "collection": "creative-research",
+      "discipline": "conceptual writing / digital authorship",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin — named self-asserted ORCID contributor; full source credit roster unverified",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "evidence": "Title and DOI visible in prior direct public ORCID inspection (26 Dec 2026); direct deposit/full content not independently retrieved",
+      "doi_status": "Source-listed DOI; live deposit unverified",
+      "notes": "ResearchGate-form DOI listed in ORCID; separate title from Brainz commentary and UNARMED. Version/full-text relationship not verified.",
+      "public_release": "Bibliographic metadata and links only; no source files reproduced"
+    },
+    {
+      "id": "locked-out-of-access-grantmaking",
+      "title": "Locked Out of Access: A Case Study in Systemic Gatekeeping in Australian Grantmaking",
+      "doi": "10.5281/zenodo.16431536",
+      "collection": "creative-research",
+      "discipline": "critical nonfiction / research communication",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin — named self-asserted ORCID contributor; full source credit roster unverified",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "evidence": "Title and DOI visible in prior direct public ORCID inspection (26 Dec 2026); direct deposit/full content not independently retrieved",
+      "doi_status": "Source-listed DOI; live deposit unverified",
+      "notes": "Title-level source evidence for participation and gatekeeping writing; not an adjudicated finding or independently verified case study.",
+      "public_release": "Bibliographic metadata and links only; no source files reproduced"
+    },
+    {
+      "id": "foundational-ethical-ai-framework",
+      "title": "A Foundational Framework for Ethical Artificial Intelligence",
+      "doi": "10.5281/zenodo.15920737",
+      "collection": "creative-research",
+      "discipline": "conceptual writing / creative technology",
+      "date": "2025-07-09",
+      "credit": "Sarah Ailish McLoughlin — named self-asserted ORCID contributor; full source credit roster unverified; The Index Line — ORCID-listed publication context",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "evidence": "Title and DOI visible in prior direct public ORCID inspection (26 Dec 2026); direct deposit/full content not independently retrieved",
+      "doi_status": "Source-listed DOI; live deposit unverified",
+      "notes": "ORCID attributes publication context to The Index Line; not independent validation, implementation or licence evidence.",
+      "public_release": "Bibliographic metadata and links only; no source files reproduced"
+    },
+    {
+      "id": "beyond-compliance-child-safety",
+      "title": "Beyond Compliance: Designing Advocacy Infrastructure for Child Safety",
+      "doi": "10.5281/zenodo.16756616",
+      "collection": "creative-research",
+      "discipline": "socially engaged conceptual design / research communication",
+      "date": "2025-08-07",
+      "credit": "Sarah Ailish McLoughlin — named self-asserted ORCID contributor; full source credit roster unverified",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "evidence": "Title and DOI visible in prior direct public ORCID inspection (26 Dec 2026); direct deposit/full content not independently retrieved",
+      "doi_status": "Source-listed DOI; live deposit unverified",
+      "notes": "Contextual framework evidence; not evidence of service delivery, safeguarding compliance or an artwork.",
+      "public_release": "Bibliographic metadata and links only; no source files reproduced"
+    },
+    {
+      "id": "disability-abuse-advocacy-resource",
+      "title": "The Impact of Disability Abuse: A Comprehensive Advocacy Resource",
+      "doi": "10.5281/zenodo.17933308",
+      "collection": "publishing",
+      "discipline": "public-facing advocacy resource / accessible publishing context",
+      "date": "2025-12-15",
+      "credit": "Sarah Ailish McLoughlin — named self-asserted ORCID contributor; full source credit roster unverified",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "evidence": "Title and DOI visible in prior direct public ORCID inspection (26 Dec 2026); direct deposit/full content not independently retrieved",
+      "doi_status": "Source-listed DOI; live deposit unverified",
+      "notes": "Title-level publishing record, not proof of accessible format or clinical efficacy.",
+      "public_release": "Bibliographic metadata and links only; no source files reproduced"
     }
   ],
   "retail_editions": [
@@ -2527,7 +2641,132 @@
     {
       "id": "ssa-glossary-edition-reconciliation",
       "url": "https://orcid.org/0009-0007-8026-9550",
-      "status": "ORCID lists Strategic Self-Advocacy TLDR Glossary (15920449), Strategic Self-Advocacy Glossary (15854921) and Extractive Economies Glossary (15862385); do not count separately until relationship to existing lexicon and dictionary entries is established."
+      "status": "ORCID lists Strategic Self-Advocacy TLDR Glossary (15920449), Strategic Self-Advocacy Glossary (15854921) and Extractive Economies Glossary (15862385); do not count separately until relationship to existing lexicon and dictionary entries is established. See ORCID remaining reconciliation for individual DOI leads."
     }
-  ]
+  ],
+  "orcid_remaining_reconciliation": {
+    "source_url": "https://orcid.org/0009-0007-8026-9550",
+    "source_date": "2026-12-26",
+    "scope": "Remaining titles/DOIs captured in previous direct public ORCID inspection; not a complete audit of 42 individual profile items or deposit contents.",
+    "new_work_ids": [
+      "ssa-infrastructure-ndis",
+      "inclusion-audits-grants-pird",
+      "web-advocacy-model",
+      "metadata-justice-semantic-sovereignty",
+      "locked-out-of-access-grantmaking",
+      "foundational-ethical-ai-framework",
+      "beyond-compliance-child-safety",
+      "disability-abuse-advocacy-resource"
+    ],
+    "context_and_edition_leads": [
+      {
+        "title": "Strategic Self-Advocacy TLDR Glossary",
+        "doi": [
+          "10.5281/zenodo.15920449"
+        ],
+        "disposition": "Possible edition or subset of existing SSA lexical works; do not count until lineage established.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Strategic Self-Advocacy Glossary",
+        "doi": [
+          "10.5281/zenodo.15854921"
+        ],
+        "disposition": "Possible related lexicon edition; preserve existing Lived Experience Glossary and ontology credits.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Extractive Economies Glossary",
+        "doi": [
+          "10.5281/zenodo.15862385"
+        ],
+        "disposition": "Potential relationship to ISBN-bearing Dictionary of Extractive Economies; edition linkage unverified.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Sector Strategy: Strengthening, Unifying, and Modernising Advocacy in Australia (2025–2030)",
+        "doi": [
+          "10.5281/zenodo.18029201"
+        ],
+        "disposition": "Policy/strategy context; not counted as originating art.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "EduLinked Accessibility Framework — Phases 3–9: Technical Specification Series (2025)",
+        "doi": [
+          "10.5281/zenodo.17844799"
+        ],
+        "disposition": "Technical specification context; not counted as originating art.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Equitable Futures: A Submission for Financial Support for Australian Homeschooling Families",
+        "doi": [
+          "10.5281/zenodo.16557001"
+        ],
+        "disposition": "Policy submission context; relationship to parliamentary submission unresolved.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Parliamentary Submission: Financial Support for Homeschooling Families",
+        "doi": [
+          "10.5281/zenodo.16556692"
+        ],
+        "disposition": "Possible related policy version; no duplicate count.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Canadian NDIS Framework: Legislation, Problems, Disability Statistics, and ECC Recommendations (2025)",
+        "doi": [
+          "10.5281/zenodo.16555973",
+          "10.5281/zenodo.16556821",
+          "10.5281/zenodo.16555974"
+        ],
+        "disposition": "Three same-title records; record-level relationship unresolved; policy context only.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Co-design in Dissociative Disorder Research",
+        "doi": [
+          "10.5281/zenodo.16557810",
+          "10.5281/zenodo.16557469"
+        ],
+        "disposition": "Two same-title records; edition/contributor relationships unresolved; research context only.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Embedding Inclusion and Integrating Therapy: Dual Policy Pathways Toward Inclusive Education Reform in Australia",
+        "doi": [
+          "10.5281/zenodo.16516962"
+        ],
+        "disposition": "Policy rather than originating art.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Creating and Sustaining Strategic Alliances: Best Practices",
+        "doi": [
+          "10.5281/zenodo.16556170"
+        ],
+        "disposition": "Professional strategy context only.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Enhancing Organizational Efficiency with the Executive Assistance Framework",
+        "doi": [
+          "10.5281/zenodo.16557804"
+        ],
+        "disposition": "Organisational framework context only.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Digital Advancement for Domestic Violence Victims",
+        "doi": [
+          "10.5281/zenodo.16553823"
+        ],
+        "disposition": "Advocacy research context; nature of creative artefact not established.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      }
+    ],
+    "note": "No independent deposit recovery from direct Zenodo web lookups or exact-title searches. Self-asserted profile records are not independent attribution or peer review."
+  }
 }

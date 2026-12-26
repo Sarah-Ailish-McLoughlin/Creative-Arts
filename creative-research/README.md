@@ -74,3 +74,36 @@ The 2021 presentation is direct evidence of research communication, including se
 | [Rethinking Autism Advocacy: Whimsy as a Radical Model for Change](https://doi.org/10.5281/zenodo.17844596) | 2025 | creative conceptual writing / advocacy design |
 
 The AAC paired dissemination entry also links the [Easy Read companion](https://doi.org/10.5281/zenodo.18072578); both formats are one contribution. Existing PIRD, V-SAP, Advocacy Milestones, SSA AAC creative arts curriculum and Harm Thermodynamics Lexicon records are corroborated rather than duplicated. The latter's DOI version relationship remains unresolved. The self-reflection Zenodo record [16674418](https://zenodo.org/records/16674418) is an artist-supplied lead against the existing book, pending edition verification. No datasets, glossary definitions, images or underlying masters have been copied.
+
+## Remaining ORCID records — practice context and edition reconciliation
+
+The previously inspected [ORCID profile](https://orcid.org/0009-0007-8026-9550) supplies these additional title-level references. They belong to the broader critical writing, creative research and accessible publishing lineage, not automatically to originating artworks or qualifying professional years. This pass could not independently resolve the live Zenodo deposits; no full content, licences, co-authorship or peer review is inferred.
+
+| Work / DOI | Source date | Practice relevance |
+| --- | --- | --- |
+| [Strategic Self-Advocacy Infrastructure for NDIS Participants](https://doi.org/10.5281/zenodo.17157537) | 2025 | participatory systems and communication design |
+| [Inclusion Audits of Australian Government Grants (2025): A Structural Equity Review](https://doi.org/10.5281/zenodo.17957549) | 2025-12-17 | paired inclusive research publishing |
+| [The Web Advocacy Model: Rights-Centred, Evidence-Linked, Human-First](https://doi.org/10.5281/zenodo.17933581) | 2025 | conceptual information design |
+| [Metadata Justice and Semantic Sovereignty A Framework for AI Ethics](https://doi.org/10.13140/RG.2.2.15631.91046) | 2025 | conceptual writing / digital authorship |
+| [Locked Out of Access: A Case Study in Systemic Gatekeeping in Australian Grantmaking](https://doi.org/10.5281/zenodo.16431536) | 2025 | critical nonfiction / research communication |
+| [A Foundational Framework for Ethical Artificial Intelligence](https://doi.org/10.5281/zenodo.15920737) | 2025-07-09 | conceptual writing / creative technology |
+| [Beyond Compliance: Designing Advocacy Infrastructure for Child Safety](https://doi.org/10.5281/zenodo.16756616) | 2025-08-07 | socially engaged conceptual design / research communication |
+| [The Impact of Disability Abuse: A Comprehensive Advocacy Resource](https://doi.org/10.5281/zenodo.17933308) | 2025-12-15 | public-facing advocacy resource / accessible publishing context |
+
+The following records are retained as context or possible editions, **not added to the work count**. Related titles or multiple DOI versions must not be counted independently without evidence of distinct contributions.
+
+| Source title | Source-listed DOI(s) | Disposition |
+| --- | --- | --- |
+| Strategic Self-Advocacy TLDR Glossary | [10.5281/zenodo.15920449](https://doi.org/10.5281/zenodo.15920449) | Possible edition or subset of existing SSA lexical works; do not count until lineage established. |
+| Strategic Self-Advocacy Glossary | [10.5281/zenodo.15854921](https://doi.org/10.5281/zenodo.15854921) | Possible related lexicon edition; preserve existing Lived Experience Glossary and ontology credits. |
+| Extractive Economies Glossary | [10.5281/zenodo.15862385](https://doi.org/10.5281/zenodo.15862385) | Potential relationship to ISBN-bearing Dictionary of Extractive Economies; edition linkage unverified. |
+| Sector Strategy: Strengthening, Unifying, and Modernising Advocacy in Australia (2025–2030) | [10.5281/zenodo.18029201](https://doi.org/10.5281/zenodo.18029201) | Policy/strategy context; not counted as originating art. |
+| EduLinked Accessibility Framework — Phases 3–9: Technical Specification Series (2025) | [10.5281/zenodo.17844799](https://doi.org/10.5281/zenodo.17844799) | Technical specification context; not counted as originating art. |
+| Equitable Futures: A Submission for Financial Support for Australian Homeschooling Families | [10.5281/zenodo.16557001](https://doi.org/10.5281/zenodo.16557001) | Policy submission context; relationship to parliamentary submission unresolved. |
+| Parliamentary Submission: Financial Support for Homeschooling Families | [10.5281/zenodo.16556692](https://doi.org/10.5281/zenodo.16556692) | Possible related policy version; no duplicate count. |
+| Canadian NDIS Framework: Legislation, Problems, Disability Statistics, and ECC Recommendations (2025) | [10.5281/zenodo.16555973](https://doi.org/10.5281/zenodo.16555973); [10.5281/zenodo.16556821](https://doi.org/10.5281/zenodo.16556821); [10.5281/zenodo.16555974](https://doi.org/10.5281/zenodo.16555974) | Three same-title records; record-level relationship unresolved; policy context only. |
+| Co-design in Dissociative Disorder Research | [10.5281/zenodo.16557810](https://doi.org/10.5281/zenodo.16557810); [10.5281/zenodo.16557469](https://doi.org/10.5281/zenodo.16557469) | Two same-title records; edition/contributor relationships unresolved; research context only. |
+| Embedding Inclusion and Integrating Therapy: Dual Policy Pathways Toward Inclusive Education Reform in Australia | [10.5281/zenodo.16516962](https://doi.org/10.5281/zenodo.16516962) | Policy rather than originating art. |
+| Creating and Sustaining Strategic Alliances: Best Practices | [10.5281/zenodo.16556170](https://doi.org/10.5281/zenodo.16556170) | Professional strategy context only. |
+| Enhancing Organizational Efficiency with the Executive Assistance Framework | [10.5281/zenodo.16557804](https://doi.org/10.5281/zenodo.16557804) | Organisational framework context only. |
+| Digital Advancement for Domestic Violence Victims | [10.5281/zenodo.16553823](https://doi.org/10.5281/zenodo.16553823) | Advocacy research context; nature of creative artefact not established. |
