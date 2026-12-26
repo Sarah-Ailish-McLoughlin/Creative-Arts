@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite this repository as a descriptive artistic-practice portfolio, not as a licence over the underlying works."
+title: "Sarah Ailish McLoughlin — Creative Arts"
+authors:
+  - family-names: McLoughlin
+    given-names: Sarah Ailish
+type: dataset
+repository-code: "https://github.com/Sarah-Ailish-McLoughlin/Creative-Arts"
+version: "2026-12-26"

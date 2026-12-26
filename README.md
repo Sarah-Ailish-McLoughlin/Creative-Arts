@@ -3,7 +3,7 @@
 **Established interdisciplinary artist, writer, vocalist, experimental publisher and creative practice researcher**  
 Brisbane, Queensland, Australia
 
-My artistic practice spans visual art, digital photography, poetry, songwriting, vocal performance, independent publishing, experimental information design and creative technology. Across these forms, I explore memory, authorship, cultural representation, narrative sovereignty and who gets to participate in the creation and circulation of knowledge.
+My artistic practice spans visual art, digital photography, textile design and dressmaking, poetry, songwriting, vocal performance, podcast recording, independent publishing, experimental information design and creative technology. Across these forms, I explore memory, authorship, cultural representation, narrative sovereignty and who gets to participate in the creation and circulation of knowledge.
 
 Accessibility is not simply an adjustment made after a work is finished. It is a creative method: a way to rethink how a work is conceived, composed, read, performed, experienced and shared. My current practice brings together accessible expression, multimodal storytelling and the design of publishing systems that support people to author and communicate their own stories.
 
@@ -12,12 +12,22 @@ Accessibility is not simply an adjustment made after a work is finished. It is a
 | Practice area | Artistic approach |
 | --- | --- |
 | Visual art and photography | Mixed media, image-making, digital photography and visual storytelling. |
+| Textile arts | Garment construction and dressmaking; historical archive evidence from 2008. |
+| Podcast and spoken audio | Recording and spoken expression; episode and contributor credits remain under review. |
 | Writing and poetry | Original writing, poetic expression, memory, voice and the ethics of representation. |
 | Music and sound | Vocal performance, songwriting, recording and collaborative music-making. |
 | Experimental publishing | Independent publications, zines, editorial practice, typography, layout and alternative reading experiences. |
 | Creative technology | Digital and multimodal forms, accessible visual languages and the infrastructure through which creative works can be authored and shared. |
 | Participatory and community arts | Collaborative storytelling, cultural production, creative facilitation and pathways for people to participate as artists and authors. |
 | Practice-based research | Investigating how design, access, authorship and knowledge representation shape creative participation. |
+
+## Explore the portfolio
+
+- [Artist statement](ARTIST-STATEMENT.md) · [Artistic CV](ARTISTIC-CV.md) · [Practice timeline](PRACTICE-TIMELINE.md)
+- [Selected works and collections](SELECTED-WORKS.md) · [Machine-readable catalogue](portfolio.json)
+- [Attribution and permissions](CREDITS.md) · [Creative research](creative-research/README.md) · [Accessible publishing](accessible-publishing/README.md) · [Community arts](community-arts/README.md)
+
+The catalogue identifies historical source evidence and candidate works without publishing unreleased masters, private archive links or third-party material.
 
 ## Artistic practice and career development
 
@@ -104,6 +114,8 @@ The following structured summary is intended to support discovery and accurate r
   "location": "Brisbane, Queensland, Australia",
   "disciplines": [
     "visual art",
+    "textile arts and dressmaking",
+    "podcasting and spoken audio",
     "digital photography",
     "creative writing and poetry",
     "vocal performance and songwriting",

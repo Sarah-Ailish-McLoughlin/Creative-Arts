@@ -1,0 +1,207 @@
+{
+  "artist": "Sarah Ailish McLoughlin",
+  "career_stage": "established",
+  "scope": "public descriptive projection; no underlying source files or private access links",
+  "as_of": "2026-12-26",
+  "source_policy": "Original archive, credited editions, MR3 evidence and existing ACC dossiers remain source-owned. Local catalogue keys are not canonical system IDs.",
+  "works": [
+    {
+      "id": "versioned-silence",
+      "title": "Versioned Silence",
+      "discipline": "poetry",
+      "date": "date unconfirmed",
+      "credit": "Sarah Ailish McLoughlin — poet",
+      "evidence": "document-credit verified",
+      "notes": "Text-only extract identifies Sarah explicitly; private fellowship review only. Original visual presentation not recovered.",
+      "collection": "literary",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "zine-copyright-manifesto",
+      "title": "The Index Line — Zine Copyright Manifesto",
+      "discipline": "experimental publishing",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin and co-authors; The Index Line imprint of EduAlliance Pty Ltd; original framework: Sylvia Anne-Marie McLoughlin",
+      "evidence": "document-credit verified",
+      "notes": "Copyright declaration verified; ISBN 978-1-923549-01-2. Full contributor roster and sample permissions unresolved.",
+      "collection": "publishing",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "lived-experience-glossary",
+      "title": "Lived Experience Glossary — Metadata Protected Edition",
+      "discipline": "experimental publishing",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin and co-authors; The Index Line imprint; original framework: Sylvia Anne-Marie McLoughlin",
+      "evidence": "document-credit verified",
+      "notes": "Copyright and framework credit verified in PDF; printed ISBN matches manifesto; verify bibliographic edition identity before cataloguing separately by ISBN.",
+      "collection": "publishing",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "the-holy-show",
+      "title": "The Holy Show",
+      "discipline": "literary writing",
+      "date": "planning file modified 2024; manuscript files 2025",
+      "credit": "individual and anthology roles unresolved",
+      "evidence": "archive metadata verified",
+      "notes": "Existing planning and manuscript files; distinguish Sarah’s credited poem from contributions by others.",
+      "collection": "literary",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "sailing-ships",
+      "title": "Sailing Ships",
+      "discipline": "writing",
+      "date": "file modified 2023",
+      "credit": "unconfirmed",
+      "evidence": "archive metadata verified",
+      "notes": "Named document; literary form, authorship and date require inspection.",
+      "collection": "literary",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "childrens-book",
+      "title": "Children’s book development",
+      "discipline": "literature and illustration",
+      "date": "archive 2021–2023",
+      "credit": "unconfirmed",
+      "evidence": "archive metadata verified",
+      "notes": "Concept document and reference imagery; do not claim illustration ownership.",
+      "collection": "literary",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "album-development",
+      "title": "Independent songwriting and recording",
+      "discipline": "music and sound",
+      "date": "2022–2023 artist-reported; archive 2023",
+      "credit": "Sarah — reported songwriter and vocalist; track credits pending",
+      "evidence": "archive metadata and dossier",
+      "notes": "Album genre folders, recording-session documentation and project files. Genre labels describe archive organisation, not verified releases.",
+      "collection": "music",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "make-some-room",
+      "title": "Make Some Room",
+      "discipline": "songwriting and production",
+      "date": "lyric revision file modified 2020; Logic project archived 2023",
+      "credit": "unconfirmed",
+      "evidence": "archive metadata verified",
+      "notes": "Named lyric revision and project file; no release or sole composition claim.",
+      "collection": "music",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "recording-session",
+      "title": "Recording-session song candidates",
+      "discipline": "songwriting",
+      "date": "date unconfirmed",
+      "credit": "unconfirmed",
+      "evidence": "dossier corroboration",
+      "notes": "Existing dossier identifies CTRL ALT DELETE, The Heart Beat Song, Nevermore Lenore, Repent and You’re Leaving. No lyrics or playback; verify each credited role.",
+      "collection": "music",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "live-performance",
+      "title": "Live performance and High Shine",
+      "discipline": "vocal performance",
+      "date": "archive files 2019–2023",
+      "credit": "Sarah — reported vocalist; venue, band and photo credits pending",
+      "evidence": "archive metadata and dossier",
+      "notes": "19 gig photographs; High Shine performance material and covers. Distinguish performance rights from composition.",
+      "collection": "music",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "team-musicare",
+      "title": "Team Musicare",
+      "discipline": "collaborative music",
+      "date": "2021–2022",
+      "credit": "Sarah — music mentor and house vocalist; other artists retain authorship",
+      "evidence": "existing dossier summarises independent reference",
+      "notes": "Supervisor corroboration recorded in existing dossier; individual work credits not verified.",
+      "collection": "music",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "abstract-expressionism",
+      "title": "Abstract expressionism collection",
+      "discipline": "visual art",
+      "date": "archive modified 2023",
+      "credit": "unconfirmed per work",
+      "evidence": "archive metadata verified",
+      "notes": "4 immediate entries; no image or authorship confirmation.",
+      "collection": "visual",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "pop-art-exhibition",
+      "title": "Pop art exhibition collection",
+      "discipline": "visual art",
+      "date": "archive modified 2023",
+      "credit": "unconfirmed per work",
+      "evidence": "archive metadata verified",
+      "notes": "34 immediate entries; exhibition title, venue, date and displayed works require verification.",
+      "collection": "visual",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "art-studio-satire",
+      "title": "Art studio and satire collections",
+      "discipline": "visual art",
+      "date": "archive modified 2023",
+      "credit": "unconfirmed per work",
+      "evidence": "archive metadata verified",
+      "notes": "14 studio and 6 satire entries. Exclude reference images and other artists’ work.",
+      "collection": "visual",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "dressmaking",
+      "title": "Dressmaking and textile design",
+      "discipline": "textile arts",
+      "date": "file modification dates 2008–2021",
+      "credit": "unconfirmed per garment and photograph",
+      "evidence": "archive metadata verified",
+      "notes": "32 folder entries including children's garments; apparent duplicates; select non-identifying photographs and verify maker/photographer.",
+      "collection": "textile",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "podcast",
+      "title": "Podcast recording archive",
+      "discipline": "spoken word/audio",
+      "date": "archive files modified 2023",
+      "credit": "speaker, producer and editor credits pending",
+      "evidence": "archive metadata verified",
+      "notes": "23 WAV entries over two levels; apparent duplicate files; episode/release status unverified.",
+      "collection": "sound",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "index-line-geometry",
+      "title": "Index Line illustrated publishing geometry",
+      "discipline": "creative technology",
+      "date": "2026",
+      "credit": "The Index Line/EduLinked practice-method lineage; illustrator and author credits per master",
+      "evidence": "existing MR3 evidence binding",
+      "notes": "Private staff-finalisation reference families and prototype format-conversion proofs; not separate artworks, final approval or accessibility certification.",
+      "collection": "publishing",
+      "public_release": "metadata only; artwork/sample release not established"
+    },
+    {
+      "id": "amplify-youth",
+      "title": "Amplify Youth and Margins & Voices",
+      "discipline": "participatory arts",
+      "date": "2026 onwards",
+      "credit": "Sarah — creative direction/cultural production as documented; participants own creative works",
+      "evidence": "existing practice record",
+      "notes": "Organisational context only; no completed participant work, impact or right to publish inferred.",
+      "collection": "community",
+      "public_release": "metadata only; artwork/sample release not established"
+    }
+  ]
+}
