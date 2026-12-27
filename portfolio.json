@@ -49,11 +49,12 @@
       "title": "The Holy Show",
       "discipline": "literary writing",
       "date": "planning file modified 2024; manuscript files 2025",
-      "credit": "individual and anthology roles unresolved",
-      "evidence": "archive metadata verified",
-      "notes": "Existing planning and manuscript files; distinguish Sarah’s credited poem from contributions by others.",
+      "credit": "Sarah Ailish McLoughlin — named author of Holy Show in 2025 EduPsyched workbook bio; anthology and contribution credits remain unresolved",
+      "evidence": "archive metadata plus public 2025 source-owned author biography",
+      "notes": "Planning and manuscript files; the Genius Zone Audit author biography attributes Holy Show to Sarah and describes a personal narrative about resilience, identity and intergenerational change. Manuscript identity, publication date, ISBN, edition status and separate anthology contributors remain unresolved.",
       "collection": "literary",
-      "public_release": "metadata only; artwork/sample release not established"
+      "public_release": "metadata only; artwork/sample release not established",
+      "source_url": "https://www.psyched.education/media/website_pages/business-classroom/5.-Genius-Zone-Audit.pdf#page=3"
     },
     {
       "id": "sailing-ships",
@@ -127,10 +128,11 @@
       "discipline": "collaborative music",
       "date": "2021–2022",
       "credit": "Sarah — music mentor and house vocalist; other artists retain authorship",
-      "evidence": "existing dossier summarises independent reference",
-      "notes": "Supervisor corroboration recorded in existing dossier; individual work credits not verified.",
+      "evidence": "existing dossier summarises independent reference; organisation's public LinkedIn employee listing names Sarah",
+      "notes": "Supervisor corroboration recorded in existing dossier; public organisation listing corroborates affiliation, not dates or specific role. Individual work credits not verified.",
       "collection": "music",
-      "public_release": "metadata only; artwork/sample release not established"
+      "public_release": "metadata only; artwork/sample release not established",
+      "source_url": "https://au.linkedin.com/company/teammusicare"
     },
     {
       "id": "abstract-expressionism",
@@ -372,7 +374,9 @@
         "publisher": "The Index Line",
         "source": "Strategic Advocacy Australia publication details",
         "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/dictionary-of-extractive-economies/",
-        "source_status": "public author, publisher, ISBN and publication date listing checked"
+        "source_status": "public author, publisher, ISBN and publication date listing checked",
+        "related_doi_lead": "10.5281/zenodo.15862385",
+        "related_doi_status": "ORCID title Extractive Economies Glossary; relationship to ISBN edition unresolved."
       }
     },
     {
@@ -421,7 +425,7 @@
       "discipline": "literary nonfiction / independent publishing",
       "date": "publication date unconfirmed",
       "credit": "Sarah Ailish McLoughlin — author; The Index Line — imprint/publisher as catalogued",
-      "evidence": "public author, publisher and ISBN listings checked; date and DOI version unresolved (ResearchGate lists December 2025 / DOI 17796065; provider page DOI 17796066)",
+      "evidence": "public author, publisher and ISBN listings checked; date and DOI version unresolved (ResearchGate lists December 2025 / DOI 17796065; provider page DOI 17796066); title and corresponding DOI also visible on public ORCID profile (self-asserted metadata)",
       "notes": "An organised vocabulary of the structural and relational dynamics of harm.",
       "collection": "publishing",
       "public_release": "bibliographic record and source links only; full text not republished",
@@ -433,8 +437,10 @@
         "source": "Strategic Advocacy Australia publication details and ResearchGate book listing",
         "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/harm-thermodynamics-lexicon/",
         "source_status": "public author, publisher and ISBN listings checked; date and DOI version unresolved (ResearchGate lists December 2025 / DOI 17796065; provider page DOI 17796066)",
-        "additional_source": "https://www.researchgate.net/publication/398268818_The_Harm_Thermodynamics_Lexicon_An_Integrated_Dictionary_for_Advocacy_and_Systems_Strategy"
-      }
+        "additional_source": "https://www.researchgate.net/publication/398268818_The_Harm_Thermodynamics_Lexicon_An_Integrated_Dictionary_for_Advocacy_and_Systems_Strategy",
+        "doi_status": "ORCID corroborates provider DOI 10.5281/zenodo.17796066; ResearchGate cites 17796065; concept/version relationship and date unresolved."
+      },
+      "orcid_url": "https://orcid.org/0009-0007-8026-9550"
     },
     {
       "id": "article-accessibility-passport",
@@ -767,7 +773,9 @@
       "bibliography": {
         "asin": "B0FGWPWMHP",
         "source_url": "https://www.amazon.com.au/dp/B0FGWPWMHP",
-        "source_status": "author catalogue association; complete credit roster unverified"
+        "source_status": "author catalogue association; complete credit roster unverified",
+        "related_doi_lead": "10.5281/zenodo.16674418",
+        "related_doi_status": "Artist-supplied Zenodo record lead; title and edition association not independently verified. Not counted as separate work."
       }
     },
     {
@@ -1471,7 +1479,12 @@
       "source_stewardship": "https://www.mcloughlin.world/about/",
       "source_publications": "https://www.mcloughlin.world/publications/",
       "source_glossaries": "https://www.mcloughlin.world/glossaries/",
-      "public_release": "public references only"
+      "public_release": "public references only",
+      "related_publication_ids": [
+        "grantmaking-reflection-hub",
+        "complaints-escalation-course",
+        "narrative-sovereignty-toolkit"
+      ]
     },
     {
       "id": "paired-inclusive-research-dissemination",
@@ -1480,7 +1493,7 @@
       "date": "source publication date unverified",
       "collection": "creative-research",
       "credit": "Sarah Ailish McLoughlin — author; The Index Line — publisher, both source pages",
-      "evidence": "paired public full scholarly concept note and Easy Read companion checked",
+      "evidence": "paired public full scholarly concept note and Easy Read companion checked; title and corresponding DOI also visible on public ORCID profile (self-asserted metadata)",
       "notes": "Two co-equal forms of one intellectual contribution; separate DOI references, not two unrelated works. DOI links as listed by source; no independent deposit resolution, peer review or accessibility certification. Missing icon placeholders observed on Easy Read page.",
       "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/paired-inclusive-research-dissemination-pird/",
       "public_release": "bibliographic records and links only",
@@ -1495,7 +1508,8 @@
           "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/paired-inclusive-research-dissemination-pird-easy-read/",
           "doi": "10.5281/zenodo.17946435"
         }
-      ]
+      ],
+      "orcid_url": "https://orcid.org/0009-0007-8026-9550"
     },
     {
       "id": "visual-symbolic-advocacy-protocol",
@@ -1504,7 +1518,7 @@
       "date": "2025",
       "collection": "publishing",
       "credit": "Sarah Ailish McLoughlin — creator and project leader; The Index Line — publisher; preserve other item contributors",
-      "evidence": "public provider's publication details checked",
+      "evidence": "public provider's publication details checked; title and corresponding DOI also visible on public ORCID profile (self-asserted metadata)",
       "notes": "Public description lists visual flashcards, rights explainer, game-based symbol glossary, AAC scaffolds and design philosophy; source describes community participation, but full credits, content, efficacy and individual design assets were not audited.",
       "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/v-sap-a-visual-symbolic-advocacy-protocol-for-aac-friendly-advocacy/",
       "public_release": "bibliographic and design collection metadata only",
@@ -1514,7 +1528,8 @@
         "doi": "10.5281/zenodo.16759252",
         "doi_status": "provider-listed reference, resolver not checked",
         "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/v-sap-a-visual-symbolic-advocacy-protocol-for-aac-friendly-advocacy/"
-      }
+      },
+      "orcid_url": "https://orcid.org/0009-0007-8026-9550"
     },
     {
       "id": "advocacy-milestones-presentation",
@@ -1523,7 +1538,7 @@
       "date": "2025",
       "collection": "publishing",
       "credit": "Sarah Ailish McLoughlin — creator and project leader; The Index Line — publisher",
-      "evidence": "public provider presentation/dataset record checked",
+      "evidence": "public provider presentation/dataset record checked; title and corresponding DOI also visible on public ORCID profile (self-asserted metadata)",
       "notes": "Structured map of advocacy development; public description not independent validation of the framework or a completed artistic exhibition.",
       "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/identifying-your-path-in-advocacy/",
       "public_release": "bibliographic record and source link only",
@@ -1533,7 +1548,8 @@
         "doi": "10.5281/zenodo.17138441",
         "doi_status": "provider-listed reference, resolver not checked",
         "source_url": "https://www.strategicadvocacy.com.au/academic-foundation/identifying-your-path-in-advocacy/"
-      }
+      },
+      "orcid_url": "https://orcid.org/0009-0007-8026-9550"
     },
     {
       "id": "ssa-ontology-v010",
@@ -1755,12 +1771,19 @@
       "date": "2025",
       "collection": "creative-research",
       "credit": "Sarah Ailish McLoughlin — author; The Index Line — publisher, from captured Zenodo record",
-      "evidence": "archived Zenodo listing captured 30 November 2026; version v1, DOI and named creator checked in captured public record; live resolver unavailable",
+      "evidence": "archived Zenodo listing (v1, DOI, author) plus public 2025 whitepaper explicitly naming Sarah as developer and copyright holder; live Zenodo resolver unavailable; title and corresponding DOI also visible on public ORCID profile (self-asserted metadata)",
       "source_url": "https://zenodo.org/records/17907462",
       "doi": "10.5281/zenodo.17907462",
       "concept_doi": "10.5281/zenodo.17907461",
-      "notes": "Resource classified as Model in source metadata; thesis precursor and curriculum proposal, not an awarded qualification, peer-reviewed article, completed delivery or standalone artwork. Source records CC BY 4.0 for this publication only.",
-      "public_release": "bibliographic record and public source link only"
+      "notes": "Resource classified as Model in archived listing; whitepaper describes eight adaptable multimodal creative-learning modules. Not an awarded qualification, peer-reviewed article, completed delivery or standalone artwork. Archived Zenodo lists CC BY 4.0 for that record; public whitepaper separately states all rights reserved. No assumption of licence equivalence or broader reuse.",
+      "public_release": "bibliographic record and public source link only",
+      "related_publication": {
+        "title": "White Paper on Strategic Self-Advocacy (SSA) Non-Verbal & AAC-Friendly Creative Arts Curriculum",
+        "url": "https://www.advocacyai.org/media/website_pages/advocacy-ai-pdf-downloads/White-Paper-on-Strategic-Self-Advocacy-%28SSA%29-Non-Verbal-and-AAC-Friendly-Creative-Arts-Curriculum.pdf",
+        "copyright": "© 2025 Sarah Ailish McLoughlin; All Rights Reserved",
+        "relationship": "overview of same curriculum; not counted as a separate creative work"
+      },
+      "orcid_url": "https://orcid.org/0009-0007-8026-9550"
     },
     {
       "id": "ai-assisted-editorial-illustration",
@@ -1842,8 +1865,8 @@
       "discipline": "digital editorial publishing",
       "date": "2025–2026",
       "credit": "Sarah Ailish McLoughlin — named publishing account; EduPsyched | Inclusion by Design — displayed publication credit",
-      "evidence": "public profile article index checked; direct article URLs not recovered",
-      "notes": "Three related profile-listed titles, not counted in separately verified individual bylined article total; image association unverified.",
+      "evidence": "public profile article index and two direct article pages checked; Metrics of Belonging direct URL unresolved",
+      "notes": "Two direct article pages preserve organisational editorial attribution; third profile listing not individually resolved. Grouped series remains outside sole-author article total; image associations unverified.",
       "collection": "literary",
       "public_release": "bibliographic metadata and profile link only",
       "source_url": "https://au.linkedin.com/in/sarahailishmcloughlin",
@@ -1854,11 +1877,15 @@
         },
         {
           "title": "When AI Meets Empathy: Rethinking the Future of Learning",
-          "date": "2025-12-27"
+          "date": "2025-12-27",
+          "source_url": "https://www.linkedin.com/pulse/when-ai-meets-empathy-rethinking-future-learning-mcloughlin-4eucc",
+          "status": "direct public article page verified; EduPsyched | Inclusion by Design credit"
         },
         {
           "title": "Diversity in EdTech: Designing Learning That Sees Everyone",
-          "date": "2025-11-24"
+          "date": "2025-11-24",
+          "source_url": "https://www.linkedin.com/pulse/diversity-edtech-designing-learning-sees-everyone-mcloughlin-nwrvc",
+          "status": "direct public article page verified; EduPsyched | Inclusion by Design credit"
         }
       ]
     },
@@ -1876,6 +1903,455 @@
         "https://www.linkedin.com/posts/sarahailishmcloughlin_signals-in-the-system-whats-happening-in-activity-7373203918094450688-XAz5",
         "https://www.linkedin.com/posts/sarahailishmcloughlin_inclusion-organizationalchange-psychologicalsafety-activity-7398888163722600448-FeRF"
       ]
+    },
+    {
+      "id": "article-early-intervention-reform",
+      "title": "Why Early Intervention Is Failing — and What Real Reform Looks Like",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2025-07-02",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline and publication date checked",
+      "notes": "First-person advocacy nonfiction; integrates personal experience and systems critique.",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-07-02",
+        "source_url": "https://medium.com/%40sarah_ailish_mcloughlin/why-early-intervention-is-failing-and-what-real-reform-looks-like-3f0503a71af1",
+        "source_status": "public article page verified"
+      }
+    },
+    {
+      "id": "linkedin-irony-of-logic",
+      "title": "The Irony of Logic: The Social Physics of Predictability",
+      "discipline": "literary nonfiction / digital publication",
+      "date": "2025-11-09",
+      "credit": "Sarah Ailish McLoughlin — author",
+      "collection": "literary",
+      "evidence": "public author byline and publication date checked",
+      "notes": "Conceptual essay employing metaphor to interpret workplace status, logic and automation; linked to The Index Line newsletter on public article page.",
+      "public_release": "bibliographic metadata and source link only",
+      "bibliography": {
+        "author": "Sarah Ailish McLoughlin",
+        "publication_date": "2025-11-09",
+        "source_url": "https://www.linkedin.com/pulse/irony-logic-social-physics-predictability-sarah-ailish-mcloughlin-goduc",
+        "source_status": "public article page verified"
+      }
+    },
+    {
+      "id": "edupsyched-genius-zone-audit",
+      "title": "Genius Zone Audit Workbook",
+      "discipline": "applied editorial design / workbook publishing",
+      "date": "2025 (copyright footer)",
+      "credit": "EduPsyched — source publisher and rights holder per footer; Sarah Ailish McLoughlin — named author biography context; layout and illustration credits unresolved",
+      "collection": "publishing",
+      "evidence": "public source PDF inspected, cover, author biography and rights footer checked",
+      "notes": "Two cover treatments, recurring brand colour and typography, interactive response areas and skills matrix. Also corroborates author attribution for Holy Show; not proof of its release. No accessibility certification or exclusive designer claim.",
+      "public_release": "metadata and original source link only; all rights reserved, no redistribution",
+      "source_url": "https://www.psyched.education/media/website_pages/business-classroom/5.-Genius-Zone-Audit.pdf"
+    },
+    {
+      "id": "edupsyched-resources-revenue-roadmap",
+      "title": "Resources to Revenue Roadmap — Starter Guide",
+      "discipline": "applied editorial design / illustrated educational publishing",
+      "date": "publication date unresolved",
+      "credit": "Sarah Ailish McLoughlin — named author biography and signed welcome; EduPsyched — source publication context; image/design credits unresolved",
+      "collection": "publishing",
+      "evidence": "public source PDF inspected; signed welcome and visual structure checked",
+      "notes": "Staged illustrated editorial structure, recurring section design and writing prompts. Artist biography includes poetry and performance claims; specific award details still unverified. No exclusive layout or photo authorship claim.",
+      "public_release": "metadata and original source link only; no redistribution",
+      "source_url": "https://www.psyched.education/media/website_pages/business-classroom/EduPsyched-Guides-Resources-to-revenue-roadmap-starter-guide.-book-courses-resources-tools.pdf"
+    },
+    {
+      "public_release": "bibliographic metadata and original source link only",
+      "id": "researchgate-asylum-detention-presentation",
+      "title": "Psychosocial Impact of detaining asylum seekers in Australia",
+      "discipline": "research communication / public-facing presentation design",
+      "date": "June 2021 (ResearchGate metadata)",
+      "credit": "Sarah Ailish McLoughlin — named author and uploader; ResearchGate repeats same name; no inference of a second distinct author",
+      "collection": "creative-research",
+      "evidence": "public ResearchGate record inspected in browser; matching source-owned archived PDF located and text inspected",
+      "source_url": "https://www.researchgate.net/publication/392334962_Psychosocial_Impact_of_detaining_asylum_seekers_in_Australia",
+      "doi": "10.13140/RG.2.2.36190.96327",
+      "notes": "Presentation synthesises research about detention, public intervention and helping behaviour; archived slide text shows structured multilevel framing, place attachment and community interventions. Date is provider metadata, not independently verified presentation event date. No peer review, publication venue, new empirical study or sole illustration credit inferred."
+    },
+    {
+      "public_release": "bibliographic metadata and original source link only",
+      "id": "researchgate-coded-authorship",
+      "title": "Coded Authorship: An Irish Framework for Semantic Sovereignty",
+      "discipline": "conceptual research / cultural authorship and creative publishing",
+      "date": "July 2025 (ResearchGate metadata)",
+      "credit": "Sarah Ailish McLoughlin — named author; repeated identical name on listing, no second distinct author inferred",
+      "collection": "creative-research",
+      "evidence": "public preprint listing and named author checked; full text not available",
+      "source_url": "https://www.researchgate.net/publication/393449535_Coded_Authorship_An_Irish_Framework_for_Semantic_Sovereignty",
+      "notes": "Related cultural and conceptual writing evidence; title and metadata only. No claims about argument, peer review or empirical validation."
+    },
+    {
+      "public_release": "bibliographic metadata and original source link only",
+      "id": "researchgate-ai-executive-scaffolding",
+      "title": "AI as Executive Function Scaffolding: A Neurodivergent-Led Case Study in Digital Advocacy Transformation",
+      "discipline": "practice-related research / creative technology",
+      "date": "February 2025 (provider listing; chronology unresolved)",
+      "credit": "Sarah Ailish McLoughlin — named author; repeated same displayed name not separate contributor",
+      "collection": "creative-research",
+      "evidence": "public ResearchGate research listing and abstract checked; DOI displayed",
+      "source_url": "https://www.researchgate.net/publication/393006417_AI_as_Executive_Function_Scaffolding_A_Neurodivergent-Led_Case_Study_in_Digital_Advocacy_Transformation",
+      "doi": "10.13140/RG.2.2.26047.21923",
+      "notes": "Exploratory case-study abstract links AI and neurodivergent advocacy workflows. Abstract reports a 2006–2026 data period despite February 2025 metadata; version, data chronology and methods need reconciliation. No peer-review or causal effectiveness claim."
+    },
+    {
+      "public_release": "bibliographic metadata and original source link only",
+      "id": "grantmaking-reflection-hub",
+      "title": "Grantmaking for Systems Change — Grantmaking Reflection Hub",
+      "discipline": "symbolic learning design / digital publishing",
+      "date": "2025 source copyright; exact publication date unresolved",
+      "credit": "Sarah Ailish McLoughlin — named creator; Strategic Self-Advocacy ecosystem — source publication context",
+      "collection": "publishing",
+      "evidence": "public creator attribution, roadmap and availability status checked",
+      "source_url": "https://www.mcloughlin.world/equitablefutures/grantmaking-reflection-hub/",
+      "notes": "Named creator; four-part public roadmap and design for symbolic, self-paced participation. Source lists course access; no class entry, course contents, delivery, credentials or actual outcomes verified.",
+      "availability": "Public landing page describes freely available course.",
+      "rights": "Source describes McLoughlin Charter / Strategic Self-Advocacy licence; no republication, extraction or blanket reuse permission inferred."
+    },
+    {
+      "public_release": "bibliographic metadata and original source link only",
+      "id": "complaints-escalation-course",
+      "title": "Complaints Escalation Course",
+      "discipline": "symbolic learning design / digital publishing",
+      "date": "2025 source copyright; exact publication date unresolved",
+      "credit": "Sarah Ailish McLoughlin — named creator; Strategic Self-Advocacy ecosystem — source publication context",
+      "collection": "publishing",
+      "evidence": "public creator attribution, roadmap and availability status checked",
+      "source_url": "https://www.mcloughlin.world/equitablefutures/complaints-escalation-course/",
+      "notes": "Named creator; four-part public roadmap with reflective templates, visual pathway mapping and protected participation. Source forbids extraction or AI replication; no materials copied or classroom accessed.",
+      "availability": "Public landing page describes freely available course.",
+      "rights": "Source describes McLoughlin Charter / Strategic Self-Advocacy licence; no republication, extraction or blanket reuse permission inferred."
+    },
+    {
+      "public_release": "bibliographic metadata and original source link only",
+      "id": "narrative-sovereignty-toolkit",
+      "title": "Narrative Sovereignty Toolkit",
+      "discipline": "symbolic learning design / digital publishing",
+      "date": "2025 source copyright; exact publication date unresolved",
+      "credit": "Sarah Ailish McLoughlin — named creator; Strategic Self-Advocacy ecosystem — source publication context",
+      "collection": "publishing",
+      "evidence": "public creator attribution, roadmap and availability status checked",
+      "source_url": "https://www.mcloughlin.world/equitablefutures/narrative-sovereignty-toolkit/",
+      "notes": "Named creator; five-part public roadmap for narrative control, attribution and storytelling. Source says in development / waitlist; no delivery or complete toolkit inferred.",
+      "availability": "Public concept and waitlist; development status as displayed.",
+      "rights": "Source describes McLoughlin Charter / Strategic Self-Advocacy licence; no republication, extraction or blanket reuse permission inferred.",
+      "related_lead": {
+        "title": "Policy Toolkit",
+        "url": "https://www.mcloughlin.world/equitablefutures/policy-toolkit/",
+        "status": "Public related page; base templates and examples marked coming soon; individual creator credit not shown; not counted as additional confirmed work."
+      }
+    },
+    {
+      "id": "digital-sovereignty-lexicon-v17",
+      "title": "Strategic Self-Advocacy™ Lexicon: Volume 17 – Glossary of Digital Sovereignty",
+      "discipline": "experimental lexical publishing / dataset design",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin — author; The Index Line — publisher",
+      "collection": "publishing",
+      "evidence": "Creator-owned publication page citation inspected; direct Zenodo retrieval unavailable",
+      "source_url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/glossary-of-digital-sovereignty/",
+      "doi": "10.5281/zenodo.16727168",
+      "doi_status": "Source-listed DOI; live deposit not independently resolved",
+      "notes": "Creator-owned citation names Sarah and The Index Line; explicitly distinguished as Volume 17 within the SSA ontology; no individual glossary terms counted.",
+      "public_release": "bibliographic metadata and source links only; no licence expansion or full content reproduced"
+    },
+    {
+      "id": "archive-based-authorship-framework",
+      "title": "Archive-Based Authorship Framework",
+      "discipline": "archival authorship / conceptual publishing",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin — self-asserted contributor on public ORCID record; full deposit credit roster unverified",
+      "collection": "creative-research",
+      "evidence": "Public ORCID title/DOI visible; self-asserted profile metadata, direct deposit and full content not inspected",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "doi": "10.5281/zenodo.17906918",
+      "doi_status": "Source-listed DOI; live deposit not independently resolved",
+      "notes": "Named ORCID work; relevant to archival authorship practice, not proof of peer review.",
+      "public_release": "bibliographic metadata and source links only; no licence expansion or full content reproduced"
+    },
+    {
+      "id": "digital-boundaries-framework",
+      "title": "A Framework for Protecting Personal, Cognitive, and Relational Boundaries in Digital Environments",
+      "discipline": "conceptual design / authorship and digital boundaries",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin — self-asserted contributor on public ORCID record; full deposit credit roster unverified",
+      "collection": "creative-research",
+      "evidence": "Public ORCID title/DOI visible; self-asserted profile metadata, direct deposit and full content not inspected",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "doi": "10.5281/zenodo.17906973",
+      "doi_status": "Source-listed DOI; live deposit not independently resolved",
+      "notes": "Named ORCID work; title-level evidence only.",
+      "public_release": "bibliographic metadata and source links only; no licence expansion or full content reproduced"
+    },
+    {
+      "id": "employment-coercive-control-model",
+      "title": "Employment Coercive Control Model: A Framework for Recognising and Exiting Exploitative Work Dynamics",
+      "discipline": "visual framework design / practice-based research",
+      "date": "July 2025 (ResearchGate listing)",
+      "credit": "Sarah Ailish McLoughlin — named author on ORCID and ResearchGate",
+      "collection": "creative-research",
+      "evidence": "Public ORCID title and DOI plus ResearchGate method listing inspected; direct Zenodo retrieval unavailable",
+      "source_url": "https://www.researchgate.net/publication/393518242_Employment_Coercive_Control_Model_A_Framework_for_Recognising_and_Exiting_Exploitative_Work_Dynamics",
+      "doi": "10.5281/zenodo.17905457",
+      "doi_status": "Source-listed DOI; live deposit not independently resolved",
+      "notes": "ResearchGate describes this as a method with visual/glossary-based design for Microenterprise Academy. No full text, validation, delivery or second distinct contributor established.",
+      "public_release": "bibliographic metadata and source links only; no licence expansion or full content reproduced"
+    },
+    {
+      "id": "storytelling-strategic-evidence",
+      "title": "Storytelling as Strategic Evidence: A Symbolic Toolkit for Inclusive Advocacy",
+      "discipline": "symbolic storytelling / inclusive editorial design",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin — self-asserted contributor on public ORCID record; full deposit credit roster unverified",
+      "collection": "publishing",
+      "evidence": "Public ORCID title/DOI visible; self-asserted profile metadata, direct deposit and full content not inspected",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "doi": "10.5281/zenodo.16738819",
+      "doi_status": "Source-listed DOI; live deposit not independently resolved",
+      "notes": "Title and DOI support the storytelling and symbolic-toolkit strand; individual assets not inspected.",
+      "public_release": "bibliographic metadata and source links only; no licence expansion or full content reproduced"
+    },
+    {
+      "id": "symbolic-civic-infrastructure",
+      "title": "Symbolic Civic Infrastructure: Theoretical Foundations of the Equitable Futures Framework",
+      "discipline": "conceptual design / practice-based research",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin — self-asserted contributor on public ORCID record; full deposit credit roster unverified",
+      "collection": "creative-research",
+      "evidence": "Public ORCID title/DOI visible; self-asserted profile metadata, direct deposit and full content not inspected",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "doi": "10.5281/zenodo.16742093",
+      "doi_status": "Source-listed DOI; live deposit not independently resolved",
+      "notes": "ORCID title and DOI; conceptual foundation associated with Equitable Futures, distinct from the course landing-page records.",
+      "public_release": "bibliographic metadata and source links only; no licence expansion or full content reproduced"
+    },
+    {
+      "id": "ssa-grantmaking-toolkit",
+      "title": "Strategic Self-Advocacy™ Grantmaking Toolkit: Infrastructure for Structural Inclusion",
+      "discipline": "accessible toolkit publishing / structural inclusion",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin — self-asserted contributor on public ORCID record; full deposit credit roster unverified",
+      "collection": "publishing",
+      "evidence": "Public ORCID title/DOI visible; self-asserted profile metadata, direct deposit and full content not inspected",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "doi": "10.5281/zenodo.16731596",
+      "doi_status": "Source-listed DOI; live deposit not independently resolved",
+      "notes": "Distinct DOI-bearing toolkit; relationship to Grantmaking Reflection Hub course remains unverified; not counted as a separate delivered course.",
+      "public_release": "bibliographic metadata and source links only; no licence expansion or full content reproduced"
+    },
+    {
+      "id": "ssa-structural-disappearance-lexicon",
+      "title": "Strategic Self-Advocacy™ Lexicon Glossary Of Structural Disappearance",
+      "discipline": "experimental lexical publishing",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin — self-asserted contributor on public ORCID record; full deposit credit roster unverified",
+      "collection": "publishing",
+      "evidence": "Public ORCID title/DOI visible; self-asserted profile metadata, direct deposit and full content not inspected",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "doi": "10.5281/zenodo.16783332",
+      "doi_status": "Source-listed DOI; live deposit not independently resolved",
+      "notes": "Separately titled ORCID deposit; underlying terms and edition relationship not inspected.",
+      "public_release": "bibliographic metadata and source links only; no licence expansion or full content reproduced"
+    },
+    {
+      "id": "ssa-protocol-layer-human-rights",
+      "title": "Strategic Self-Advocacy™: Protocol-Layer Infrastructure for Human Rights Legibility",
+      "discipline": "semantic design / rights-centred creative research",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin — self-asserted contributor on public ORCID record; full deposit credit roster unverified",
+      "collection": "creative-research",
+      "evidence": "Public ORCID title/DOI visible; self-asserted profile metadata, direct deposit and full content not inspected",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "doi": "10.5281/zenodo.16777874",
+      "doi_status": "Source-listed DOI; live deposit not independently resolved",
+      "notes": "Title-level evidence of symbolic and semantic infrastructure research.",
+      "public_release": "bibliographic metadata and source links only; no licence expansion or full content reproduced"
+    },
+    {
+      "id": "empowering-voices-aac-paired",
+      "title": "Empowering Voices through Communication — AAC paired dissemination",
+      "discipline": "paired accessible publishing / presentation design",
+      "date": "2025-12-28",
+      "credit": "Sarah Ailish McLoughlin — self-asserted contributor on public ORCID record; full deposit credit roster unverified",
+      "collection": "publishing",
+      "evidence": "Public ORCID title/DOI visible; self-asserted profile metadata, direct deposit and full content not inspected",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "doi": "10.5281/zenodo.18072567",
+      "doi_status": "Source-listed DOI; live deposit not independently resolved",
+      "notes": "ORCID presentation description explicitly identifies paired Easy Read version; two DOI references grouped as one contribution.",
+      "public_release": "bibliographic metadata and source links only; no licence expansion or full content reproduced",
+      "editions": [
+        {
+          "format": "presentation",
+          "title": "Empowering Voices through Communication: Leading the Way in AAC",
+          "doi": "10.5281/zenodo.18072567"
+        },
+        {
+          "format": "Easy Read companion",
+          "title": "Easy Read: Empowering Voices through Communication (AAC)",
+          "doi": "10.5281/zenodo.18072578"
+        }
+      ]
+    },
+    {
+      "id": "gatekeeping-easy-read",
+      "title": "Gatekeeping Explained: An Easy Read Guide to Access, Power, and Fairness",
+      "discipline": "Easy Read / accessible editorial design",
+      "date": "2025-12-16",
+      "credit": "Sarah Ailish McLoughlin — self-asserted contributor on public ORCID record; full deposit credit roster unverified",
+      "collection": "publishing",
+      "evidence": "Public ORCID title/DOI visible; self-asserted profile metadata, direct deposit and full content not inspected",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "doi": "10.5281/zenodo.17945711",
+      "doi_status": "Source-listed DOI; live deposit not independently resolved",
+      "notes": "ORCID title identifies Easy Read guide; actual accessibility conformance not assessed.",
+      "public_release": "bibliographic metadata and source links only; no licence expansion or full content reproduced"
+    },
+    {
+      "id": "aac-communication-visual-prototypes",
+      "title": "AAC Communication Visual Prototypes Pack",
+      "discipline": "visual communication / prototype design",
+      "date": "2025-12-07",
+      "credit": "Sarah Ailish McLoughlin — self-asserted contributor on public ORCID record; full deposit credit roster unverified",
+      "collection": "publishing",
+      "evidence": "Public ORCID title/DOI visible; self-asserted profile metadata, direct deposit and full content not inspected",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "doi": "10.5281/zenodo.17844855",
+      "doi_status": "Source-listed DOI; live deposit not independently resolved",
+      "notes": "ORCID title identifies prototype pack; no individual images or asset authorship inferred.",
+      "public_release": "bibliographic metadata and source links only; no licence expansion or full content reproduced"
+    },
+    {
+      "id": "whimsy-autism-advocacy",
+      "title": "Rethinking Autism Advocacy: Whimsy as a Radical Model for Change",
+      "discipline": "creative conceptual writing / advocacy design",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin — self-asserted contributor on public ORCID record; full deposit credit roster unverified",
+      "collection": "creative-research",
+      "evidence": "Public ORCID title/DOI visible; self-asserted profile metadata, direct deposit and full content not inspected",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "doi": "10.5281/zenodo.17844596",
+      "doi_status": "Source-listed DOI; live deposit not independently resolved",
+      "notes": "Named ORCID work; relevant to creative framing and narrative practice, full content not inspected.",
+      "public_release": "bibliographic metadata and source links only; no licence expansion or full content reproduced"
+    },
+    {
+      "id": "ssa-infrastructure-ndis",
+      "title": "Strategic Self-Advocacy Infrastructure for NDIS Participants",
+      "doi": "10.5281/zenodo.17157537",
+      "collection": "creative-research",
+      "discipline": "participatory systems and communication design",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin — named self-asserted ORCID contributor; full source credit roster unverified",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "evidence": "Title and DOI visible in prior direct public ORCID inspection (26 Dec 2026); direct deposit/full content not independently retrieved",
+      "doi_status": "Source-listed DOI; live deposit unverified",
+      "notes": "Context for accessible advocacy design, not a delivered arts programme or individual visual artwork.",
+      "public_release": "Bibliographic metadata and links only; no source files reproduced"
+    },
+    {
+      "id": "inclusion-audits-grants-pird",
+      "title": "Inclusion Audits of Australian Government Grants (2025): A Structural Equity Review",
+      "doi": "10.5281/zenodo.17957549",
+      "collection": "creative-research",
+      "discipline": "paired inclusive research publishing",
+      "date": "2025-12-17",
+      "credit": "Sarah Ailish McLoughlin — named self-asserted ORCID contributor; full source credit roster unverified",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "evidence": "Title and DOI visible in prior direct public ORCID inspection (26 Dec 2026); direct deposit/full content not independently retrieved",
+      "doi_status": "Source-listed DOI; live deposit unverified",
+      "notes": "ORCID description identifies this as part of a paired inclusive research dissemination set; companion identity not established. One work record only, not an assessment of findings.",
+      "public_release": "Bibliographic metadata and links only; no source files reproduced"
+    },
+    {
+      "id": "web-advocacy-model",
+      "title": "The Web Advocacy Model: Rights-Centred, Evidence-Linked, Human-First",
+      "doi": "10.5281/zenodo.17933581",
+      "collection": "creative-research",
+      "discipline": "conceptual information design",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin — named self-asserted ORCID contributor; full source credit roster unverified",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "evidence": "Title and DOI visible in prior direct public ORCID inspection (26 Dec 2026); direct deposit/full content not independently retrieved",
+      "doi_status": "Source-listed DOI; live deposit unverified",
+      "notes": "Title-level framework evidence, not verified website deployment or participant outcomes.",
+      "public_release": "Bibliographic metadata and links only; no source files reproduced"
+    },
+    {
+      "id": "metadata-justice-semantic-sovereignty",
+      "title": "Metadata Justice and Semantic Sovereignty A Framework for AI Ethics",
+      "doi": "10.13140/RG.2.2.15631.91046",
+      "collection": "creative-research",
+      "discipline": "conceptual writing / digital authorship",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin — named self-asserted ORCID contributor; full source credit roster unverified",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "evidence": "Title and DOI visible in prior direct public ORCID inspection (26 Dec 2026); direct deposit/full content not independently retrieved",
+      "doi_status": "Source-listed DOI; live deposit unverified",
+      "notes": "ResearchGate-form DOI listed in ORCID; separate title from Brainz commentary and UNARMED. Version/full-text relationship not verified.",
+      "public_release": "Bibliographic metadata and links only; no source files reproduced"
+    },
+    {
+      "id": "locked-out-of-access-grantmaking",
+      "title": "Locked Out of Access: A Case Study in Systemic Gatekeeping in Australian Grantmaking",
+      "doi": "10.5281/zenodo.16431536",
+      "collection": "creative-research",
+      "discipline": "critical nonfiction / research communication",
+      "date": "2025",
+      "credit": "Sarah Ailish McLoughlin — named self-asserted ORCID contributor; full source credit roster unverified",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "evidence": "Title and DOI visible in prior direct public ORCID inspection (26 Dec 2026); direct deposit/full content not independently retrieved",
+      "doi_status": "Source-listed DOI; live deposit unverified",
+      "notes": "Title-level source evidence for participation and gatekeeping writing; not an adjudicated finding or independently verified case study.",
+      "public_release": "Bibliographic metadata and links only; no source files reproduced"
+    },
+    {
+      "id": "foundational-ethical-ai-framework",
+      "title": "A Foundational Framework for Ethical Artificial Intelligence",
+      "doi": "10.5281/zenodo.15920737",
+      "collection": "creative-research",
+      "discipline": "conceptual writing / creative technology",
+      "date": "2025-07-09",
+      "credit": "Sarah Ailish McLoughlin — named self-asserted ORCID contributor; full source credit roster unverified; The Index Line — ORCID-listed publication context",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "evidence": "Title and DOI visible in prior direct public ORCID inspection (26 Dec 2026); direct deposit/full content not independently retrieved",
+      "doi_status": "Source-listed DOI; live deposit unverified",
+      "notes": "ORCID attributes publication context to The Index Line; not independent validation, implementation or licence evidence.",
+      "public_release": "Bibliographic metadata and links only; no source files reproduced"
+    },
+    {
+      "id": "beyond-compliance-child-safety",
+      "title": "Beyond Compliance: Designing Advocacy Infrastructure for Child Safety",
+      "doi": "10.5281/zenodo.16756616",
+      "collection": "creative-research",
+      "discipline": "socially engaged conceptual design / research communication",
+      "date": "2025-08-07",
+      "credit": "Sarah Ailish McLoughlin — named self-asserted ORCID contributor; full source credit roster unverified",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "evidence": "Title and DOI visible in prior direct public ORCID inspection (26 Dec 2026); direct deposit/full content not independently retrieved",
+      "doi_status": "Source-listed DOI; live deposit unverified",
+      "notes": "Contextual framework evidence; not evidence of service delivery, safeguarding compliance or an artwork.",
+      "public_release": "Bibliographic metadata and links only; no source files reproduced"
+    },
+    {
+      "id": "disability-abuse-advocacy-resource",
+      "title": "The Impact of Disability Abuse: A Comprehensive Advocacy Resource",
+      "doi": "10.5281/zenodo.17933308",
+      "collection": "publishing",
+      "discipline": "public-facing advocacy resource / accessible publishing context",
+      "date": "2025-12-15",
+      "credit": "Sarah Ailish McLoughlin — named self-asserted ORCID contributor; full source credit roster unverified",
+      "source_url": "https://orcid.org/0009-0007-8026-9550",
+      "evidence": "Title and DOI visible in prior direct public ORCID inspection (26 Dec 2026); direct deposit/full content not independently retrieved",
+      "doi_status": "Source-listed DOI; live deposit unverified",
+      "notes": "Title-level publishing record, not proof of accessible format or clinical efficacy.",
+      "public_release": "Bibliographic metadata and links only; no source files reproduced"
     }
   ],
   "retail_editions": [
@@ -2098,7 +2574,7 @@
     {
       "id": "orcid",
       "url": "https://orcid.org/0009-0007-8026-9550",
-      "status": "ORCID listed by named-author Digital Systems Theory and Algorithmic System Criticism pages; direct profile retrieval unavailable; no imported works or verified profile metrics"
+      "status": "Public profile directly inspected 26 December 2026; biography identifies Sarah, links The Index Line and SSA, and displays 42 works. Selected DOI/title records are self-asserted; not independent peer review, deposit or citation verification."
     },
     {
       "id": "instagram-edu-linked",
@@ -2109,6 +2585,21 @@
       "id": "linkedin-author",
       "url": "https://au.linkedin.com/in/sarahailishmcloughlin",
       "status": "public named profile and dated selected article listings verified; direct articles and carousel posts separately linked"
+    },
+    {
+      "id": "google-knowledge-panel",
+      "url": "https://share.google/QXOuSaXvyhHxnrsZM",
+      "status": "artist-supplied link resolved to a Google knowledge panel for Sarah Ailish McLoughlin (kgmid /g/11xp064hfw); discovery only, not evidence of independent authorship, acclaim, identity verification, or all AI Overview claims; follow original sources."
+    },
+    {
+      "id": "strategic-advocacy-about",
+      "url": "https://www.strategicadvocacy.com.au/about/",
+      "status": "source-owned public provider page and research navigation checked; not sole authorship of every resource; Archive Based Authorship Framework page is a placeholder, not a verified publication."
+    },
+    {
+      "id": "researchgate-author-publication",
+      "url": "https://www.researchgate.net/publication/392334962_Psychosocial_Impact_of_detaining_asylum_seekers_in_Australia",
+      "status": "named author/uploader on June 2021 presentation; further named-author records recovered through existing source directory; no verified profile citation metrics or peer-review inference."
     }
   ],
   "recognition": [
@@ -2128,5 +2619,154 @@
       "status": "named recognition entry shown on publisher profile; year not stated on profile; not an arts fellowship or grant",
       "year": null
     }
-  ]
+  ],
+  "discovery_leads": [
+    {
+      "id": "nla-10155908",
+      "url": "https://catalogue.nla.gov.au/catalog/10155908",
+      "status": "Artist-supplied National Library catalogue identifier; record inaccessible through web and browser; title, contributor roles, edition and relationship to existing books unverified. Retain as discovery lead, not count as new publication."
+    },
+    {
+      "id": "medium-politics-participation",
+      "title": "The Politics of “Participation”",
+      "url": "https://medium.com/@sarah_ailish_mcloughlin",
+      "status": "Artist-supplied search result gives 27 July 2025; precise article URL/byline not independently recovered; not counted."
+    },
+    {
+      "id": "medium-escalating-with-care",
+      "title": "Escalating With Care: Introducing the Equitable Futures Course",
+      "url": "https://medium.com/@sarah_ailish_mcloughlin",
+      "status": "Artist-supplied search result gives 4 August 2025; precise article URL/byline not independently recovered; not counted."
+    },
+    {
+      "id": "ssa-glossary-edition-reconciliation",
+      "url": "https://orcid.org/0009-0007-8026-9550",
+      "status": "ORCID lists Strategic Self-Advocacy TLDR Glossary (15920449), Strategic Self-Advocacy Glossary (15854921) and Extractive Economies Glossary (15862385); do not count separately until relationship to existing lexicon and dictionary entries is established. See ORCID remaining reconciliation for individual DOI leads."
+    }
+  ],
+  "orcid_remaining_reconciliation": {
+    "source_url": "https://orcid.org/0009-0007-8026-9550",
+    "source_date": "2026-12-26",
+    "scope": "Remaining titles/DOIs captured in previous direct public ORCID inspection; not a complete audit of 42 individual profile items or deposit contents.",
+    "new_work_ids": [
+      "ssa-infrastructure-ndis",
+      "inclusion-audits-grants-pird",
+      "web-advocacy-model",
+      "metadata-justice-semantic-sovereignty",
+      "locked-out-of-access-grantmaking",
+      "foundational-ethical-ai-framework",
+      "beyond-compliance-child-safety",
+      "disability-abuse-advocacy-resource"
+    ],
+    "context_and_edition_leads": [
+      {
+        "title": "Strategic Self-Advocacy TLDR Glossary",
+        "doi": [
+          "10.5281/zenodo.15920449"
+        ],
+        "disposition": "Possible edition or subset of existing SSA lexical works; do not count until lineage established.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Strategic Self-Advocacy Glossary",
+        "doi": [
+          "10.5281/zenodo.15854921"
+        ],
+        "disposition": "Possible related lexicon edition; preserve existing Lived Experience Glossary and ontology credits.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Extractive Economies Glossary",
+        "doi": [
+          "10.5281/zenodo.15862385"
+        ],
+        "disposition": "Potential relationship to ISBN-bearing Dictionary of Extractive Economies; edition linkage unverified.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Sector Strategy: Strengthening, Unifying, and Modernising Advocacy in Australia (2025–2030)",
+        "doi": [
+          "10.5281/zenodo.18029201"
+        ],
+        "disposition": "Policy/strategy context; not counted as originating art.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "EduLinked Accessibility Framework — Phases 3–9: Technical Specification Series (2025)",
+        "doi": [
+          "10.5281/zenodo.17844799"
+        ],
+        "disposition": "Technical specification context; not counted as originating art.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Equitable Futures: A Submission for Financial Support for Australian Homeschooling Families",
+        "doi": [
+          "10.5281/zenodo.16557001"
+        ],
+        "disposition": "Policy submission context; relationship to parliamentary submission unresolved.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Parliamentary Submission: Financial Support for Homeschooling Families",
+        "doi": [
+          "10.5281/zenodo.16556692"
+        ],
+        "disposition": "Possible related policy version; no duplicate count.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Canadian NDIS Framework: Legislation, Problems, Disability Statistics, and ECC Recommendations (2025)",
+        "doi": [
+          "10.5281/zenodo.16555973",
+          "10.5281/zenodo.16556821",
+          "10.5281/zenodo.16555974"
+        ],
+        "disposition": "Three same-title records; record-level relationship unresolved; policy context only.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Co-design in Dissociative Disorder Research",
+        "doi": [
+          "10.5281/zenodo.16557810",
+          "10.5281/zenodo.16557469"
+        ],
+        "disposition": "Two same-title records; edition/contributor relationships unresolved; research context only.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Embedding Inclusion and Integrating Therapy: Dual Policy Pathways Toward Inclusive Education Reform in Australia",
+        "doi": [
+          "10.5281/zenodo.16516962"
+        ],
+        "disposition": "Policy rather than originating art.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Creating and Sustaining Strategic Alliances: Best Practices",
+        "doi": [
+          "10.5281/zenodo.16556170"
+        ],
+        "disposition": "Professional strategy context only.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Enhancing Organizational Efficiency with the Executive Assistance Framework",
+        "doi": [
+          "10.5281/zenodo.16557804"
+        ],
+        "disposition": "Organisational framework context only.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      },
+      {
+        "title": "Digital Advancement for Domestic Violence Victims",
+        "doi": [
+          "10.5281/zenodo.16553823"
+        ],
+        "disposition": "Advocacy research context; nature of creative artefact not established.",
+        "source_url": "https://orcid.org/0009-0007-8026-9550"
+      }
+    ],
+    "note": "No independent deposit recovery from direct Zenodo web lookups or exact-title searches. Self-asserted profile records are not independent attribution or peer review."
+  }
 }
