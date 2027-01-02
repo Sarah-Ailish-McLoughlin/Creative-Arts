@@ -23,6 +23,8 @@ Accessibility is not simply an adjustment made after a work is finished. It is a
 
 ## Explore the portfolio
 
+- [Media and press kit](PRESS-KIT.md)
+
 - [Artist statement](ARTIST-STATEMENT.md) · [Artistic CV](ARTISTIC-CV.md) · [Practice timeline](PRACTICE-TIMELINE.md)
 - [Visual artwork gallery](gallery/README.md) · [Published books and bibliography](PUBLICATIONS.md)
 - [Selected works and collections](SELECTED-WORKS.md) · [Machine-readable catalogue](portfolio.json)
